@@ -1,1 +1,0 @@
-Activator Mob_Damage

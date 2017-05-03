@@ -1,1 +1,0 @@
-Activator Fct_Relation
