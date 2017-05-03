@@ -7,31 +7,31 @@ checks for certain conditions (flags) and performs some actions.
 
 | Activator type | Related event type |
 |----------------|-------|
-| [BUTTON](Activator-Button)         | Clicking stone or wooden button |
-| [PLATE](Activator-Plate)          | Pressing (walking on) stone or wooden plate |
-| [REGION](Activator-Region)         | Entry and staying in WorldGuard region |
-| [REGION_ENTER](Activator-Region_Enter)   | Entry in WorldGuard region |
-| [REGION_LEAVE](Activator-Region_Leave)   | Leave out WorldGuard region |
-| [EXEC](Activator-Exec)           | Execute activator (using command line or another activator) |
-| [COMMAND](Activator-Command)        | Execute command by player |
-| [MESSAGE](Activator-Message)        | Found specified message in chat output (or in server console-input, or chat-input) |
-| [PVP_KILL](Activator-PVP_Kill)       | Kill another player |
-| [PLAYER_DEATH](Activator-Player_Death)   | Player death |
-| [PLAYER_RESPAWN](Activator-Player_Respawn) | Player respawn |
-| [LEVER](Activator-Lever)          | Pulling the lever |
-| [DOOR](Activator-Door)           | Open (or close) the door |
-| [JOIN](Activator-Join)           | Player joining the server |
-| [QUIT](Activator-Quit)           | Player leaving the server |
-| [MOB_CLICK](Activator-Mob_Click)      | Player clicking mob |
-| [MOB_KILL](Activator-Mob_Kill)       | Player killing mob |
-| [MOB_DAMAGE](Activator-Mob_Damage)     | Player dealing damage to mob |
-| [ITEM_CLICK](Activator-Item_Click)     | Right click holding specified item in hand |
-| [ITEM_CONSUME](Activator-Item_Consume)   | Consume (eat or drink) specified item |
-| [ITEM_HOLD](Activator-Item_Hold)      | Holding specified item in hand |
-| [ITEM_WEAR](Activator-Item_Wear)      | Wear specified item |
-| [SIGN](Activator-Sign)           | Click sign |
-| [FCT_CHANGE](Activator-Fct_Change)     | Player changing faction |
-| [FCT_RELATION](Activator-Fct_Relation)   | Changing relations between to factions |
-| [FCT_CREATE](Activator-Fct_Create)     | Creating new factions |
-| [FCT_DISBAND](Activator-Fct_Disband)    | Disbanding new factions |
-| [VARIABLE](Activator-Variable)       | Changing ReActions variable value |
+| [BUTTON](Activator-BUTTON)         | Clicking stone or wooden button |
+| [PLATE](Activator-PLATE)          | Pressing (walking on) stone or wooden plate |
+| [REGION](Activator-REGION)         | Entry and staying in WorldGuard region |
+| [REGION_ENTER](Activator-REGION_ENTER)   | Entry in WorldGuard region |
+| [REGION_LEAVE](Activator-REGION_LEAVE)   | Leave out WorldGuard region |
+| [EXEC](Activator-exec)           | Execute activator (using command line or another activator) |
+| [COMMAND](Activator-COMMAND)        | Execute command by player |
+| [MESSAGE](Activator-MESSAGE)        | Found specified message in chat output (or in server console-input, or chat-input) |
+| [PVP_KILL](Activator-PVP_KILL)       | Kill another player |
+| [PLAYER_DEATH](Activator-PLAYER_DEATH)   | Player death |
+| [PLAYER_RESPAWN](Activator-PLAYER_RESPAWN) | Player respawn |
+| [LEVER](Activator-LEVER)          | Pulling the lever |
+| [DOOR](Activator-DOOR)           | Open (or close) the door |
+| [JOIN](Activator-JOIN)           | Player joining the server |
+| [QUIT](Activator-QUIT)           | Player leaving the server |
+| [MOB_CLICK](Activator-MOB_CLICK)      | Player clicking mob |
+| [MOB_KILL](Activator-MOB_KILL)       | Player killing mob |
+| [MOB_DAMAGE](Activator-MOB_DAMAGE)     | Player dealing damage to mob |
+| [ITEM_CLICK](Activator-ITEM_CLICK)     | Right click holding specified item in hand |
+| [ITEM_CONSUME](Activator-ITEM_CONSUME)   | Consume (eat or drink) specified item |
+| [ITEM_HOLD](Activator-ITEM_HOLD)      | Holding specified item in hand |
+| [ITEM_WEAR](Activator-ITEM_WEAR)      | Wear specified item |
+| [SIGN](Activator-SIGN)           | Click sign |
+| [FCT_CHANGE](Activator-FCT_CHANGE)     | Player changing faction |
+| [FCT_RELATION](Activator-FCT_RELATION)   | Changing relations between to factions |
+| [FCT_CREATE](Activator-FCT_CREATE)     | Creating new factions |
+| [FCT_DISBAND](Activator-FCT_DISBAND)    | Disbanding new factions |
+| [VARIABLE](Activator-VARIABLE)       | Changing ReActions variable value |
