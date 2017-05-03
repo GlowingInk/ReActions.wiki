@@ -1,5 +1,5 @@
 English Description
-* [Activators](en/Activators)
+* [Activators](Activators.md)
 ***
 Описание на русском
-* [Активаторы](ru/Activators)
+* [Активаторы](Activators_ru.md)
