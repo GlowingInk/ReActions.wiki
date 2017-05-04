@@ -1,5 +1,3 @@
-# Action LOG
-
 This action is necessary to write to the server log the data you need. You can use it to debug activators.
 
 `LOG <message> [prefix] [color]`<br /><br />
