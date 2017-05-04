@@ -35,3 +35,4 @@ checks for certain conditions (flags) and performs some actions.
 | [FCT_CREATE](Activator-FCT_CREATE)     | Creating new factions |
 | [FCT_DISBAND](Activator-FCT_DISBAND)    | Disbanding new factions |
 | [VARIABLE](Activator-VARIABLE)       | Changing ReActions variable value |
+| [BLOCK_CLICK](Activator-BLOCK_CLICK)       | Control the actions on the blocks |
