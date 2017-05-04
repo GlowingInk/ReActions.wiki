@@ -11,4 +11,5 @@ To create activator you must type command:
 |%item-str% | Description of item, that will composed from item's name, data and amount. |
 
 #### Video tutorial
-<iframe width="560" height="315" src="https://www.youtube.com/embed/pwLIrDQ0njY" frameborder="0" allowfullscreen></iframe>
+
+[![Video tutorial](https://img.youtube.com/vi/pwLIrDQ0njY/0.jpg)](https://www.youtube.com/watch?v=pwLIrDQ0njY)
