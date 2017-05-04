@@ -2,5 +2,5 @@
 * [Commands and Permission](Commands-and-Permissions)
 * [Activators](Activators)
 ***
-Описание на русском
+[Главная страница](Главная)
 * [Активаторы](Активаторы)
