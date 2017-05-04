@@ -4,7 +4,9 @@
 #### Temporary placeholders provided by this activator
 |Placeholder| Description|
 |-----------|------------|
-|           |            |
+|  |  |
+|  |  |
+|  |  |
 
  
 #### Video tutorial
