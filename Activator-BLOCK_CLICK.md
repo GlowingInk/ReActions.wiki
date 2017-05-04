@@ -18,11 +18,11 @@ To create this activator use command:
 
  1. Prohibition to edit the world. You can not put blocks or break them:
  `/react add BLOCK_CLICK bc`<br />
- `/react add bc a CANCEL_EVENT true`
- or
- `BLOCK_CLICK:
-    bc:
-      block-type: ''
-      click-type: ANY
-      actions:
-      - CANCEL_EVENT=true`
+ `/react add bc a CANCEL_EVENT true`<br />
+ or<br />
+ `BLOCK_CLICK:<br />
+    bc:<br />
+      block-type: ''<br />
+      click-type: ANY<br />
+      actions:<br />
+      - CANCEL_EVENT=true`<br />
