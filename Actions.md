@@ -5,7 +5,7 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | Action | Description |
 |--------|-------------|
 | [TP](Action-TP) | Teleport player to defined location. |
-| [VELOCITY](en/Action-VELOCITY) | Set player''s velocity (you can force player to jump or change movement direction) |
+| [VELOCITY](Action-VELOCITY) | Set player''s velocity (you can force player to jump or change movement direction) |
 | [SOUND](Action-SOUND) | Play sound effect |
 | [POTION](Action-POTION) | Add defined potion effect to player |
 | [POTION_REMOVE](Action-POTION_REMOVE) | Remove potion effect |
