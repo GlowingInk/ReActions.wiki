@@ -12,4 +12,4 @@ To create activator you must type command:
 
 #### Video tutorial
 
-[![Video tutorial](https://img.youtube.com/vi/pwLIrDQ0njY/0.jpg)](https://www.youtube.com/watch?v=pwLIrDQ0njY)
+[![Video tutorial](https://img.youtube.com/vi/pwLIrDQ0njY/maxresdefault.jpg)](https://www.youtube.com/watch?v=pwLIrDQ0njY)
