@@ -3,7 +3,7 @@ Main command of plugin is `/react`. Aliases: `/rea`, `/ra`
 | Command | Description | Permissions |
 |---------|-------------|-------------|
 | | This permission allows to build a sign linked to activator SIGN | `reactions.sign.<SignActivatorId>`
-| `/react help [<PageNum> | activator | action | flag]` | Help! I need somebody! | `reactions.config` |
+| `<pre>/react help [<PageNum> | activator | action | flag]</pre>` | Help! I need somebody! | `reactions.config` |
 | `/react add <ActivatorType> <ActivatorId> [Parameters]` | Creates a new activator that subscribed to an event of specified type. List of activator types. | `reactions.config` |
 | `/react add loc` | Saves your current position as the named location for further use (for example for teleporting to) | `reactions.config` |
 | `/react add <ActivatorId> flag <FlagType> [Parameters]` | Adds a specified condition to the activator. List of flags. | `reactions.config` |
