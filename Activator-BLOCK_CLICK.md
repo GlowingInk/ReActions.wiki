@@ -20,9 +20,9 @@ To create this activator use command:
  `/react add BLOCK_CLICK bc`<br />
  `/react add bc a CANCEL_EVENT true`<br />
  or<br />
- `BLOCK_CLICK:<br />
-    bc:<br />
-      block-type: ''<br />
-      click-type: ANY<br />
-      actions:<br />
-      - CANCEL_EVENT=true`<br />
+>BLOCK_CLICK:
+>    bc:
+>      block-type: ''
+>      click-type: ANY
+>      actions:
+>      - CANCEL_EVENT=true
