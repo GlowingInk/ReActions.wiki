@@ -2,7 +2,7 @@
  
 Teleportation to the specified point or at a random point within a certain radius of the specified point with playing a given particle effect in the place of the appearance of the player. The point may be a previously saved location.
  
-|Parameter|Format|Descriptions|
+|Parameter|Format|Description|
 |---------|------|------------|
 |\<location\>|`loc:<Location>`|Destination location|
 |\[radius\]|`radius:<number>`|The radius of the circle, within which a random point will be chosen, and the player will be teleported there|
