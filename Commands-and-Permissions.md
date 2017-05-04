@@ -18,7 +18,7 @@ Main command of plugin is `/react`. Aliases: `/rea`, `/ra`
 | `/react info menu <MenuId>` | Displays information about menu (GUI) |  `reactions.config` | 
 | `/react group <ActivatorId> [GroupId]` | Changes the group of activator to the specified. <br />**Note:** If the specified group doesn’t exist then it will be created. | `reactions.config` |
 | `/react remove <activator\|timer\|variable\|menu> <Id>` | Removes activator, location, timer, variable or menu. | `reactions.config` |
-| `/react remove <ActivatorId> <flag\|action\|reaction> <Num>` | Removes from the activator the flag, action or reaction, which have the specified number. <br />**Note:** you can see the numbers by using command /react info [f | a | r]. | ``reactions.config`` |
+| `/react remove <ActivatorId> <flag\|action\|reaction> <Num>` | Removes from the activator the flag, action or reaction, which have the specified number. <br />**Note:** you can see the numbers by using command /react info [f\|\a\|r]. | `reactions.config` |
 | `/react clear <ActivatorId> <flag\|action\|reaction>` | Removes all flags, actions or reactions from the activator. | `reactions.config` 
 | `/react debug <true\|false\|off>` | Toggles debug mode: <br /> • true – all checks always return true; <br /> • false – all checks always return false; <br /> • off - turn off debug mode. | `reactions.debug` |
 | `/react check [radius]` | Displays all geolocated activators in the specified range.<br />**Note:** If you omit the optional parameter then the radius has it’s default value – 8 meters (blocks).| `reactions.config` |
