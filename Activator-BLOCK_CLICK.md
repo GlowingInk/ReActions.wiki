@@ -42,7 +42,7 @@ BLOCK_CLICK:
 ```
 In this example, if `click-type: LEFT`, it will be forbidden to break all the chests, but it is allowed to open. If `click-type: ANY`, then it will be forbidden to break and open the chests.<br /><br />
 
-3. Control of only one chest:<br />
+ 3. Control of only one chest:<br />
    /react add BLOCK_CLICK bc3 type:CHEST click:right loc:world,100,60,100<br />
    /react add bc3 a CANCEL_EVENT true<br />
    or<br />
@@ -56,7 +56,7 @@ BLOCK_CLICK:
     - CANCEL_EVENT=true
 ```
 `location: world,100,60,100` - chest block coordinates<br /><br />
-To forbid to break certain blocks in the world:<br />
+ 4. To forbid to break certain blocks in the world:<br />
 `/react add BLOCK_CLICK bc4 click:left`<br />
 `/react add bc4 f COMPARE param:%blocktype% value1:DIRT value2:GRASS value3:STONE`<br />
 `/react add bc4 a CANCEL_EVENT true`<br />
