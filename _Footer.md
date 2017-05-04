@@ -1,1 +1,1 @@
-[BukkitDev](https://dev.bukkit.org/projects/reactions) | [dev-builds](https://circleci.com/gh/Redolith/ReActions/)
+[BukkitDev](https://dev.bukkit.org/projects/reactions) | [Dev-builds](https://circleci.com/gh/Redolith/ReActions/)
