@@ -64,3 +64,4 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [FCT_POWER_ADD](Action-FCT_POWER_ADD)| Add power to player's faction power value. |
 | [ACTION_DELAYED](Action-ACTION_DELAYED)| Execute another action after delay |
 | [CANCEL_EVENT](Action-CANCEL_EVENT)| Cancel bukkit event, that initiates current activator (not all activators could be canceled) |
+| [LOG](Action-LOG)| Write to the server log |
