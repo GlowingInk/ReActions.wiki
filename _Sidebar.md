@@ -1,6 +1,7 @@
 [Home](Home)
 * [Commands and Permission](Commands-and-Permissions)
 * [Activators](Activators)
+     - [BUTTON](https://github.com/Redolith/ReActions/wiki/Activator-BUTTON)
 * [Actions](Actions)
 ***
 [Главная страница](Главная)
