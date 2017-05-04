@@ -2,7 +2,7 @@ This activator works when the player clicks on the block with the left or right 
 
 To create this activator use command:
 
-`/react add BLOCK_CLICK [type: [<Item>](Item-Format)] [click: left/Right/Any] [location: <loc>]`
+`/react add BLOCK_CLICK [type: `[`<Item>`](../Item-Format)`] [click: left/Right/Any] [location: <loc>]`
 
 
 
@@ -13,3 +13,16 @@ To create this activator use command:
 |%blocktype%|block type |
 |%blocklocation%|coordinates of the block |
 |%click%|`left` or `right`, depending on which mouse button you clicked on the block. |
+
+ #### Examples
+
+ 1. Prohibition to edit the world. You can not put blocks or break them:
+ `/react add BLOCK_CLICK bc`<br />
+ `/react add bc a CANCEL_EVENT true`
+ or
+ `BLOCK_CLICK:
+    bc:
+      block-type: ''
+      click-type: ANY
+      actions:
+      - CANCEL_EVENT=true`
