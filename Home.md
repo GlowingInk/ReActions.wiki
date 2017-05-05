@@ -8,7 +8,7 @@ ReActions can interact with third-party plugins (Vault, Factions, Towny, etc...)
  
 And... you don't need to learn scripting language. It takes just a few minutes to understand the principles of ReActions and then you'll be limited only with your imagination.
  
-#### What can I create using the ReActions?
+## What can I create using the ReActions?
 Here are some examples of usage of ReActions that I find at some servers:
 * Teleporting system that can charge money or items and depends on player permissions and in-game time. For example: teleporting only during daytime using one diamond block as payment.
 * Simple admin-shop that sells items. For example you can sell a full set of diamond armor by single click of mouse button.
@@ -21,7 +21,20 @@ Here are some examples of usage of ReActions that I find at some servers:
 * Creating guns and jetpacks.
 * more, more and more...
 
-#### Download ReActions
+## Why ReActions?
+
+Sometime I receive a question: why I should use ReActions instead of any scripting plugins that could be found at BukkitDev. I can say few words about it. If you learned any scripting language of any scripting plugin I can not recommend you to change it. Keep using that plugin, and don't try to change it. Most of scripting plugins allow you to do the same things as ReActions. But there are some particular qualities to which I would like to focus:
+* ReActions is really easy to start. After creating your first activator you will know everything about how ReActions works.
+* I'm trying to made ReActions closer to user, not to developer: bukkit's built-in events usually are not mirrored in ReActions. For example ReActions contains a REGION_ENTER activator instead of using bukkit's events (PlayerMoveEvent, PlayerTeleportEvent and PlayerJoinEvent) where script-writer must check regions around the player.
+* I'm trying to made ReActions closer to server owner (again) and going to add support to most popular plugins. Now supported: WorldGuard, Vault, Craftconomy3, Factions, Towny, PlayEffect and RacesAndClasses.
+* You can create activators using plugin's command or editing the config files manually (it's even much easier).
+* ReActions is not a scripting language. And users thanking me for this fact, and this is main reason for me to continue working on it.ReActions is really easy to start. After creating your first activator you will know everything about how ReActions works.
+* I'm trying to made ReActions closer to user, not to developer: bukkit's built-in events usually are not mirrored in ReActions. For example ReActions contains a REGION_ENTER activator instead of using bukkit's events (PlayerMoveEvent, PlayerTeleportEvent and PlayerJoinEvent) where script-writer must check regions around the player.
+* I'm trying to made ReActions closer to server owner (again) and going to add support to most popular plugins. Now supported: WorldGuard, Vault, Craftconomy3, Factions, Towny, PlayEffect and RacesAndClasses.
+* You can create activators using plugin's command or editing the config files manually (it's even much easier).
+* ReActions is not a scripting language. And users thanking me for this fact, and this is main reason for me to continue working on it.
+
+## Download ReActions
 
 [Download release (from BukkitDev)](https://dev.bukkit.org/bukkit-plugins/reactions/)
 
