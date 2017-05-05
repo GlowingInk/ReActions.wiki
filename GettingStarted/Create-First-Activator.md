@@ -9,6 +9,7 @@ Here is step-by-step instruction of activator that will teleport you in predefin
 | Now you must move to target location and type command<br />`/react add tpbut action TP %here%` | Creating a teleport (TP) action linked to activator tpbut.<br />`%here%` is a placeholder that will be replaced with player location. |
 | Move back to your button and press it. | Congratulations! Your first activator successfully created! |
  
+## Configure activators directly in activator file
  
 This activator will be saved in `activator.yml` file. And you can edit this file manually:
 
@@ -24,3 +25,8 @@ BUTTON:
     - TP=world,1355.389,84.0,-2113.658,180.884,36.6
     reactions: []
 ```
+
+## Video tutorial
+[![Video tutorial](https://img.youtube.com/vi/uVgS6oJPr4Q/maxresdefault.jpg)](https://www.youtube.com/watch?v=uVgS6oJPr4Q)
+
+You can find more ReActions tutorials in this playlist.
