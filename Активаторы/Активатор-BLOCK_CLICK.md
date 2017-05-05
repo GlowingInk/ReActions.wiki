@@ -2,7 +2,7 @@
 
 To create this activator use command:
 
-`/react add BLOCK_CLICK [type: `[`<Item>`](Формат-предмета)`] [click: left/Right/Any] [location: <loc>]`
+`/react add BLOCK_CLICK [type: `[`<Item>`](Формат-предмета)`] [click: left/Right/Any] [location: `[`<loc>`](Формат-Координат)`]`
 
 
 
