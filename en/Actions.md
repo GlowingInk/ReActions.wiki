@@ -66,3 +66,4 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [CANCEL_EVENT](Action-CANCEL_EVENT)| Cancel bukkit event, that initiates current activator (not all activators could be canceled) |
 | [LOG](Action-LOG)| Write to the server log |
 | [REGEX](Action-REGEX)| Pulling data out of the text |
+| [PLAYER_ID](Action-PLAYER_ID)| Obtaining the UUID of the player |
