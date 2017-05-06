@@ -65,3 +65,4 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [ACTION_DELAYED](Action-ACTION_DELAYED)| Execute another action after delay |
 | [CANCEL_EVENT](Action-CANCEL_EVENT)| Cancel bukkit event, that initiates current activator (not all activators could be canceled) |
 | [LOG](Action-LOG)| Write to the server log |
+| [REGEX](Action-REGEX)| Pulling data out of the text |
