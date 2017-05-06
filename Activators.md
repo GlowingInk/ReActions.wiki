@@ -36,3 +36,4 @@ checks for certain conditions (flags) and performs some actions.
 | [FCT_DISBAND](Activator-FCT_DISBAND)    | Disbanding new factions |
 | [VARIABLE](Activator-VARIABLE)       | Changing ReActions variable value |
 | [BLOCK_CLICK](Activator-BLOCK_CLICK)       | Control the actions on the blocks |
+| [INVENTORY_CLICK](Activator-INVENTORY_CLICK)       | Control on the actions with the inventory using the mouse or keys |
