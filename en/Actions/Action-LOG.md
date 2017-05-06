@@ -1,9 +1,9 @@
-This action is necessary to write to the server log the data you need. You can use it to debug activators.
+Write message into server log file. You can use it as additional debug tool for your activators.
 
-`LOG <message> [prefix] [color]`<br /><br />
+`LOG <message> [prefix] [color]`
 
-| Element | Possible values | Description |
-|---------|-----------------|-------------|
+|Parameter|Parameter value| Description |
+|---------|---------------|-------------|
 |`<message>`| |The message to be sent to the server log.|
 |`prefix`|`<true/False>`| Non-mandatory parameter that shows or hides the plugin prefix `[ReActions]`. <br />Default `prefix: true`.|
 |`color`|`<true/False>`|A non-mandatory parameter that shows or hides text formatting. Default `prefix: false`|
