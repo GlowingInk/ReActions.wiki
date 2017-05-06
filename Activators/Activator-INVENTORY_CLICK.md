@@ -1,6 +1,6 @@
 This activator works when the player performs actions with the inventory using the mouse or keys
 
-`/react add INVENTORY_CLICK <ActivatorId> [click: `[`<ClickType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryAction.html)`] [action: `[`<InventoryAction>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryAction.html)`] [inventory: `[`<InventoryType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html)`] [slot: `[`<SlotType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.SlotType.html
+`/react add INVENTORY_CLICK <ActivatorId> [click: `[`<ClickType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/ClickType.html)`] [action: `[`<InventoryAction>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryAction.html)`] [inventory: `[`<InventoryType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html)`] [slot: `[`<SlotType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.SlotType.html
 )`] [item:`[`<Item>`](Item-Format)`]`
 
 | Element | Possible values | Description |
