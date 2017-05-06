@@ -11,7 +11,7 @@
 |`slot`|`ANY, ARMOR, CONTAINER, CRAFTING, FUEL, OUTSIDE, QUICKBAR, RESULT`| Тип слота, в котором кликнул игрок. По умолчанию `slot:ANY` -  срабатывает в любом слоте.|
 
 
- #### Temporary placeholders provided by this activator
+ #### Временные плейсхолдеры, действующие в этом активаторе:
 
 |Placeholder| Описание |
 |-----------|----------|
