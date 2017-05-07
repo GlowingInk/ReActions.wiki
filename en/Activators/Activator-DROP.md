@@ -11,7 +11,6 @@ To create this activator, use the command:
 | Placeholder | Description |
 |-------------|-------------|
 |%droplocation%| Shows the coordinates of the player when he tried to throw something away. |
-|%blocklocation%| Block coordinates |
 |%pickupDelay%| Delay (in ticks) before this object will be available for capture by players. <br /> If you change this temporary variable by using the action **VAR_TEMP_SET**, then the delay will change. |
 
 
