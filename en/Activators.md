@@ -37,3 +37,4 @@ checks for certain conditions (flags) and performs some actions.
 | [VARIABLE](Activator-VARIABLE)       | Changing ReActions variable value |
 | [BLOCK_CLICK](Activator-BLOCK_CLICK)       | Control the actions on the blocks |
 | [INVENTORY_CLICK](Activator-INVENTORY_CLICK)       | Control on the actions with the inventory using the mouse or keys |
+| [DROP](Activator-DROP)       | Event to throw objects by the player |

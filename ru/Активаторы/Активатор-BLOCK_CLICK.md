@@ -1,6 +1,6 @@
 Этот активатор срабатывает, когда игрок кликает по блоку левой или правой кнопкой мыши. Он даёт возможность контролировать действия над блоками. Можно запретить как уничтожения блоков так и их установку. Можно применять эти правила, как для одного блока, так и группы блоков. Активатор можно настроить на запрет открытия любого инвентаря, который открывается при клике на соответствующие блоки (CHEST, HOPPER, BEACON, ... и т.п. ).
 
-To create this activator use command:
+Чтобы создать этот активатор, воспользуйтесь командой:
 
 `/react add BLOCK_CLICK <ActivatorId> [type: `[`<Item>`](Формат-предмета)`] [click: left/Right/Any] [location: `[`<loc>`](Формат-Координат)`]`
 
@@ -43,8 +43,8 @@ BLOCK_CLICK:
 В этом примере, если `click-type: LEFT`, то запрещено будет разбивать все сундуки, но разрешено открывать. Если `click-type: ANY`, то будет запрещено и разбивать и открывать сундуки.<br /><br />
 
  3. Контроль только над одним сундуком (блоком):<br />
-   /react add BLOCK_CLICK bc3 type:CHEST click:right loc:world,100,60,100<br />
-   /react add bc3 a CANCEL_EVENT true<br />
+   `/react add BLOCK_CLICK bc3 type:CHEST click:right loc:world,100,60,100`<br />
+   `/react add bc3 a CANCEL_EVENT true`<br />
    or<br />
 ```
 BLOCK_CLICK:
