@@ -58,3 +58,5 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | VAR_MATCH | `id:<Id> value:<Value> [player:<Player>]` | Check is value of provided variable is match (regex) to provided value |
 | VAR_PLAYER_MATCH | `id:<Id> value:<Value> [player:<Player>]` | Check is value of provided player-variable is match (regex) to provided value |
 | FLAG_SET | `<[!]<Flag1>:<Value1> [!]<Flag2>:<Value2> ...>` | Tests all flags in the list and return true if at least one returns true. This flag implements logical "OR" operation for group of other flags. |
+| FlySpeed | `<FlySpeedValue>` | Check the player's flight speed. |
+| WalkSpeed | `<WalkSpeedValue>` | Check the player's walk speed. |
