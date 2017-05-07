@@ -1,6 +1,7 @@
 This action is used when you need to perform actions on the server files.
 
 `FILE <action> <fileName>`
+<br /><br />
 
 | Element | Possible Values ​​| Description |
 |---------|-----------------|-------------|
@@ -13,8 +14,8 @@ This action is used when you need to perform actions on the server files.
 
 | Placeholder | Description |
 |-------------|-------------|
-|% fullpath% | Absolute path to the file or directory. |
-|% removecount% | Shows the number of deleted files. |
+| %fullpath% | Absolute path to the file or directory. |
+| %removecount% | Shows the number of deleted files. |
 
  #### Examples
 
