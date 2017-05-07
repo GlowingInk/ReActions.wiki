@@ -4,8 +4,8 @@ This action is used when you need to perform actions on the server files.
 
 | Element | Possible Values ​​| Description |
 |---------|-----------------|-------------|
-| `Action` | `Remove` | Action on the file. Now you can delete, but in the future other actions, such as copying and moving, are supposed |
-| `FileName` | `{...}` | The path to the file or directory. The path is relative to the server root. When specifying a directory, you must be careful not to delete the files |
+| `action` | `remove` | Action on the file. Now you can delete, but in the future other actions, such as copying and moving, are supposed |
+| `fileName` | `{...}` | The path to the file or directory. The path is relative to the server root. When specifying a directory, you must be careful not to delete the files |
 
 
 
@@ -13,16 +13,16 @@ This action is used when you need to perform actions on the server files.
 
 | Placeholder | Description |
 |-------------|-------------|
-|% Fullpath% | Absolute path to the file or directory. |
-|% Removecount% | Shows the number of deleted files. |
+|% fullpath% | Absolute path to the file or directory. |
+|% removecount% | Shows the number of deleted files. |
 
  #### Examples
 
 1. Delete all files from the directory `/world/playerdata`.<br />
 ```
 EXEC:
-  Remove_players:
-    Actions:
+  remove_players:
+    actions:
     - FILE=action:remove fileName:{/world/playerdata}
     - 'MESSAGE=&aPath to the files to be deleted: &r%fullpath%'
     - 'MESSAGE=&aWe have removed &6&l%removecount% &afiles'
