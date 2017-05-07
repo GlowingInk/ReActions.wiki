@@ -67,3 +67,4 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [LOG](Action-LOG)| Write to the server log |
 | [REGEX](Action-REGEX)| Pulling data out of the text |
 | [PLAYER_ID](Action-PLAYER_ID)| Obtaining the UUID of the player |
+| [FILE](Action-FILE)| Actions on the server files |
