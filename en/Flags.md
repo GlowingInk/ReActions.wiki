@@ -1,7 +1,5 @@
 Flag is very important part of activator and define a condition to check. Every activator could contains unlimited number of flags. When activator is executing, first it testing all flags and if least one condition returns false value it will execute set of reactions instead of actions.
  
-Любой флаг можно инвертировать. Для этого перед название флага нужно поставить восклицательный знак. Допустим флаг "GROUP=default" не отрабатывал, возвращал false. Но в сочетании "!GROUP=default", в этой же ситуации, будет возвращать true.
- 
 Result of any flag can be inverted. You need to put symbol "`!`" in front of flag name. For example, let the flag "GROUP = default" returns false. But in combination "!GROUP = default", in the same situation it will return true.
  
 ## List of flags
