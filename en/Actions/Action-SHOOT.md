@@ -35,7 +35,7 @@ ITEM_CLICK:
     item: type:BLAZE_ROD
     actions:
     - message=&cBang!
-    - SHOOT=damage:1 run:{activator:shootexec onlyplayer:false}
+    - SHOOT=damage:1 run:{activator:shootexec playeronly:false}
 EXEC:
   shootexec:
     actions:
