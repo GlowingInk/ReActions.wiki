@@ -58,3 +58,4 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | FLAG_SET | `<[!]<Flag1>:<Value1> [!]<Flag2>:<Value2> ...>` | Tests all flags in the list and return true if at least one returns true. This flag implements logical "OR" operation for group of other flags. |
 | FLY_SPEED | `<FlySpeedValue>` | Check the player's flight speed. (`0..10`) |
 | WALK_SPEED | `<WalkSpeedValue>` | Check the player's walk speed. (`0..10`) |
+| BLOCK | `loc:<Location> block:<blockType>` | Check type of specified block. |
