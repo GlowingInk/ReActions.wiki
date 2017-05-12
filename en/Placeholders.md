@@ -23,6 +23,7 @@ Here is list of placeholders (all placeholders starts and ends with symbol "%"):
 |`%CALC:<expression>%`|Calculate expression.<br />Example:<br />`%CALC:1+2%` will be replaced with "3".<br />You can also use variables inside this placeholder: `%CALC:1+x+z%`<br />Supported features:<br />· Basic math operators (^ * × · / ÷ % + -).<br />· Explicit precedence with parenthesis.<br />· Implicit multiplication of bracketed subexpressions.<br />· Correct right-associativity of exponentials (power operator).<br />· Direct support for hexadecimal numbers prefixed by 0x. | 
 |`%PLAYER_ITEM_HAND%` |Text representation of item that player holds in hand.|
 |`%PLAYER_INV:<Slot>%`|Text representation of item located in provided slot. <Slot> could be a number of slot in player inventory (0...35). Or a name of player equipment slot: helmet, chestplate, leggings, boots, hand.<br />Example:<br />`%player_inv:10%` — item in slot No.10<br />`%player_inv:helmet%` — player's helmet<br />`%player_inv:hand%` — item in player's hand |
+|`%RAW:<%AnotherPlaceHolder%>%` | This placeholder is prevent of changing content of the nested placeholder. It will return nested placeholder instead of the value.<br /><br />Example:<br />Action `MESSAGE %var:test% %raw:%var:test%%` will show show value of the `test` variable in first position and `%var:test%` in second. |   
  
 ## Variable-placeholders
 Any variable could be used as placeholder.
