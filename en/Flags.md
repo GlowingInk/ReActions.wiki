@@ -23,7 +23,7 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | REGION_PLAYERS | `[<World>.]<RegionName>/<NumberOfPlayers>` | This flag returns true when there `<NumberOfPlayers>` (or more) players located in region `[<World>.]<RegionName>` |
 | REGION_MEMBER | `[<World>.]<RegionName>` | Is player member of region? |
 | REGION_OWNER | `[<World>.]<RegionName>` | Is player owner of defined region? |
-| REGION_STATE | `[<World>.]<RegionName.FlagName.FlagValue>[/<GroupName>]` | Check flag value in the region <br />[`<FlagName>`](http://wiki.sk89q.com/wiki/WorldGuard/Regions/Flags)<br />\<GroupName\> : all\|members\|owners\|nonmembers\|nonowners |
+| REGION_STATE | `[<World>.]<RegionName.FlagName.FlagValue>[/<GroupName>]` | Check flag value in the region <br />[`<FlagName>`](http://wiki.sk89q.com/wiki/WorldGuard/Regions/Flags)<br />GroupName List: `all`, `members`, `owners`, `nonmembers`, `nonowners` |
 | GAMEMODE| `<survival \| creative \| adventure>` | Check player's gamemode |
 | FOODLEVEL| `<FoodLevel>`| Check food level|
 | XP| `<XPValue>`| Check player total experience|
