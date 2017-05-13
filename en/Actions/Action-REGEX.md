@@ -4,9 +4,9 @@ This action is used when you need to pull out point data from the text
 
 | Element | Possible values | Description |
 |---------|-----------------|-------------|
-|`input`| `{text}` |Text to be filtered. The text should be indicated in curly brackets, preferably.|
-|`regex`| `{...}` | Filter (regular expression).|
-|`prefix`| |Prefix added to temporary placeholders. It is necessary that you can use several `REGEX` actions in one activator.|
+|`<input>`| `input:<Text>` |Text to be filtered. The text should be indicated in curly brackets, preferably.|
+|`<regex>`| `regex:<RegExp>}` | Filter (regular expression).|
+|`<prefix>`| `prefix<Prefix>`|Prefix added to temporary placeholders. It is necessary that you can use several `REGEX` actions in one activator.|
 
 
 

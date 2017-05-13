@@ -4,6 +4,6 @@ Write message into server log file. You can use it as additional debug tool for 
 
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|
-|`<message>`| |The message to be sent to the server log.|
-|`prefix`|`<true/False>`| Non-mandatory parameter that shows or hides the plugin prefix `[ReActions]`. <br />Default `prefix: true`.|
-|`color`|`<true/False>`|A non-mandatory parameter that shows or hides text formatting. Default `prefix: false`|
+|`<message>`|`message:<Text>` |The message to be sent to the server log.|
+|`prefix`|`prefix:<true/False>`| Non-mandatory parameter that shows or hides the plugin prefix `[ReActions]`. <br />Default `prefix: true`.|
+|`color`|`color:<true/False>`|A non-mandatory parameter that shows or hides text formatting. Default `prefix: false`|

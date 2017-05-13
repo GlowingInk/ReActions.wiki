@@ -65,7 +65,7 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [ACTION_DELAYED](Action-ACTION_DELAYED)| Execute another action after delay |
 | [CANCEL_EVENT](Action-CANCEL_EVENT)| Cancel bukkit event, that initiates current activator (not all activators could be canceled) |
 | [LOG](Action-LOG)| Write to the server log |
-| [REGEX](Action-REGEX)| Pulling data out of the text |
+| [REGEX](Action-REGEX)| Pulling data out of the text. Parameter: REGEX input:<Text> regex:<RegExp> prefix<Prefix> |
 | [PLAYER_ID](Action-PLAYER_ID)| Obtaining the UUID of the player |
 | [FILE](Action-FILE)| Actions on the server files |
 | [GLIDE](Action-GLIDE)| Set the flight mode on Elytra |

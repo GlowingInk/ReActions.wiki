@@ -5,8 +5,8 @@ This action is used when you need to perform actions on the server files.
 
 | Element | Possible Values ​​| Description |
 |---------|-----------------|-------------|
-| `action` | `remove` | Action on the file. Now you can delete, but in the future other actions, such as copying and moving, are supposed |
-| `fileName` | `{...}` | The path to the file or directory. The path is relative to the server root. When specifying a directory, you must be careful not to delete the files |
+| `action` | `action:remove` | Action on the file. Now you can delete, but in the future other actions, such as copying and moving, are supposed |
+| `fileName` | `filename:[Path]<File.Ext>` | The path to the file or directory. The path is relative to the server root. When specifying a directory, you must be careful not to delete the files |
 
 
 
