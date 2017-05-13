@@ -5,8 +5,8 @@ This action is used when the player needs to cancel or allow the flight on Elitr
 
 | Element | Possible Values | Description |
 |---------|-----------------|-------------|
-| `glide` | `true/false` | Allow or deny the use of the Elytra |
-| `player` | | The name of the player to which this action will be applied |
+| `glide` | `glide:<true/false>` | Allow or deny the use of the Elytra |
+| `player` | `player:<Name>`| The name of the player to which this action will be applied |
 
 
   #### Examples
