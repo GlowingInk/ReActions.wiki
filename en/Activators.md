@@ -39,3 +39,4 @@ checks for certain conditions (flags) and performs some actions.
 | [INVENTORY_CLICK](Activator-INVENTORY_CLICK)       | Control on the actions with the inventory using the mouse or keys |
 | [DROP](Activator-DROP)       | Event to throw objects by the player |
 | [FLIGHT](Activator-FLIGHT)       | Changing flight mode |
+| [ENTITY_CLICK](Activator-ENTITY_CLICK)       | Right click on the entity |
