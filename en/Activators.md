@@ -40,3 +40,4 @@ checks for certain conditions (flags) and performs some actions.
 | [DROP](Activator-DROP)       | Event to throw objects by the player |
 | [FLIGHT](Activator-FLIGHT)       | Changing flight mode |
 | [ENTITY_CLICK](Activator-ENTITY_CLICK)       | Right click on the entity |
+| [BLOCK_BREAK](Activator-BLOCK_BREAK)       | The player destroys the block |

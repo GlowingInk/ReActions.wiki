@@ -2,7 +2,7 @@ This activator works when the player clicks on the block with the left or right 
 
 To create this activator use command:
 
-`/react add BLOCK_CLICK <ActivatorId> [type: `[`<Item>`](Item-Format)`] [click: left/Right/Any] [location: `[`<loc>`](Location-Format)`]`
+`/react add BLOCK_CLICK <ActivatorId> [type: `[`<blockType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)`] [click: left/Right/Any] [location: `[`<loc>`](Location-Format)`]`
 
 
 
