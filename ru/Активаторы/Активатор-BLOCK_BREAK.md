@@ -2,7 +2,7 @@
 
 Чтобы создать этот активатор, воспользуйтесь командой:
 
-`/react add BLOCK_BREAK <ActivatorId> [type: `[`<blockType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)`] [location: `[`<loc>`](Формат-Координат)`]`
+`/react add BLOCK_BREAK <ActivatorId> [block:`[`<ФорматПредмеа(ТолькоБлоки!)>`](Формат-Предмета)`] [loc:`[`<Координаты>`](Формат-Координат)`]`
 
 
 
@@ -10,8 +10,10 @@
 
 |Placeholder| Описание |
 |-----------|----------|
-|%blocktype%| тип блока |
-|%blocklocation%| координаты блока |
+|%block% | Сломанный блок, представленный в [формате предмета](Формат-предметаt) |
+|%blocktype%| Тип блока |
+|%blockdata%| Зачение data блока |
+|%blocklocation%| Координаты блока |
 
  #### Примеры
 
@@ -22,31 +24,31 @@
 ```
 BLOCK_BREAK:
     bb:
-      block-type: ''
+      block: ''
       actions:
       - CANCEL_EVENT=true
 ```
  2. Запрет на разрушение всех сундуков в мире:<br />
- `/react add BLOCK_BREAK bb2 type:CHEST`<br />
+ `/react add BLOCK_BREAK bb2 block:CHEST`<br />
  `/react add bb2 a CANCEL_EVENT true`<br />
-  или<br />
+или<br />
 ```
 BLOCK_BREAK:
   bb2:
-    block-type: CHEST
+    block: CHEST
     actions:
     - CANCEL_EVENT=true
 ```
  3. Запрет на разрушение одного сундука. Ставим сундук в нужной точке, смотрим на него и вводим команду:<br />
    `/react add BLOCK_BREAK bc3`<br />
  или вводим команду явно:
-   `/react add BLOCK_BREAK bb3 type:CHEST loc:world,100,60,100`<br />
+   `/react add BLOCK_BREAK bb3 block:CHEST loc:world,100,60,100`<br />
    `/react add bb3 a CANCEL_EVENT true`<br />
-   or<br />
+ или<br />
 ```
 BLOCK_BREAK:
   bb3:
-    block-type: CHEST
+    block: CHEST
     location: world,100,60,100
     actions:
     - CANCEL_EVENT=true
@@ -57,14 +59,25 @@ BLOCK_BREAK:
 `/react add BLOCK_BREAK bb4`<br />
 `/react add bb4 f COMPARE param:%blocktype% value1:DIRT value2:GRASS value3:STONE`<br />
 `/react add bb4 a CANCEL_EVENT true`<br />
-or<br />
+или<br />
 ```
 BLOCK_BREAK:
   bb4:
-    block-type: ''
+    block: ''
     flags:
     - COMPARE=param:%blocktype% value1:DIRT value2:GRASS value3:STONE
     actions:
     - CANCEL_EVENT=true
 ```
 
+5. Выводить сообщение при разрушении красной шерсти  
+`/react add BLOCK_BREAK break_red_wool block:{type:WOOL color:RED}`  
+`/react add break_red_wool a MESSAGE &cЭто была красивая красная шерсть...`  
+или  
+```
+BLOCK_BREAK:
+  break_red_wool:
+    block: type:WOOL color:RED
+    actions:
+    - MESSAGE=&cЭто была красивая красная шерсть...
+```
