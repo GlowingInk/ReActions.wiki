@@ -20,6 +20,7 @@ This activator is a logical extension of my plugins [MessageFilter](https://dev.
 
 |Placeholder| Description|
 |-----------|------------|
+|%message% | Source message |
 |%word1% ... %wordN%|Words in message|
 |%int1% ... %intN%|Integer number founds in message|
 |%num1% ... %numN%|Any number founds in message (including integers)|
