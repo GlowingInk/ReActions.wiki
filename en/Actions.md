@@ -69,3 +69,5 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [PLAYER_ID](Action-PLAYER_ID)| Obtaining the UUID of the player |
 | [FILE](Action-FILE)| Actions on the server files |
 | [GLIDE](Action-GLIDE)| Set the flight mode on Elytra |
+| [WALK_SPEED](Action-WALK_SPEED)| Set the player's walking speed |
+| [FLY_SPEED](Action-FLY_SPEED)| Set the player's Flying speed |
