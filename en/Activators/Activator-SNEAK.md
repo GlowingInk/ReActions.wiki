@@ -6,7 +6,7 @@ To create this activator, use the command:
 
 | Item | Possible Values ​​| Description |
 |------|-----------------|-------------|
-| `[sneak]` | `TRUE/FALSE/ANY` | The sneak mode, which will track the activator. <br /> The default is `sneak:ANY`. This means that the activator will work at any mode switching. |
+| `[sneak]` | `sneak:<TRUE/FALSE/ANY>` | The sneak mode, which will track the activator. <br /> The default is `sneak:ANY`. This means that the activator will work at any mode switching. |
 
 #### Temporary placeholders operating in this activator:
 
