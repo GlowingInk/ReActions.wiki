@@ -28,7 +28,7 @@ SNEAK:
     sneak: TRUE
     actions:
     - WALK_SPEED=speed:0
-    - MESSAGE =&cYou are not allowed to move when you sneak.
+    - MESSAGE=&cYou are not allowed to move when you sneak.
 ```
 2. Restore the player's movement speed when disabling sneaky mode: <br />
 `/react add SNEAK s2 sneak:false` <br />
