@@ -31,9 +31,9 @@ SNEAK:
     - MESSAGE =&cYou are not allowed to move when you sneak.
 ```
 2. Restore the player's movement speed when disabling sneaky mode: <br />
-`/react add SNEAK s sneak: false` <br />
-`/react add s a WALK_SPEED speed: 2` <br />
-`/react add s a MESSAGE & aYour speed has recovered.` <br />
+`/react add SNEAK s2 sneak:false` <br />
+`/react add s2 a WALK_SPEED speed:2` <br />
+`/react add s2 a MESSAGE &aYour speed has recovered.` <br />
 or
 ```
 SNEAK:
@@ -49,5 +49,5 @@ SNEAK:
   s3:
     sneak: ANY
     actions:
-    - broadcast=&ePlayer &a%player%& eggles the sneaking mode on & c&l%sneak%
+    - broadcast=&ePlayer &a%player%&eggles the sneaking mode on &c&l%sneak%
 ```

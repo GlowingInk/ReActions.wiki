@@ -32,9 +32,9 @@ SNEAK:
     - MESSAGE=&cВам запрещено двигаться, когда приседаете.
 ```
 2. Восстановим скорость движения игрока, когда он отключает крадущийся режим:<br />
-`/react add SNEAK s sneak:false`<br />
-`/react add s a WALK_SPEED speed:2`<br />
-`/react add s a MESSAGE &aВаша скорость восстановилась.`<br />
+`/react add SNEAK s2 sneak:false`<br />
+`/react add s2 a WALK_SPEED speed:2`<br />
+`/react add s2 a MESSAGE &aВаша скорость восстановилась.`<br />
 
 или
 ```
