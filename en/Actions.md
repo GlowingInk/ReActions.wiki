@@ -71,3 +71,4 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [GLIDE](Action-GLIDE)| Set the flight mode on Elytra |
 | [WALK_SPEED](Action-WALK_SPEED)| Set the player's walking speed |
 | [FLY_SPEED](Action-FLY_SPEED)| Set the player's Flying speed |
+| [IF_ELSE](Action-IF_ELSE)| Conditional operator |
