@@ -91,7 +91,7 @@ SNEAK:
             action1:{message=&cYou have risen}
         } 
 ```
-5. Multilevel activator.
+5. Multilevel action.
 ```
 SNEAK:
   s5:
