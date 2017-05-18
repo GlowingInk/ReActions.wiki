@@ -1,6 +1,6 @@
 Условный оператор.  Это действие полезно в случаях, когда нет желания создавать дополнительные активаторы. Или наоборот может позволить выбрать и перейти на один из множества активаторов.
 
-`IF_ELSE <if> <then:[text] | [ЗапускАктиватора]> <else:[text] | [ЗапускАктиватора]> [suffix]` 
+`IF_ELSE <if> <then:[text] | [ЗапускАктиватора] | [ЗапускДействий]> <else:[text] | [ЗапускАктиватора] | [ЗапускДействий]> [suffix]` 
 
 
 | Параметр | Значения параметра | Описание |
@@ -10,6 +10,7 @@
 |`<else>` |`else:<[text] / [ЗапускАктиватора]>` | Результат если условие не выполнилось |
 |`[suffix]`|`suffix:<text>`| Суфикс, добавляемый к плейсхолдеру `%ifelseresult%`. Он необходим, если нужно применить несколько действий `IF_ELSE` |
 |`[ЗапускАктиватора]`|`run:{activator:<ИдАктиватора>}` | Активатор EXEC, который будет запущен по отношениию к игроку, который выполнил это действие.<br />Поддерживаются все параметры для запуска активатора EXEC |
+ |`[ЗапускДействий]`|`run:{actions:{action1:{action=param} action2:{action=param} actionN:{action=param}}}` | Запуск действий, доступные в ReActions |
  
  #### Временные плейсхолдеры, устанавливаемые этим действием
  
@@ -63,7 +64,7 @@ COMMAND:
 3. Перенаправление на внешние активаторы
 ```
 SNEAK:
-  s:
+  s3:
     sneak: ANY
     actions:
     - 'IF_ELSE=if:{%sneak%==true} then:run:{activator:ifTrue} else:run:{activator:ifFalse}'
@@ -74,4 +75,51 @@ EXEC:
   ifFalse:
     actions:
     - 'MESSAGE=&6Player: &a%player% &eIF(&r%condition%&e) &cResult = FALSE'
+```
+
+4. Запуск действий.
+```
+SNEAK:
+  s4:
+    sneak: ANY
+    actions:
+    - IF_ELSE=
+        if:{%sneak%==true} 
+        then:run:actions:{
+            action1:{message=&aВы присели}
+        } 
+        else:run:actions:{
+            action1:{message=&aВы встали}
+        } 
+```
+5. Многоуровневый активатор.
+```
+SNEAK:
+  s5:
+    sneak: ANY
+    actions:
+    - 'IF_ELSE=
+        if:{%sneak%==true} 
+        then:run:actions:{
+            action1:{message=&6&lУровень1 TRUE}
+            action2:{cmd=say &6&lУровень1 TRUE}
+            action3:{IF_ELSE=
+                if:{3==2}
+                then:{message=&c&lУровень2 TRUE}
+                else:run:actions:{
+                    action1:{message=&c&lУровень2 FALSE}
+                    action2:{IF_ELSE=
+                        if:{2==2}
+                        then:run:actions:{
+                            action1:{broadcast=&e&lУровень3 TRUE}
+                        }
+                        else:{}
+                    }
+                }
+            }
+        } else:run:actions:{
+            action1:{message=&6&lУровень1 FALSE}
+            action2:{message=&6&lУровень1 FALSE 2}
+        }'
+
 ```

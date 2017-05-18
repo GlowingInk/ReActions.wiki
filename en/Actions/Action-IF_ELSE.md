@@ -1,6 +1,6 @@
 Conditional operator. This action is useful in cases where there is no desire to create additional activators. Or vice versa, it can allow you to choose and switch to one of the many activators.
 
-`IF_ELSE <if> <then:[text] | [RunActivator]> <else:[text] | [RunActivator]> [suffix]` 
+`IF_ELSE <if> <then:[text] | [RunActivator] | [RunActions]> <else:[text] | [RunActivator] | [RunActions]> [suffix]` 
 
 
 | Parameter | Values ​​of the | Description |
@@ -10,6 +10,7 @@ Conditional operator. This action is useful in cases where there is no desire to
 |`<else>` |`else:<[text] / [RunActivator]>` | Result if the condition is not fulfilled |
 |`[suffix]`|`suffix:<text>`| The suffix that is added to the placeholder `%ifelseresult%`. It is necessary if you need to apply several actions `IF_ELSE` |
 |`[RunActivator]`|`run:{activator:<IdActivator>}` | Activator EXEC, which will be launched in relation to the player who performed this action. <br /> All parameters are supported to run the activator EXEC |
+ |`[RunActions]`|`run:{actions:{action1:{action=param} action2:{action=param} actionN:{action=param}}}` | Run Actions allowed in the ReActions |
  
  #### Temporary placeholders set by this action
  
@@ -63,7 +64,7 @@ Test this activator by entering commands:<br />
 3. Redirecting to external activators
 ```
 SNEAK:
-  s:
+  s3:
     sneak: ANY
     actions:
     - 'IF_ELSE=if:{%sneak%==true} then:run:{activator:ifTrue} else:run:{activator:ifFalse}'
@@ -74,4 +75,50 @@ EXEC:
   ifFalse:
     actions:
     - 'MESSAGE=&6Player: &a%player% &eIF(&r%condition%&e) &cResult = FALSE'
+```
+4. Run Actions.
+```
+SNEAK:
+  s4:
+    sneak: ANY
+    actions:
+    - IF_ELSE=
+        if:{%sneak%==true} 
+        then:run:actions:{
+            action1:{message=&aYou sneak}
+        } 
+        else:run:actions:{
+            action1:{message=&cYou have risen}
+        } 
+```
+5. Multilevel activator.
+```
+SNEAK:
+  s5:
+    sneak: ANY
+    actions:
+    - 'IF_ELSE=
+        if:{%sneak%==true} 
+        then:run:actions:{
+            action1:{message=&6&lLevel1 TRUE}
+            action2:{cmd=say &6&lLevel1 TRUE}
+            action3:{IF_ELSE=
+                if:{3==2}
+                then:{message=&c&lLevel2 TRUE}
+                else:run:actions:{
+                    action1:{message=&c&lLevel2 FALSE}
+                    action2:{IF_ELSE=
+                        if:{2==2}
+                        then:run:actions:{
+                            action1:{broadcast=&e&lLevel3 TRUE}
+                        }
+                        else:{}
+                    }
+                }
+            }
+        } else:run:actions:{
+            action1:{message=&6&lLevel1 FALSE}
+            action2:{message=&6&lLevel1 FALSE 2}
+        }'
+
 ```
