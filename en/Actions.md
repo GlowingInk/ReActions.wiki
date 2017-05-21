@@ -72,3 +72,5 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [WALK_SPEED](Action-WALK_SPEED)| Set the player's walking speed |
 | [FLY_SPEED](Action-FLY_SPEED)| Set the player's Flying speed |
 | [IF_ELSE](Action-IF_ELSE)| Conditional operator |
+
+<!-- menu:top:2 -->

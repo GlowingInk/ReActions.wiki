@@ -60,3 +60,5 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | FLY_SPEED | `<FlySpeedValue>` | Check the player's flight speed. (`0..10`) |
 | WALK_SPEED | `<WalkSpeedValue>` | Check the player's walk speed. (`0..10`) |
 | BLOCK | `loc:<Location> block:<blockType>` | Check type of specified block. |
+
+<!-- menu:top:3 -->

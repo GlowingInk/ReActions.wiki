@@ -12,3 +12,5 @@ Documentations available on:
 * [ReActions Wiki](https://github.com/Redolith/ReActions/wiki) *Under Construction*
 * [ReActions Help Site (English)](http://reactions.fromgate.me/)
 * [Help file](https://www.dropbox.com/s/ci1qp9r52yky1vt/ReActions.chm?dl=1)
+
+<!-- menu:top:4 -->
