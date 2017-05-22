@@ -80,4 +80,4 @@ BUTTON:
 /react add action MENU_ITEM menu:test
 ```
 
-<!-- menu:sidebar -->
+<!-- menu:advanced -->

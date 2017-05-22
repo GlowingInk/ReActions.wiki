@@ -14,4 +14,4 @@ You can define time in seconds - just use number. But if you need other units yo
 * `XXms` — XX milliseconds. (1000ms - one thousand milliseconds = one second)
 * `[Xd] [XXh] [XXm] [XXs] [XXms]` — complex format, you can define "1d 3m" (one day and three minutes), for example.
 
-<!-- menu:sidebar -->
+<!-- menu:advanced -->

@@ -133,4 +133,4 @@ MySQL:
 
 <!-- path:mysql/ -->
 
-<!-- menu:sidebar -->
+<!-- menu:advanced -->
