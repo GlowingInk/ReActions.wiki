@@ -48,3 +48,5 @@ For example, you can type command `/react add activator action TP %here%` instea
 |Target block location|`%view%`<br />`%viewpoint%`|Location of block that is pointed by cursor.
 |Selected block location|`%selection%`<br />`%select%`<br />`%sel%`|Location of block that was selected using `/react select` command.<br />You must point your cursor to required block, type command `/react select`. Than you will be able to use `%select%` placeholder in parameters of the `/react add` command. |
  
+
+<!-- menu:sidebar -->

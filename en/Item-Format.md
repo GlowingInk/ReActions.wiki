@@ -42,3 +42,5 @@ You need to remove "special boots" from inventory. `IRON_BOOTS` with lore contai
 Here is action  that will remove this item: 
  
 `ITEM_REMOVE_INVENTORY type:IRON_BOOTS lore:{Boots.*\n.*\n.*nanotech.*}`
+
+<!-- menu:sidebar -->

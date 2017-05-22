@@ -79,3 +79,5 @@ BUTTON:
 /react set menu id:test item3:DIRT activator3:exec2
 /react add action MENU_ITEM menu:test
 ```
+
+<!-- menu:sidebar -->

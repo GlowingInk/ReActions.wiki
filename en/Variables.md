@@ -27,3 +27,5 @@ There's some actions and flags that implements variable support.
 |VAR_PLAYER_LOWER | Checks is personal variable lower than given value. Parameters: `id:<id> value:<value>`|
 |VAR_MATCH | Check is value of provided variable is matches (using Regualar Expressions) to provided value|
 |VAR_PLAYER_MATCH | Check is value of provided personal variable is matches (using Regualar Expressions) to provided value |
+
+<!-- menu:sidebar -->

@@ -13,3 +13,5 @@ You can define time in seconds - just use number. But if you need other units yo
 * `XXt` — XX ticks, 1 ticks is equal to 1/20 of second or 50 milliseconds (40t — forty ticks = two seconds)
 * `XXms` — XX milliseconds. (1000ms - one thousand milliseconds = one second)
 * `[Xd] [XXh] [XXm] [XXs] [XXms]` — complex format, you can define "1d 3m" (one day and three minutes), for example.
+
+<!-- menu:sidebar -->

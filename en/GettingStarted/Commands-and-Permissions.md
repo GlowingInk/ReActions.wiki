@@ -28,3 +28,4 @@ Main command of plugin is `/react`. Aliases: `/rea`, `/ra`
 | `/exec <ActivatorId> [player:<PlayerSelector>] [delay:<Time>]` | Execute EXEC-activator | `reactions.run` |
 
 <!-- menu:sidebar:0 -->
+<!-- path:getting-started/commands/ -->

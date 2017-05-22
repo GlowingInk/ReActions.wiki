@@ -13,3 +13,5 @@ INGAME: # Timer type. INGAME is bounded to in-game time.
     paused: 'false' # if "true" - timer is not active
     activator: timexec # EXEC activator that will be executed
 ```
+
+<!-- menu:sidebar -->

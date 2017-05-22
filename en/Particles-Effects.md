@@ -15,3 +15,6 @@ with additional plugin [PlayEffect](https://dev.bukkit.org/projects/playeffect).
 ## More effects!
 
 You can increase number of effect using plugin [PlayEffect](https://dev.bukkit.org/projects/playeffect). This plugin contains a lot of additional effects, syntax of it is similar to ReActions syntax and all parameters of PlayEffect could be used in every part of ReActions that plays visual effects.
+
+
+<!-- menu:sidebar -->

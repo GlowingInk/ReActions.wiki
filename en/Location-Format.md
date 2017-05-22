@@ -17,3 +17,6 @@ Some activators creates temporary [placeholder](Placeholders), which contains a 
 For example, if you need to perform something in location higher than mob location you can define this location with this string: `loc:%moblocation% add-vector:0,5,0`
 
 Or, may be, you need a random location around clicked mob: `loc:%moblocation% radius:10` 
+
+
+<!-- menu:sidebar -->

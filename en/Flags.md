@@ -62,3 +62,4 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | BLOCK | `loc:<Location> block:<blockType>` | Check type of specified block. |
 
 <!-- menu:top:3 -->
+<!-- menu:sidebar:4 -->

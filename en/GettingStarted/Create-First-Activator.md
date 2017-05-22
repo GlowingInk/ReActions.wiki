@@ -30,3 +30,7 @@ BUTTON:
 [![Video tutorial](https://img.youtube.com/vi/uVgS6oJPr4Q/maxresdefault.jpg)](https://www.youtube.com/watch?v=uVgS6oJPr4Q)
 
 You can find more ReActions tutorials in this playlist.
+
+<!-- path:getting-started/ -->
+<!-- How to create activators -->
+<!-- menu:sidebar:1 -->

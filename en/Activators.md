@@ -44,4 +44,4 @@ checks for certain conditions (flags) and performs some actions.
 | [SNEAK](Activator-SNEAK)       | Changing sneak mode |
 
 <!-- menu:top:1 -->
-<!-- menu:sidebar:1 -->
+<!-- menu:sidebar:2 -->

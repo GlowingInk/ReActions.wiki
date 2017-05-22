@@ -33,3 +33,5 @@ You can control your timers in ReActions activators by using flags and actions:
 * [TIMER_STOP](Action-TIMER_STOP) — Action. Stops execution of timer. Parameter: `timer:<timerId>`
 * [TIMER_RESUME](Action-TIMER_RESUME) — Action. Resumes execution of stopped timer. Parameter: `timer:<timerId>`
 * [TIMER_ACTIVE](Flags) — Flag. Checks activity state of defined timer. Returns false if timer is paused. Parameter: `<timerId>` 
+
+<!-- menu:sidebar -->
