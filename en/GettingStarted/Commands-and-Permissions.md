@@ -26,3 +26,5 @@ Main command of plugin is `/react`. Aliases: `/rea`, `/ra`
 | `/react run activator:<ActivatorId> [Parameters]`| Executed EXEC-activator. | `reactions.run` |
 | `/react select` | Select block, that you looking on. You can use placeholder %select% when you type commands to point to the selected location. <br /> Example: `/react add Activator action TP %select%` <br /> This command will add teleport action to activator Activator and will replace %select% with selected locations | `reactions.select` |
 | `/exec <ActivatorId> [player:<PlayerSelector>] [delay:<Time>]` | Execute EXEC-activator | `reactions.run` |
+
+<!-- menu:sidebar:0 -->
