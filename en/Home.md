@@ -36,9 +36,7 @@ Sometime I receive a question: why I should use ReActions instead of any scripti
 
 ## Download ReActions
 
-[Download release (from BukkitDev)](https://dev.bukkit.org/bukkit-plugins/reactions/)
-
-[Download dev builds (from CircleCI) ![Snapshot](https://circleci.com/gh/Redolith/ReActions.svg?style=shield&circle-token=2bb628276a494b5ac51ec0a0ae4deda896b6f3e3)](https://circleci.com/gh/Redolith/ReActions)
+You can find all download links on the [download page](Downloads).
 
 <!--- path:/ -->
 
