@@ -2,6 +2,7 @@ ReActions uses a special item format to describe items. You can create new items
 
 `[BasicItem] [Enchantment] [Name] [Lore] [Parameters] [Regex]`<br />
 
+## Parameters
 
 | Element | Possible values | Description |
 | ------- | --------------- | ----------- |
