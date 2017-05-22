@@ -1,6 +1,6 @@
 ReActions uses a special item format to describe items. You can create new items, compare and store items as variables.
 
-`[BasicItem] [Enchantment] [Name] [Lore] [Parameters] [Regex]`<br />
+`[BasicItem] [Enchantment] [Name] [Lore] [Parameters] [Regex]`
 
 ## Parameters
 
