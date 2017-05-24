@@ -30,26 +30,26 @@ BLOCK_BREAK:
       - CANCEL_EVENT=true
 ```
  2. The ban on the destruction of all chests in the world:<br />
- `/react add BLOCK_BREAK bb2 block:CHEST`<br />
+ `/react add BLOCK_BREAK bb2 block:type:CHEST`<br />
  `/react add bb2 a CANCEL_EVENT true`<br />
   or<br />
 ```
 BLOCK_BREAK:
   bb2:
-    block: CHEST
+    block: type:CHEST
     actions:
     - CANCEL_EVENT=true
 ```
  3. Prohibition of the destruction of one chest. We put the chest at the right point, look at it and enter the command:<br />
    `/react add BLOCK_BREAK bc3`<br />
  Or we enter the command explicitly:
-   `/react add BLOCK_BREAK bb3 block:CHEST loc:world,100,60,100`<br />
+   `/react add BLOCK_BREAK bb3 block:type:CHEST loc:world,100,60,100`<br />
    `/react add bb3 a CANCEL_EVENT true`<br />
    or<br />
 ```
 BLOCK_BREAK:
   bb3:
-    block: CHEST
+    block: type:CHEST
     location: world,100,60,100
     actions:
     - CANCEL_EVENT=true
