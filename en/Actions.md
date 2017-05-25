@@ -18,6 +18,7 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [TOWN_KICK](Action-TOWN_KICK) | Exclude player from the Towny's town |
 | [ITEM_GIVE](Action-ITEM_GIVE) | Give item to player |
 | [ITEM_SLOT](Action-ITEM_SLOT) | Put item in provided inventory slot |
+| [ITEM_SLOT_VIEW](Action-ITEM_SLOT_VIEW) | Get information about an item in a given slot |
 | [ITEM_REMOVE](Action-ITEM_REMOVE) | Remove item from the player's hand |
 | [ITEM_REMOVE_INVENTORY](Action-ITEM_REMOVE_INVENTORY) | Remove item from the player's inventory |
 | [ITEM_DROP](Action-ITEM_DROP) | Drop items around defined location |
