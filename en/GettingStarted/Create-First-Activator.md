@@ -32,5 +32,5 @@ BUTTON:
 You can find more ReActions tutorials in this playlist.
 
 <!-- path:getting-started/tutorial/ -->
-<!-- How to create activators -->
+<!-- title:How to create activators -->
 <!-- menu:sidebar:2 -->

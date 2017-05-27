@@ -36,5 +36,5 @@ ReActions is compatible with some third-party plugins. All dependencies are soft
 * [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) — packet control library, required to handle messages sent to players 
 
 <!-- path:getting-started/tutorial/ -->
-<!-- General Information -->
+<!-- title:General Information -->
 <!-- menu:sidebar:0 -->
