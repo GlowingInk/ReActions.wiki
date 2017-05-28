@@ -36,6 +36,10 @@ Some activators, actions or flags provides additional local (temporary) placehol
 ## Flag-placeholders
 In addition all flags are... also could be used as placeholders. Just add "_flag" to flag's name and you'll get a flag-placeholder. For example, placeholder %time_flag% will replaced with values of flag `TIME` if this flag is used in activator.
 
+## PlaceholderAPI supported placeholder
+If you use plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) on your server you can use placeholders provided by this plugin in any activators, actions or flags.
+
+
 # Command line placeholders
 There are some placeholder that could be used only in command line when you add new actions, flags or activators. This kind of placeholders created to made editing process easy.
 
