@@ -33,7 +33,8 @@ ReActions is compatible with some third-party plugins. All dependencies are soft
 * [RacesAndClasses](https://dev.bukkit.org/projects/racesandclasses) — you can change/check player’s class and race.
 * [PlayEffect](https://dev.bukkit.org/projects/playeffect) — you can play particles effects.
 * [Craftconomy3](https://dev.bukkit.org/projects/craftconomy) — advanced economy features, multiple currency support.
-* [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) — packet control library, required to handle messages sent to players 
+* [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) — packet control library, required to handle messages sent to players
+* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) — additional placehdolers 
 
 <!-- path:getting-started/tutorial/ -->
 <!-- title:General Information -->
