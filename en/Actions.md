@@ -76,3 +76,4 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 
 <!-- menu:top:2 -->
 <!-- menu:sidebar:3 -->
+<!-- menu:actions:0 -->
