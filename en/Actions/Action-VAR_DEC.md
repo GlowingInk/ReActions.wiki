@@ -5,7 +5,7 @@ Subtract value from the specified variable. This actions will work only if varia
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|
 |`<id>`|`<Id>` | Identifier of the variable |
-|`<value>`|`<Value>`| Number that will subracted |
+|`<value>`|`<Value>`| Number that will subtracted |
 |`[player]`|`player:<Player>`| Player name (to access to personal player variable) |
  
 
