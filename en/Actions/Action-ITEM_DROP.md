@@ -7,8 +7,8 @@ Spawn items in specified point.
 |`<item>`|`item:`[`<Item>`](Item-Format)<br />`item:`[`<ItemSet>`](Item-Set-Format) |Item(s) to spawn |
 |`<location>`|`loc:`[`<Location>`](Location-Format)| Сoordinates of spawn point
 |`[radius]`|`radius:<Number>`|The radius within which the items are scattered |
-|`[scatter]`|`scatter:<true \| false>`| Should items be scattered? | 
-|`[land]`|`land:<true \| false>`| Should items be landed? By default - true |
+|`[scatter]`|`scatter:<true / false>`| Should items be scattered? | 
+|`[land]`|`land:<true / false>`| Should items be landed? By default - true |
  
 #### Temporary placeholders provided by this action
 |Placeholder| Description|

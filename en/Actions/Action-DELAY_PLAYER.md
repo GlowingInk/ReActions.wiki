@@ -8,7 +8,7 @@ Set value of specified delay (sets estimated time). This action is used in bound
 |`<id>` |`id:<DelayId>` |Delay id, that should be set |
 |`<delayTime>` |`time:<Time>` |Value that should be got by delay |
 |`[player]` |`player<Player>` |Player name to set player's personal variable. If omitted current player name will be used |
-|`[add]` |`add:<true \| false>` | Add provide time value to current delay time, if it already active
+|`[add]` |`add:<true / false>` | Add provide time value to current delay time, if it already active
 
 
 #### Temporary placeholders provided by this action

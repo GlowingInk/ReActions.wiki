@@ -5,7 +5,7 @@ This action is used when you need to perform actions on the server files.
 
 | Element | Possible Values ​​| Description |
 |---------|-----------------|-------------|
-| `action` | `action:[remove \| copy \| move]` | Action on the file. |
+| `action` | `action:[remove / copy / move]` | Action on the file. |
 | `fileName` | `filename:[Path]<File.Ext>` | The path to the file or directory. The path is relative to the server root. When specifying a directory, you must be careful not to delete the files |
 |`fileNameTo`| `{...}` | The destination path to copy or move file. The path is relative to the server root.  |
 
