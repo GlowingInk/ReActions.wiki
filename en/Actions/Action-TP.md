@@ -6,7 +6,7 @@ Teleportation to the specified point or at a random point within a certain radiu
 |---------|------|------------|
 |\<location\>|`loc:<Location>`|Destination location|
 |\[radius\]|`radius:<number>`|The radius of the circle, within which a random point will be chosen, and the player will be teleported there|
-|\[land\]|`land:<true\|false>`|While teleporting to a random point (radius is set) - should we land the player. By default - true|
+|\[land\]|`land:<true / false>`|While teleporting to a random point (radius is set) - should we land the player. By default - true|
 |\[effect\]|`effect:<particleEffectID>`|Particle effect, which will be played in the destination point (for example: smoke). List of particle effects|
 
  
