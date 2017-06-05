@@ -45,3 +45,4 @@ checks for certain conditions (flags) and performs some actions.
 
 <!-- menu:top:1 -->
 <!-- menu:sidebar:2 -->
+<!-- menu:activators:0 -->
