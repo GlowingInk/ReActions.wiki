@@ -14,7 +14,7 @@ This action is used when you need to pull out point data from the text
 
 |Placeholder| Description |
 |-----------|-------------|
-|%[prefix]groupNM%<br />%[prefix]group:N:M%<br />%[prefix]group_N_M%|The result of the action of the `REGEX` action. **N** is the sequence number of occurrences in the text `(0 ... N)`, **M** - the ordinal number of the elements of the group `(0 ... M)`. |
+|`%[prefix]groupNM%`<br />`%[prefix]group:N:M%`<br />`%[prefix]group_N_M%`|The result of the action of the `REGEX` action. **N** is the sequence number of occurrences in the text `(0 ... N)`, **M** - the ordinal number of the elements of the group `(0 ... M)`. |
 
  #### Examples
 
