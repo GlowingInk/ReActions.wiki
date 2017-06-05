@@ -8,5 +8,5 @@ Supported blocks: `LEVER`, `WOODEN_DOOR`, `TRAP_DOOR`, `FENCE_GATE`, `IRON_DOOR_
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|
 |`<location>`|`loc:`[`<Location>`](Location-Format) | Location of block |
-|`<power>` | `power:<ON \| OFF \| TOGGLE>` | New state of redstone-power. `TOGGLE` value will change state to opposite.
+|`<power>` | `power:<ON / OFF / TOGGLE>` | New state of redstone-power. `TOGGLE` value will change state to opposite.
  

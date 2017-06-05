@@ -7,8 +7,8 @@ Place item into provided inventory slot
 |`<item>` |[`item:<Item>`](Item-Format)| Item to put into provided slot |
 |`<item>`|AIR| Use item "AIR" (or "NULL") to clear provided slot. |
 |`<Slot>`|`slot:<Number:0..35>` | Inventory slot number |
-|`<Slot>`|`slot:<helmet \| chestplate \| leggins \| boots>` | Armor inventory name |
-|`[OldItem]`| `exist:<drop \| undress \| keep>` | What to do with existed item (item located in provided slot):<br />· `drop` - drop near the player<br />· `undress` - move item into another slot of inventory<br />· `keep` - don't put new item in slot |
+|`<Slot>`|`slot:<helmet / chestplate / leggins / boots>` | Armor inventory name |
+|`[OldItem]`| `exist:<drop / undress / keep>` | What to do with existed item (item located in provided slot):<br />· `drop` - drop near the player<br />· `undress` - move item into another slot of inventory<br />· `keep` - don't put new item in slot |
  
 #### Temporary placeholders provided by this action
 |Placeholder| Description|

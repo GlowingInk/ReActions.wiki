@@ -14,7 +14,7 @@ You can configure list of this blocks in plugin [configuration file](Plugin-Conf
 |`<damage>` |`damage:<number>` | Damage amount that target entity (mob, player) will receive |
 |`<damage>` |`damage:<min>-<max>` | Random damage amount that target entity (mob, player) will receive
 |`[hitOnlyOne]`|`singlehit:<true/false>`| Hit only first entity or all entities found in shot-line |
-|`[execActivator]`|`run:{activator:<ActivatorId> playeronly:<true \|false>` | Run EXEC-activator<br />If `playeronly` (default value - `true`) is set to `false` EXEC-activator will be exectuted relatively to mobs<br />All parameters of EXEC-activators are supproted |
+|`[execActivator]`|`run:{activator:<ActivatorId> playeronly:<true / false>` | Run EXEC-activator<br />If `playeronly` (default value - `true`) is set to `false` EXEC-activator will be exectuted relatively to mobs<br />All parameters of EXEC-activators are supproted |
  
  #### Temporary placeholders provided by this action
  This placeholders are temporary variables that will be set to activator defined in `run` parameter
