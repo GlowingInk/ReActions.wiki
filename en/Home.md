@@ -39,5 +39,3 @@ Sometime I receive a question: why I should use ReActions instead of any scripti
 You can find all download links on the [download page](Downloads).
 
 <!--- path:/ -->
-
-<!-- menu:top:0 -->

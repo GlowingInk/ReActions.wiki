@@ -61,4 +61,6 @@ Actions that supports item sets:
 * [ITEM_GIVE_INV](Action-ITEM_GIVE_INV)
 * [MOB_SPAWN](Action-MOB_SPAWN)
 
+<!-- path:general/items/ -->
 <!-- menu:sidebar -->
+<!-- menu:advanced -->

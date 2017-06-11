@@ -24,7 +24,7 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | REGION_MEMBER | `[<World>.]<RegionName>` | Is player member of region? |
 | REGION_OWNER | `[<World>.]<RegionName>` | Is player owner of defined region? |
 | REGION_STATE | `[<World>.]<RegionName.FlagName.FlagValue>[/<GroupName>]` | Check flag value in the region <br />[`<FlagName>`](http://wiki.sk89q.com/wiki/WorldGuard/Regions/Flags)<br />GroupName List: `all`, `members`, `owners`, `nonmembers`, `nonowners` |
-| GAMEMODE| `<survival \| creative \| adventure>` | Check player's gamemode |
+| GAMEMODE| `<survival / creative / adventure>` | Check player's gamemode |
 | FOODLEVEL| `<FoodLevel>`| Check food level|
 | XP| `<XPValue>`| Check player total experience|
 | LEVEL| `<LevelValue>`| Check player experience level|
@@ -35,7 +35,7 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | WALK_BLOCK| `<BlockType>`| Player is walking on the defined block?
 | DIRECTION|`<Direction>`| Check is player directed to...?<br />Possible direction values:<br />• NORTH<br />• NORTHEAST<br />• NORTHWEST<br />• SOUTH<br />• SOUTHEAST<br />• SOUTHWEST<br />• EAST<br />• WEST
 | EXECUTE_STOP | `<ActivatorId>` | Check stopped-state of delayed EXEC activator |
-| WEATHER| `<rain \| thunder \| clear>`| Check weather state around player |
+| WEATHER| `<rain / thunder / clear>`| Check weather state around player |
 | TIMER_ACTIVE | `<TimerId>`| Check active state of defined timer. Returns false if timer is paused |
 | SQL_CHECK | `query:{SELECT...} value:<value> column:<column>` | Compares result of SQL-query with provided value. |
 | SQL_RESULT | `query:{SELECT...}`| Check is result of SQL-query returns data. If result is empty flag will return false |

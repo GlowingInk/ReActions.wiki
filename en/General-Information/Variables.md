@@ -28,4 +28,5 @@ There's some actions and flags that implements variable support.
 |VAR_MATCH | Check is value of provided variable is matches (using Regualar Expressions) to provided value|
 |VAR_PLAYER_MATCH | Check is value of provided personal variable is matches (using Regualar Expressions) to provided value |
 
+<!-- path:general/variables/ -->
 <!-- menu:advanced -->
