@@ -1,4 +1,4 @@
-#####Links
+**Links**:  
 [Download](Download) | [Support](Support) | [Twitter](https://twitter.com/fromgate) | [VK](https://vk.com/fromgate) | [MinecraftMain Blog](http://minecraftmain.ru)   
 
 
