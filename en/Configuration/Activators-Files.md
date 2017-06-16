@@ -26,4 +26,4 @@ BUTTON:  # Activator type
     - SOUND=NOTE_PIANO  # Play sound effect
   ```
   
-  <!-- menu:configuration -->
+  <!-- menu:config -->
