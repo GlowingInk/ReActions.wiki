@@ -20,4 +20,4 @@ Or, may be, you need a random location around clicked mob: `loc:%moblocation% ra
 
 <!-- path:general/location/ -->
 <!-- menu:sidebar -->
-<!-- menu:advanced -->
+<!-- menu:advanced:4 -->

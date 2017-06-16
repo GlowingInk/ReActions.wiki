@@ -32,4 +32,4 @@ But sometime you need to list few players. Here is format:
 * `loc:`[`<Location>`](Location-Format)` radius:<Number>` – Players in area around the location (player distance from provided location limited by radius
  
 <!-- path:general/player-selector/ -->
-<!-- menu:advanced -->
+<!-- menu:advanced:9 -->

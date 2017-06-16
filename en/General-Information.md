@@ -40,3 +40,4 @@ ReActions is compatible with some third-party plugins. All dependencies are soft
 <!-- path:general/ -->
 <!-- title:General Information -->
 <!-- menu:sidebar:0 -->
+<!-- menu:advanced:0 -->

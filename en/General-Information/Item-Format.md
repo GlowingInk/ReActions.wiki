@@ -63,4 +63,4 @@ Actions that supports item sets:
 
 <!-- path:general/items/ -->
 <!-- menu:sidebar -->
-<!-- menu:advanced -->
+<!-- menu:advanced:3 -->

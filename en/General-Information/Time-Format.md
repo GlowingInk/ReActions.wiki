@@ -15,4 +15,4 @@ You can define time in seconds - just use number. But if you need other units yo
 * `[Xd] [XXh] [XXm] [XXs] [XXms]` — complex format, you can define "1d 3m" (one day and three minutes), for example.
 
 <!-- path:general/time/ -->
-<!-- menu:advanced -->
+<!-- menu:advanced:5 -->
