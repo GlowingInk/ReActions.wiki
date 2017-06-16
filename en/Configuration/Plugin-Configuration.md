@@ -26,4 +26,12 @@ MySQL: # MySQL configuration
   codepage: ''
 ```
 
+## Other configuration files
+There are additional files used to store configuration data of:
+* [Activators](Activators-Files)
+* [Locations](Locations-Files)
+* [Timers](Timers-Files.md)
+
+
 <!-- menu:sidebar -->
+<!-- menu:configuration:0 -->

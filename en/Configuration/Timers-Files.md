@@ -14,4 +14,4 @@ INGAME: # Timer type. INGAME is bounded to in-game time.
     activator: timexec # EXEC activator that will be executed
 ```
 
-<!-- menu:sidebar -->
+<!-- menu:configuration:0 -->

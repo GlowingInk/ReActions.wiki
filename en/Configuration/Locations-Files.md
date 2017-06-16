@@ -26,4 +26,4 @@ location3:
 
 ```
 
-<!-- menu:sidebar -->
+<!-- menu:configuration -->
