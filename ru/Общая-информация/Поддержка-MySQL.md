@@ -128,4 +128,5 @@ MySQL:
   password: root      # пароль
 ```
 
-<!-- path:mysql/ -->
+<!-- path:general/mysql/ -->
+<!-- menu:advanced:100 -->
