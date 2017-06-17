@@ -26,5 +26,4 @@ MySQL: # MySQL configuration
   codepage: ''
 ```
 
-<!-- menu:sidebar -->
 <!-- menu:config:1 -->
