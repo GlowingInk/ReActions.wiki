@@ -29,7 +29,7 @@ BUTTON:
 ## Video tutorial
 [![Video tutorial](https://img.youtube.com/vi/uVgS6oJPr4Q/maxresdefault.jpg)](https://www.youtube.com/watch?v=uVgS6oJPr4Q)
 
-You can find more ReActions tutorials in this playlist.
+You can find more ReActions tutorials in this [playlist](https://www.youtube.com/watch?v=WIRj0wMdkYM&list=PLlAz3KfoBuy8UCacPVMPNjz1H7XnkKo6x).
 
 <!-- path:getting-started/tutorial/ -->
 <!-- title:How to create activators -->
