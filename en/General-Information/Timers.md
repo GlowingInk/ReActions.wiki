@@ -14,18 +14,14 @@ To define server time (or real time) timer you need to define time using cron fo
 ReActions added one trait to this format. If you using command you need to replace spaces with character "_". But you can use space and "_" if you editing activators.yml file manually.
 
 #### Examples
-```
-/react add timer TIMER1 timer-type:ingame activator:EXEC1 time:07:00 player:all — this command will add a timer named TIMER1 that will execute activator:EXEC1 every Minecraft-day at 07:00 (dawn)
-/react add timer EveryTenMin timer-type:server activator:TenMin time:0_0/10_*_*_*_? player:all — This command will create timer based on server time that will execute every ten minutes (for example at: 00:00, 00:10, 00:20 etc.) 
-```
- 
+* `/react add timer TIMER1 timer-type:ingame activator:EXEC1 time:07:00 player:all` — this command will add a timer named TIMER1 that will execute activator:EXEC1 every Minecraft-day at 07:00 (dawn)
+* `/react add timer EveryTenMin timer-type:server activator:TenMin time:0_0/10_*_*_*_? player:all` — This command will create timer based on server time that will execute every ten minutes (for example at: 00:00, 00:10, 00:20 etc.) 
+
 
 ## Commands
-`/react add timer <name> activator:<exec> timer-type:<INGAME|SERVER> time:<HH:MM,HH:MM|*_*_*_*_*_?> [player:<player>] [world:<world>]` — Add new timer
-
-`/react list timer [page]` — List timers
-
-`/react remove timer <id>` — Remove timers
+* `/react add timer <name> activator:<exec> timer-type:<INGAME|SERVER> time:<HH:MM,HH:MM|*_*_*_*_*_?> [player:<player>] [world:<world>]` — Add new timer
+* `/react list timer [page]` — List timers
+* `/react remove timer <id>` — Remove timers
 
 
 ## Timer actions and flags
