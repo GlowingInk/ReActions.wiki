@@ -8,7 +8,7 @@ There's some actions and flags that implements variable support.
 |[VAR_SET](Action-VAR_SET) | Create global variable. Parameters: `id:<id> value:<value>` |
 |[VAR_PLAYER_SET](Action-VAR_PLAYER_SET) | Create personal variable. Parameters: `id:<id> value:<value>`|
 |[VAR_CLEAR](Action-VAR_CLEAR) | Remove global variable. Parameter: `id:<id>` |
-|[VAR_PLAYER_CLEAR](Action-VAR_PLAYER_CLEAR) | Remove personal varibale. Parameter: `id:<id>`|
+|[VAR_PLAYER_CLEAR](Action-VAR_PLAYER_CLEAR) | Remove personal variable. Parameter: `id:<id>`|
 |[VAR_INC](Action-VAR_INC) | Increase global variable value. Parameters: `id:<id> value:<value>`|
 |[VAR_PLAYER_INC](Action-VAR_PLAYER_INC) | Increase personal variable value. Parameters: `id:<id> value:<value>`|
 |[VAR_DEC](Action-VAR_DEC) | Decrease global variable value. Parameters: `id:<id> value:<value>`|
