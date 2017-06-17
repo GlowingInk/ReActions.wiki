@@ -6,7 +6,7 @@ ReActions use couple of files to store specific information. Most of them could 
 |--------|-------------|
 | [`config.yml`](Plugin-Configuration) | Plugin configuration |
 | [`activators/*.yaml`](Activators-Files) | Activators |
-| [`locations.yml`](Locations-Files) | Activators |
+| [`locations.yml`](Locations-Files) | Locations |
 | [`timers.yml`](Timers-Files) | Timers |
 
 
