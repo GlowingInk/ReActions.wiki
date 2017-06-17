@@ -1,4 +1,4 @@
-Activators stored in *.yml files inside /ReActions/activators/ folders of your server.
+Activators stored in *.yml files inside /ReActions/activators/ folder of your server.
 One file represents a group of activators. Amount of files is unlimited. 
 
 ## File example
