@@ -1,4 +1,4 @@
-## v0.10.0 (Under construction)
+## v0.10.0
 * New activator: [ENTITY_CLICK](Activator-ENTITY_CLICK)
 * New activator: [FLIGHT](Activator-FLIGHT)
 * New activator: [DROP](Activator-DROP)
