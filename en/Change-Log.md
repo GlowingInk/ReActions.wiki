@@ -14,7 +14,6 @@
 * New action: [IF_ELSE](Action-IF_ELSE)
 * New action: [WALK_SPEED](Action-WALK_SPEED) 
 * New action: [FLY_SPEED](Action-FLY_SPEED) 
-* New action: [SNEAK](Action-SNEAK)
 * New [flags](Flags): FLY_SPEED, WALK_SPEED, STATE, REGION_STATE
 * Action CMD_OP is safer now
 * Added placeholder `%raw:..%` to keep other placeholders unreplaced
