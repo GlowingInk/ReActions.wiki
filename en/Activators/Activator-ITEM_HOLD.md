@@ -1,7 +1,7 @@
 This activator is linked to defined item and executing while player holding it in hand (every 3 seconds).
  
 To create use command:
-`/react add ITEM_HOLD <ActivatorId> `[`<Item>`](Activator-ITEM_HOLD)
+`/react add ITEM_HOLD <ActivatorId> `[`<Item>`](Item-Format)
 
 #### Temporary placeholders provided by this activator
 |Placeholder| Description|

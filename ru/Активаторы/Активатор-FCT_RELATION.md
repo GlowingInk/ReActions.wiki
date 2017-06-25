@@ -1,10 +1,12 @@
-This activator is initiates when relationship between two factions is changed.
- 
-`/react add FCT_RELATION <ActivatorId> faction1:<FactionName | Any> faction2:<FactionName | Any> newrealtion:<NewRelation | Any> oldrealtion:<NewRelation | Any>`
+Этот активатор выполняется когда, происходит смена отношений между двумя фракциями.
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+Чтобы создать активатор надо воспользоваться командой:
+ 
+`/react add FCT_RELATION <ИмяАктиватора> faction1:<НазваниеФракции | Any> faction2:<НазваниеФракции | Any> newrealtion:<НовыеОтношения | Any> oldrealtion:<СтарыеОтношения | Any>`
+
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%faction1%,<br /> %faction2% | Names of the factions |
-|%oldrelation% | Old relations between factions |
-|%newrelation% | New relations between factions |
+|%faction1%,<br /> %faction2% | Названия фракций |
+|%oldrelation% | Старые отношения между фракциями |
+|%newrelation% | Новые отношения между фракциями |

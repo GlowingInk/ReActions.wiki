@@ -1,7 +1,7 @@
-This activator could be defined only in bound with a placed stone or wooden button.
-To create it you must look at the button and type command:
+Этот активатор привязывается к деревянным или каменным кнопкам.
+
+Чтобы создать его нужно посмотреть (направить прицел) на кнопку и написать команду:
  
-`/react add button <ActivatorId>`
+`/react add button <ИмяАктиватора>`
  
-Button-activator will be activated when player presses a button.
-Private state of buttons is ignored: every player could use activators.
+Активатор-кнопка будет активирован при нажатии на эту кнопку, при этом запрет использования кнопки другим плагином (приват) будет игнорироваться — т.е. воспользоваться активатором сможет любой игрок)

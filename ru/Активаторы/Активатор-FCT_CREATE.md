@@ -1,8 +1,10 @@
-This activator is initiates when someone creates a new faction
- 
-`/react add FCT_CREATE <ActivatorId>`
+Этот активатор выполняется когда кто-то создает новую фракцию.
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+Чтобы создать активатор надо воспользоваться командой:
+ 
+`/react add FCT_CREATE <ИмяАктиватора>`
+
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%faction%  | Name of the created faction |
+|%faction%  | Название созданной фракции |

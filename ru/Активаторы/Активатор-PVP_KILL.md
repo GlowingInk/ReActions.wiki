@@ -1,11 +1,10 @@
-This activator is activating when one player is killing other. All flags and actions will bound to the "killer" player This activator add an additional placeholder - %targetplayer% that contains dead-player name and could be used as parameter to any action (for example, you can run EXEC-activator with parameter player:%targetplayer%)
- 
-To create this activator use command:
- 
-`/react add PVP_KILL <ActivatorId>`
- 
- #### Temporary placeholders provided by this activator 
+Этот активатор выполняется когда один игрок убивает другого. Активатор запускается от имени игрока-убийцы. 
 
-|Placeholder| Description|
+Чтобы создать активатор надо воспользоваться командой:
+ 
+`/react add PVP_KILL <ИмяАктиватора>`
+ 
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%targetplayer%| Killed player|
+|%targetplayer%| Убитый игрок |

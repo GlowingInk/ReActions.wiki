@@ -1,17 +1,17 @@
-This activator is not bounded to anything like button, blocks or regions.
-But it could be executed by command `/react run [playername] [delay]`
-and... by another activator (using action "run")
+Этот активатор не связан с какими-то определенными предметами и 
+событиями. Активатор может быть запущен либо при помощи команды 
+`/react run [playername] [delay]`, из [таймера](Таймеры) или [другого активатора](Действие-EXECUTE).
+
+Чтобы создать активатор надо воспользоваться командой:
+
+`/react add EXEC <ИмяАктиватора> [player:<СписокИгроков>] [delay:<Время>]`
  
-To create this activator use command:
+Для запуска активатора из командной строки необходимо использовать команду: `/exec <ИмяАктиватора> [player:<СписокИгроков>] [delay:<Время>]`
+
+* `/exec <ИмяАктиватора>` — моментальный запуск активатора
+* `/exec <ИмяАктиватора> player:<СписокИгроков>` —  для запуска активатора относительно какого-то игрока. Если в списке - несколько игроков, то активатор будет запущен столько раз сколько игроков (для каждого игрока)
+* `/exec <ИмяАктиватора> player:<СписокИгроков> delay:<Время>` — для запуска активатора для указанного игрока через определенное время
  
-`/react add exec <ActivatorId> [player:<PlayerSet>] [delay:<Time>]`
- 
-To execute this activator you must type commands:
- 
-* `/exec <ActivatorId> — to run this activator without delay`
-* `/exec <ActivatorId> player:<PlayersSet>` — to run this activator for player without delay
-* `/exec <ActivatorId> player:<PlayersSet> delay:<Time>` — to run this activator for player after time defined at delay
- 
-#### Example
-* `/exec Activator player:fromgate delay:01:05` — will execute activator with id Activator after one minute and five seconds for player fromgate.
-* `/exec Activator player:{region world.spawns} delay:15s` — will execute activator with id Activator after 15 seconds for every player in region named spawn in world "world"
+#### Пример
+* `/exec Activator player:fromgate delay:01:05` — запустит активатор Activator через минуту для игрока fromgate.
+* `/exec Activator player:{region world.spawns} delay:15s` — запустит активатор Activator через 15 секунд для всех игроков, находящихся  в регионе «spawn» в мире «world»

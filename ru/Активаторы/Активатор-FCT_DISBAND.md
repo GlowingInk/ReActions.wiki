@@ -1,8 +1,10 @@
-This activator is initiates when faction is disbanded
- 
-`/react add FCT_DISBAND <ActivatorId>`
+Этот активатор выполняется когда, происходит смена расформирование фракции.
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+Чтобы создать активатор надо воспользоваться командой:
+ 
+`/react add FCT_DISBAND <ИмяАктиватора>`
+
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%faction%  |Name of disbanded faction |
+|%faction%  |Название расформированной фракции |

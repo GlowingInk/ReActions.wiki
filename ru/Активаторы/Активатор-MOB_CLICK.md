@@ -1,6 +1,7 @@
-MOB_CLICK is executing when player right-clicking mob. You can define mob type (name supported too) for this activators.
+Активатор MOB_CLICK выполняется когда игрок кликает правой кнопкой мыши по мобу. Для указания определенного моба, можно использовать имя. Если Вы используете какой-то плагин, который создает NPC на сервере, то можно использовать тип моба - PLAYER и его имя для привязки активатора к данному NPC.
+
  
-`/react add MOB_CLICK <ActivatorId> type:<MobType> name:<MobName>`
+`/react add MOB_CLICK <ИмяАктиватора> type:`[`<ТипСущности>`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)` name:<ИмяМоба>`
  
-#### Example:
-`/react add MOB_CLICK SuperCowClick name:{&6Super Cow} type:COW`
+#### Пример:
+`/react add MOB_CLICK SuperCowClick name:{&6Бурёнка} type:COW`

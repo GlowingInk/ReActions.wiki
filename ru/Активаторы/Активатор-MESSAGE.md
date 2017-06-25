@@ -1,29 +1,28 @@
 `/react add message <AcitvatorId> source:<SourcType> type:<CompareMethod> mask:<Mask>`
  
-MESSAGE activator is executing when provided message is found in provided source. Here is supported source types:
-* ALL - any source;
-* CHAT_INPUT - player chat input;
-* CONSOLE_INPUT - message typed using server console;
-* CHAT_OUTPUT - message displayed in chat, plugin messages supported too;
-* LOG_OUTPUT - message in server log.
+Активатор MESSAGE выполняется когда строка, удовлетворяющая определенным требованиям, найдена в необходимо источнике.
+* ALL - любой источник;
+* CHAT_INPUT - ввод текста в чат (игрок вводит сообщение);
+* CONSOLE_INPUT - ввод текста в консоли сервера;
+* CHAT_OUTPUT - вывод сообщения в чат (сообщения плагина, сервера и других игроков);
+* LOG_OUTPUT - вывод сообщения в лог сервера.
  
-You can use some methods to determine message:
-* EQUAL - messages must be equal;
-* CONTAINS - find substring in message;
-* START - source message must starts with provided substring;
-* END - source message must ends with provided substring;
-* REGEX - using regular expression to match strings
+Для того чтобы определить соответствует ли сообщение шаблону необходимо задать способ сравнения:
+* EQUAL - сообщения должны быть равны;
+* CONTAINS - шаблон должен быть подстрокой сообщения;
+* START -  исходное сообщение должно начинаться с подстроки - шаблона;
+* END - исходное сообщение должно завершаться подстрокой - шаблоном;
+* REGEX - шаблон выступает в качестве регулярного выражения, с которым строка будет проверяться на соответствие.
  
-This activator is a logical extension of my plugins [MessageFilter](https://dev.bukkit.org/projects/message-filter) and [MessageCommander](https://dev.bukkit.org/projects/message-commander).
+Данный активатор является логическим продолжением плагинов [MessageFilter](https://dev.bukkit.org/projects/message-filter) и [MessageCommander](https://dev.bukkit.org/projects/message-commander).
 
- #### Temporary placeholders provided by this activator 
-
-|Placeholder| Description|
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%message% | Source message |
-|%word1% ... %wordN%|Words in message|
-|%int1% ... %intN%|Integer number founds in message|
-|%num1% ... %numN%|Any number founds in message (including integers)|
-|%word-count%|Number of words in message|
-|%int-count%|Number of integer numbers in message|
-|%num-count%|Number of... numbers in message|
+|%message% | Исходное сообщение |
+|%word1% ... %wordN%|Соответствующее слово в сообщении|
+|%int1% ... %intN%|Целое число, найденное в исходном сообщении|
+|%num1% ... %numN%|Любое число (включая целые) найденное в сообщении|
+|%word-count%|Количество слов в сообщении|
+|%int-count%|Количество целых чисел в сообщении|
+|%num-count%|Количество чисел в сообщении|

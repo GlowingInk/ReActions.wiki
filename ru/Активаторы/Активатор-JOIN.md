@@ -1,3 +1,3 @@
-This activator executing when player joins a server. If you setup this activator with additional parameter "FIRST" this activator will execute only for players that did not played on server before.
+Этот активатор выполняется при входе игрока на сервер. Если определить дополнительный параметр "FIRST", то активатор будет срабатывать только новых игроков, которые раньше на сервере не играли.
  
-`/react add JOIN <ActivatorId> [FIRST]`
+`/react add JOIN <ИмяАктиватора> [FIRST]`

@@ -1,14 +1,14 @@
-This activator is linked to defined item, while player wears it (place it in any armor slot).
+Этот активатор срабатывает когда игрок надевает определенный предмет (и периодически пока его не снимет). 
  
-Command to create:
-`/react add ITEM_WEAR <ActivatorId> `[`<Item>`](Activator-ITEM_WEAR)
+Чтобы создать активатор надо воспользоваться командой:
+`/react add ITEM_WEAR <ИмяАктиватора> `[`<Предмет>`](Формат-предмета)
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%item% | Text representation of item that was in player hands, that could be use to "create" another items using actions [ITEM_GIVE](Action-ITEM_GIVE), [ITEM_DROP](Action-ITEM_DROP), etc. |
-|%item-str% | Description of item, that will composed from item's name, data and amount. |
+|%item% | Текстовое представление предмета, которое может быть использовано чтобы воссоздать предмет вновь (при помощи действий ITEM_GIVE, ITEM_DROP, и т.д.) |
+|%item-str% | Описание предмета, которое включает в себя имя, значение data и количество |
 
-#### Video tutorial
+#### Пример
 
 [![Video tutorial](https://img.youtube.com/vi/ja4dZ4tZqGM/maxresdefault.jpg)](https://www.youtube.com/watch?v=ja4dZ4tZqGM)

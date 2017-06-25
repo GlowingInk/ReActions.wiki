@@ -1,12 +1,12 @@
-This activator is activating after respawn of dead player. All flags and actions will bound to the "deadplayer" player.
- 
-To create this activator use command:
- 
-`/react add PLAYER_RESPAWN <ActivatorId> cause:<PVP|PVE|OTHER|ANY>`
+Этот активатор выполняется после возрождения игрока. Выполняется по отношению к возродившемуся игроку и также как и активатор [PLAYER_DEATH](Активатор-PLAYER_DEATH) поддерживает различные причины смерти. 
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+Чтобы создать активатор надо воспользоваться командой:
+ 
+`/react add PLAYER_RESPAWN <ИмяАктиватора> cause:<PVP|PVE|OTHER|ANY>`
+
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-| %cause% | Death cause. Could be: PVP, PVE, OTHER or ANY. |
-| %killer-type% | Killer mob type. If player killed by player killer-type will be equal to "PLAYER" |
-| %killer-name% | Name of killer. If mob has custom name this name will be found here else this field will be equal to killer-type. If killer is player, killer-name will be equal to player's name. |
+| %cause% | Причина смерти: PVP, PVE, OTHER или ANY |
+| %killer-type% | Тип моба-убийцы. Если это был игрок, то значение этой переменной будет равно "PLAYER" |
+| %killer-name% | Имя игрока. Если у моба нет отдельно определенного имени, то оно будет соответствовать типу моба. Если убийца игрока, то эта переменная будет содержать имя игрока-убийцы. |

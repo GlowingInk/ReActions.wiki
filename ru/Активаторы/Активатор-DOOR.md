@@ -1,9 +1,7 @@
-This activators could be linked to any kind of doors (wooden door, fence gates and trap doors). This activator supports door state (open/close).
+Этот активатор может быть связана с любым видом двери (деревянная дверь, калитка или люки). Поддерживается состояние двери (открыто/закрыто)
  
-To create activator you need to look at the door block and type:
+`/react add DOOR <ИмяАктиватора> [OPEN | CLOSE | ANY]`
  
-`/react add DOOR <ActivatorId> [OPEN | CLOSE | ANY]`
- 
-Example:
+Пример:
 
-`/react add door Entrance open` — this activator will executed only when player will open this door.
+`/react add door Entrance open` — этот активатор будет срабатывать только при открытии двери.

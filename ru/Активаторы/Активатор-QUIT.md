@@ -1,7 +1,8 @@
-QUIT activator executes when player leaves the server. This activator is not support additional parameters, but it provides temporary variable %quit-message%, that could be modified. You must modify this temporary variable if you going to change quit message that will sent to other players.
+Этот активатор выполняется когда игрок покидает сервер. У данного активатора нет дополнительных параметров, однако он создает временную переменную %quit-message%, которую можно изменить если необходимо указать новое оповещение о выходе игрока с сервера (его увидят другие игроки).
  
-`/react add QUIT <ActivatorId>`
+`/react add QUIT <ИмяАктиватора>`
 
-|Placeholder| Description|
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-| %quit-message% | Message that will sent to other players. |
+| %quit-message% | Сообщение о выходе игрока, рассылаемое тем кто остается на сервере. |

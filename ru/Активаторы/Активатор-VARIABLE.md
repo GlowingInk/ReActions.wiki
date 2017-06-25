@@ -1,10 +1,12 @@
-This activator is initiates when variable value is changed.
- 
-`/react add VARIABLE id:<VariableId> personal:<false | true>`
+Этот активатор выполняется, когда происходит изменение состояния переменной.
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+Чтобы создать активатор надо воспользоваться командой:
+
+`/react add VARIABLE <ИмяАктиватора> id:<ИмяПеременной> personal:<false | true>`
+
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-| %var_id% | Variable identifier |
-| %var_old% | Previous value of the variable |
-| %var_new% | New value of the variable |
+| %var_id% | Идентификатор (имя) переменной |
+| %var_old% | Предыдущее значение переменной |
+| %var_new% | Новое значение переменной |

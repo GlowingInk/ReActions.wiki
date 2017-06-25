@@ -1,11 +1,11 @@
-This activator is linked to right-clicking with defined item.
- 
-To create activator you must type command:
- 
-`/react add ITEM_CLICK <ActivatorId> `[`<Item>`](Item-Format)
+Этот активатор привязан к событию правого клика определенным предметом. Т.е. если держать в руках нужный предмет и кликнуть правой кнопкой мыши - активатор запустится.
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+Чтобы создать активатор надо воспользоваться командой:
+ 
+`/react add ITEM_CLICK <ИмяАктиватора> `[`<Предмет>`](Формат-предмета)
+
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%item% | Text representation of item that was in player hands, that could be use to "create" another items using actions [ITEM_GIVE](Action-ITEM_GIVE), [ITEM_DROP](Action-ITEM_DROP), etc. |
-|%item-str% | Description of item, that will composed from item's name, data and amount. |
+|%item% | Текстовое представление предмета, которое может быть использовано чтобы воссоздать предмет вновь (при помощи действий ITEM_GIVE, ITEM_DROP, и т.д.) |
+|%item-str% | Описание предмета, которое включает в себя имя, значение data и количество |

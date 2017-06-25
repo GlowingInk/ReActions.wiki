@@ -1,10 +1,10 @@
-This activator must be linked to lever block and executing when player triggers this lever. It supports lever states - "on" and "off".
+Этот активатор привязан к блоку рычага и выполняется когда игрок дёргает за рычаг. Он поддерживает различные состояния рычага - может срабатывать при "включении" при "выключении" или при переключении.
+
+Чтобы создать активатор надо воспользоваться командой:
  
-To create activator you need to look to the lever and type command:
+`/react add LEVER <ИмяАктиватора> [ON | OFF | ANY]`
  
-`/react add LEVER <ActivatorId> [ON | OFF | ANY]`
- 
-#### Example:
+#### Пример:
 `/react add lever LeverActivator on`
 
-This activator will executed only when lever is turning on.
+Этот активатор будет выполняться только тогда когда рычаг будет "включаться".

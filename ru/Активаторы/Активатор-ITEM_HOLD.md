@@ -1,10 +1,11 @@
-This activator is linked to defined item and executing while player holding it in hand (every 3 seconds).
- 
-To create use command:
-`/react add ITEM_HOLD <ActivatorId> `[`<Item>`](Activator-ITEM_HOLD)
+Этот активатор привязан предмету, который игрок берёт в руки. Он выполняется в момент появления предмета в руках, а затем периодически повторяется вновь.
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+Чтобы создать активатор надо воспользоваться командой:
+
+`/react add ITEM_HOLD <ИмяАктиватора> `[`<Предмет>`](Формат-предмета)
+
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%item% | Text representation of item that was in player hands, that could be use to "create" another items using actions [ITEM_GIVE](Action-ITEM_GIVE), [ITEM_DROP](Action-ITEM_DROP), etc. |
-|%item-str% | Description of item, that will composed from item's name, data and amount. |
+|%item% | Текстовое представление предмета, которое может быть использовано чтобы воссоздать предмет вновь (при помощи действий ITEM_GIVE, ITEM_DROP, и т.д.) |
+|%item-str% | Описание предмета, которое включает в себя имя, значение data и количество |

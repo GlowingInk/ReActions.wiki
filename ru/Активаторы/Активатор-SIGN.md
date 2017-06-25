@@ -1,26 +1,28 @@
-This activator is initiates player clicks sign defined as activator.
- 
-`/react add SIGN <ActivatorId> [click:left | right | any] [line1:<TextInLine1>] [line2:<TextInLine2>] [line3:<TextInLine3>] [line4:<TextInLine4>]`
- 
-also you can point to sign-block and type command
- 
-`/react add SIGN <ActivatorId> [click:left | right | any]`
- 
-#### Examples:
+Этот активатор инициируется, когда игрок кликает по табличке, которая указана активатором. При этом, не имеет значение где расположена табличка, активатор определяется исключительно по тексту написанному на ней.
+
+Чтобы создать активатор надо воспользоваться командой:
+
+`/react add SIGN <ИмяАктиватора> [click:left | right | any] [line1:<Строка1>] [line2:<Строка2>] [line3:<Строка3>] [line4:<Строка4>]`
+
+или посмотреть на табличку (с уже готовым текстом) и написать команду
+
+`/react add SIGN <ИмяАктиватора> [click:left | right | any]` 
+
+### Примеры:
 `/react add SIGN SignActivator line1:[REACTIONS]`
 
-Now you can place sign with text `[REACTIONS]` and initiate activator using right-click for this sign.
- 
+Теперь любая табличка с текстом "[REACTIONS]" в первой строке, будет считаться активатором SignActivator
+
 `/react add SIGN SignActivator click:left line1:[CLICKLEFT]`
 
-Now you can place sign with text `[CLICKLEFT]` and initiate activator using only left-click for this sign.
+А этот активатор привязан к табличке с текстом "[CLICKLEFT]" в первой строки и запускается только по левому клику по табличке.
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-| %sign_loc% | Location of sign |
-| %sign_line1% | Text in line No 1 |
-| %sign_line2% | Text in line No 2 |
-| %sign_line3% | Text in line No 3 |
-| %sign_line4% | Text in line No 4 |
-| %click% | `LEFT` or `RIGHT` according to clicked mouse button |
+| %sign_loc% | Координаты таблички |
+| %sign_line1% | Текст в строке 1 |
+| %sign_line2% | Текст в строке 2 |
+| %sign_line3% | Текст в строке 3 |
+| %sign_line4% | Текст в строке 4 |
+| %click% | `LEFT` или `RIGHT` в зависимости от того какой кнопкой мыши кликнули по табличке |

@@ -1,11 +1,11 @@
-This activator is initiates when player moved from one faction to another.
- 
-Command to create:
+Этот активатор выполняется когда игрок переходит из фракции во фракцию.
 
-`/react add FCT_CHANGE <ActivatorId> faction:<NewFaction | ANY> oldfaction:<OldFaction | ANY>`
+Чтобы создать активатор надо воспользоваться командой:
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+`/react add FCT_CHANGE <ИмяАктиватора> faction:<НоваяФракция  | ANY> oldfaction:<СтараяФракция  | ANY>`
+
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|`%newfaction%` | New faction of player |
-|`%oldfaction%` | Previous faction name |
+|`%newfaction%` | Новая фракция игрока |
+|`%oldfaction%` | Предыдущая фракция игрока |

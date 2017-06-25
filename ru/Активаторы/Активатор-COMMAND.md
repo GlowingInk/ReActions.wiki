@@ -1,21 +1,27 @@
-This activator is initiates when player typed a defined command.
- 
-To create this activator use command:
- 
-`/react add COMMAND <ActivatorId> <CommandLine>`
-`/react add COMMAND <ActivatorId> command:<CommandLine> override:<true/false> regex:<true/false>`
-`/react add COMMAND <ActivatorId> cmd:<Command> arg1:<Parameter1> arg2:<Parameter2> ... argN:<ParameterN>`
- 
-You can use this activator to add additional features for commands. For example you can player smoke effect when player types /help command, or remove some amount of money when player types /spawn command. You can use activator even you need to add totally new command. Just create activator and define actions for it.
- 
- 
+Этот активатор привязывается к определенной команде. 
 
- #### Temporary placeholders provided by this activator 
+Для создания активатора используются команды:
 
-|Placeholder| Description|
+`/react add COMMAND <ИмяАктиватора> <КоманднаяСтрока>`
+`/react add COMMAND <ИмяАктиватора> command:<КоманднаяСтрока> override:<true/false> regex:<true/false>`
+`/react add COMMAND <ИмяАктиватора> cmd:<Команда> arg1:<Параметр1> arg2:<Параметр2> ... argN:<ПараметрN>`
+ 
+Этот активатор может использоваться чтобы дополнять существующие команды 
+дополнительным функционалом. К примеру, добавлять какой-то визуальный
+эффект, когда игрок пишет команду `/help`. Или изымать у игрока какой-то
+предмет в качестве оплаты за использование команды `/spawn`.
+Кроме того, можно использовать активатор для создания абсолютно новых 
+команд. Для того можно просто создать активатора и описать выполняемые 
+им действия.
+
+
+
+ #### Временные плейсхолдеры, действующие в этом активаторе
+
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%arg0%| Command (first word in command line)|
-|%arg1%... %argN%| Arguments|
-|%args%| All arguments (excluding command) <br /> Example:<br /> If command line is: `/customcommand reload 10`<br />`%args%` placeholder will return: "reload 10"|
-|%args1% ... %argsN%|All arguments (excluding command and all of previous arguments)<br /> Example:<br />If command line is: `/customcommand reload 10`<br />`%args1%` placeholder will return: "10"|
-|`%argscount%` |Number of arguments|
+|`%arg0%`| Команда, первое слово командной строки |
+|`%arg1%`... `%argN%`| Аргументы|
+|`%args%`| Все аргументы (исключая команду)<br />Пример:<br />Если введена команда: /customcommand reload 10<br />То плейсхолдер %args% заменится на: "reload 10" |
+|`%args1%` ... `%argsN%`| Строка с аргументами, исключающими командную строку и предыдущие аргументы.<br />Пример:<br />Если командная строка: /customcommand reload 10<br />То плейсхолдер %args1% заменится на: "10" |
+|`%argscount%` |Количество аргументов|

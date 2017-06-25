@@ -1,14 +1,14 @@
-MOB_KILL is executing when player right-clicking mob. You can define mob type (name supported too) for this activators.
+Активатор MOB_KILL выполняется когда игрок убивает моба. Для указания определенного моба, можно использовать имя. Если Вы используете какой-то плагин, который создает NPC на сервере, то можно указывать тип моба - PLAYER и его имя для привязки активатора именно к этому NPC.
  
-`/react add MOB_KILL <ActivatorId> type:<MobType> [name:<MobName>]`
+`/react add MOB_KILL <ИмяАктиватора> type:`[`<ТипСущности>`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)` [name:<ИмяМоба>]`
  
-#### Example:
+#### Пример:
 `/react add MOB_KILL SuperCowHit name:{&6Super Cow} type:COW`
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-| %moblocation% | Location of mob |
-| %mobtype% | Mob type.<br />If you using Citizens plugins - NPC will have type "PLAYER" |
-| %mobname% | Mob name.<br />If mob has no custom name this placeholder will be equal to mob type |
-| %mobkiller% | Player who killed the mob |
+| %moblocation% | Координаты моба |
+| %mobtype% | Тип моба<br />При использовании плагина Citizens, у NPC будет тип "PLAYER" |
+| %mobname% | Имя моба<br />Если у моба нет какого-то уникального имени, то будет подставлен тип моба |
+| %mobkiller% | Игрок убивший моба |

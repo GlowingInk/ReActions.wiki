@@ -1,6 +1,7 @@
-This activator could be defined only in bound with a placed stone or wooden plate.
-To create it you must look at the plate and type command:
+Этот активатор привязывается к деревянным или каменным нажимным плитам.
+
+Чтобы создать его нужно посмотреть (направить прицел) на нажимную плиту и написать команду:
  
-`/react add plate <ActivatorId>`
+`/react add plate <ИмяАктиватора>`
  
-Plates-activator will be activated when player walks over the plate. Private state of buttons is ignored: every player could use activators.
+Активатор будет активирован при нажатии на эту плиту, при этом запрет использования другими плагинами (приват) будет игнорироваться — т.е. воспользоваться активатором сможет любой игрок)

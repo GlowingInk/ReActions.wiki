@@ -1,15 +1,15 @@
-This activator is linked consuming the defined item (and works only with items that could be consume - pork, potion bottles, etc.)
- 
-To create activator you must type command:
- 
-`/react add ITEM_CLICK <ActivatorId> `[`<Item>`](Item-Format)
+Этот активатор привязан к событию поглощения (поедание) предмета (т.е. когда игрок, к примеру, съедает кусок мяса или же выпивает бутылочку с зельем). Т.е. если держать в руках нужный предмет (который можно съесть или выпить) и зажать правую кнопку мыши - активатор запустится сразу как предмет будет поглощен.
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+Чтобы создать активатор надо воспользоваться командой:
+
+`/react add ITEM_CLICK <ИмяАктиватора> `[`<Предмет>`](Формат-предмета)
+
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-|%item% | Text representation of item that was in player hands, that could be use to "create" another items using actions [ITEM_GIVE](Action-ITEM_GIVE), [ITEM_DROP](Action-ITEM_DROP), etc. |
-|%item-str% | Description of item, that will composed from item's name, data and amount. |
+|%item% | Текстовое представление предмета, которое может быть использовано чтобы воссоздать предмет вновь (при помощи действий ITEM_GIVE, ITEM_DROP, и т.д.) |
+|%item-str% | Описание предмета, которое включает в себя имя, значение data и количество |
 
-#### Video tutorial
+#### Видеопример
 
 [![Video tutorial](https://img.youtube.com/vi/pwLIrDQ0njY/maxresdefault.jpg)](https://www.youtube.com/watch?v=pwLIrDQ0njY)

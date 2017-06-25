@@ -1,15 +1,15 @@
-MOB_DAMAGE is executing when player left-clicking or shooting mob. You can define mob type (name supported too) and item (in player's hand) for this activators
+Активатор MOB_DAMAGE выполняется когда игрок ударяет или стреляет (из лука или иным способом) в моба. Активатор может быть привязан к типу моба, а также при необходимости к его имени и к предмету в руках игрока.
  
-`/react add MOB_DAMAGE <ActivatorId> type:<MobType> name:<MobName> [item:<Item>]`
+`/react add MOB_DAMAGE <ИмяАктиватора> type:`[`<ТипСущности>`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)` name:<ИмяМоба> [item:`[`<Item>`](Формат-предмета)`]`
  
-### Example:
+### Пример:
 `/react add MOB_DAMAGE SuperCowKill name:{&6Super Cow} type:COW item:{type:STICK}`
 
-#### Temporary placeholders provided by this activator
-|Placeholder| Description|
+#### Временные плейсхолдеры, действующие в этом активаторе
+|Плейсхолдер| Описание |
 |-----------|------------|
-| %moblocation% | Location of mob|
-| %mobtype% | Mob type.<br />If you using Citizens plugins - NPC will have type "PLAYER" |
-| %mobname% | Mob name.<br />If mob has no custom name this placeholder will be equal to mob type |
-| %mobdamager% | Player who hitting mob |
-| %damage% | Damage the will deal to mob. You can modify this temporary variable using [VAR_TEMP_SET](Action-VAR_TEMP_SET.md) action to change value of mob damage
+| %moblocation% | Координаты моба|
+| %mobtype% | Тип моба<br />При использовании плагина Citizens, у NPC будет тип "PLAYER" |
+| %mobname% | Имя моба<br />Если у моба нет какого-то уникального имени, то будет подставлен тип моба |
+| %mobdamager% | Игрок ударивший моба |
+| %damage% | Величина нанесенного урона. Если изменить эту временную переменную при помощи действия [VAR_TEMP_SET](Действие-VAR_TEMP_SET), то изменится и урон, который будет в итоге нанесен мобу.
