@@ -1,4 +1,4 @@
-Place specified block in the specified area.
+Place specified blocks in the specified area.
 
 `BLOCK_FILL <Block> [Area] [Chance]`
 
