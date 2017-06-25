@@ -1,6 +1,6 @@
 Активатор MOB_DAMAGE выполняется когда игрок ударяет или стреляет (из лука или иным способом) в моба. Активатор может быть привязан к типу моба, а также при необходимости к его имени и к предмету в руках игрока.
  
-`/react add MOB_DAMAGE <ИмяАктиватора> type:`[`<ТипСущности>`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)` name:<ИмяМоба> [item:`[`<Item>`](Формат-предмета)`]`
+`/react add MOB_DAMAGE <ИмяАктиватора> type:`[`<ТипСущности>`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)` name:<ИмяМоба> [item:`[`<Предмет>`](Формат-предмета)`]`
  
 ### Пример:
 `/react add MOB_DAMAGE SuperCowKill name:{&6Super Cow} type:COW item:{type:STICK}`

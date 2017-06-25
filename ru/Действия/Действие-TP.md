@@ -10,7 +10,7 @@ Teleportation to the specified point or at a random point within a certain radiu
 |\[effect\]|`effect:<particleEffectID>`|Particle effect, which will be played in the destination point (for example: smoke). List of particle effects|
 
  
-#### Temporary placeholders provided by this action
+#### Временные плейсохлдеры, создаваемые этим действием
 |Placeholder|Descriptions|
 |-----------|------------|
 |`%loc-from%`|Player location before teleportation|

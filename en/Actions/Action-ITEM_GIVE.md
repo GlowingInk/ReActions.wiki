@@ -4,7 +4,7 @@ Give one or more items to the player.
 
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|
-|`<item>`|`item:`[`<Item>`](Item-Format)<br />`item:`[`<ItemSet>`](Item-Set-Format)|Item(s) to give |
+|`<item>`|`item:`[`<Item>`](Item-Format)<br />`item:`[`<ItemSet>`](Item-Format)|Item(s) to give |
 
 #### Temporary placeholders provided by this action
 |Placeholder| Description|
