@@ -1,10 +1,10 @@
-Modify text on existing sign (set new text or clear defined lines)
+Задать и/или удалить текст на существующей табличке.
 
-`SIGN_SET_LINE loc:<location> [newText] [clearLine]`
+`SIGN_SET_LINE loc:<Коордианаты> [НовыйТекст] [ОчиститьСтроки]`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<location>`|[`<Location>`](Location-Format)| Sign location |
-|`[newText]`| `[line1:<Text>]` `[line2:<Text>]` `[line3:<Text>]` `[line4:<Text>]` | New text for defined lines<br />Example:<br />`SIGN_SET_LINE loc:world,100,100,100 line1:Hello line2:fromgate` |
-|`[clearLine]`| `clear:<lineNumber>` `[,<lineNumber>]...` | Line to clear (text will removed)<br />Example:<br />`SIGN_SET_LINE  loc:world,100,100,100 clear:1,2` |
+|`<Коордианаты>`|loc:[`<Коордианаты>`](Формат-координат)| Координаты таблички |
+|`[НовыйТекст]`| `[line1:<Текст>]` `[line2:<Текст>]` `[line3:<Текст>]` `[line4:<Текст>]` |Новый текст для заданных строк<br />Пример:<br />`SIGN_SET_LINE loc:world,100,100,100 line1:Hello line2:fromgate` |
+|`[ОчиститьСтроки]`| `clear:<НомерСтроки>` `[,<НомерСтроки>]...` |Список номеров строк, на которых текст будет удален<br />Пример:<br />`SIGN_SET_LINE  loc:world,100,100,100 clear:1,2` |
  

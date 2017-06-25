@@ -1,13 +1,9 @@
-Cancel potion effect.
+Отменяет действие наложенного эффекта зелья
 
-`POTION_REMOVE <potionEffectType>`
+`POTION_REMOVE <ЭффектЗелья>`
 
-|Параметр|Значение|Описание|
+|Parameter|Parameter value| Description |
 |---------|---------------|-------------| 
-|`<potionEffectType>` |`<effectID>` |Effect that should be canceled. [List of potion effects](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html)
-|`<potionEffectType>` |`<effectID1,effectID2,...>`| Cancel several potion effects |
-|`<potionEffectType>` |`all` | Cancel all potion effects |
- 
-
-
-
+|`<ЭффектЗелья>` |`<НазваниеЗелья>` |Эффект, действие которого должно быть отменено. [Список эффектов](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html) |
+|`<ЭффектЗелья>` |`<НазваниеЗелья1,НазваниеЗелья2,...>`| Отмена действия нескольких эффектов |
+|`<ЭффектЗелья>` |`all` | Снять все эффекты |

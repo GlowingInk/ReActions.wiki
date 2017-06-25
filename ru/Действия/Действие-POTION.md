@@ -1,13 +1,13 @@
-Apply to the player the specified potion effect of specified level for specified duration.
+Накладывает на игрока указанный эффект зелья, с заданным уровнем и временем действия.
 
-`POTION type:<potionEffectType> [level] [duration] [ambient]`
+`POTION <ЭффектЗелья> [Сила] [Продолжительность] [Прозрачность]`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<potionEffectType>`|`<effectID>`| Effect that should be applied. List of potion effects |
-|`[level]` | `level:<number>` | Effect's level |
-|`[duration]` | `time:<Время>` | Effect's duration |
-|`[ambient]` | `ambient:<true / false>` | Without particle 
+|`<ЭффектЗелья>`|`type:<НазваниеЗелья>`| Эффект, который будет наложен на игрока. [Список эффектов](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html) |
+|`[Сила]` | `level:<number>` | Сила (уровень) зелья |
+|`[Продолжительность]` | `time:<Время>` | Продолжительность действия эффекта |
+|`[Прозрачность]` | `ambient:<true / false>` | Скрывать ли частицы (true - они будут почти незаметны) |
  
 #### Video tutorial
  

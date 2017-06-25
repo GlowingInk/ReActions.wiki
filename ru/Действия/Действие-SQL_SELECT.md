@@ -1,13 +1,13 @@
-Execute SQL query and store value of field located in first row (and defined column) at variable.
+Выполнить SQL-запрос и записать значение в первом ряду (и указанной колонке) в переменную. 
 
-`SQL_SELECT <query> <variable> [player] [column]`
+`SQL_SELECT <Запрос> <Переменная> [Игрок] [Колонка]`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<query>`|`query:{SELECT .... }`| SQL-query to execute |
-|`<variable>`| `variable:<Id>`| Variable identifier |
-|`[player]`| `player:<PlayerName>`| Owner of variable (for personal variables). If `[player]` is skipped global variable will used |
-|`[column]` | `column:<Number>` | Number of column where required data is located (default - 1)  |
+|`<Запрос>`|`query:{SELECT .... }`| SQL-запрос, который будет выполнен |
+|`<Переменная>`| `variable:<ИмяПеременной>`| Идентификатор (имя) переменной |
+|`[Игрок]`| `player:<ИмяИгрока>`| Имя игрока (владельца персональной переменной). Если параметр `[Игрок]` пропущен, то будет использована глобальная переменная. |
+|`[Колонка]` | `column:<НомерКолонки>` | Номер колонки, откуда будут браться данные (по умолчанию - 1) |
  
 
   

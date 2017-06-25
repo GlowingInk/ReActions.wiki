@@ -1,8 +1,8 @@
-Set player's class (RacesAndClass plugin required)
+Установить класс игрока (Требуется плагин RacesAndClasses)
 
-`RNC_SET_CLASS class:<class>`
+`RNC_SET_CLASS class:<Класс>`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<class>`|`<className>`| Class name configured in plugin RacesAndClasses |
+|`<Класс>`|`<НазваниеКласса>`| Название класса (как оно настроено в плагине RacesAndClasses) |
  

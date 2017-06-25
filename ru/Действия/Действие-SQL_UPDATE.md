@@ -1,7 +1,8 @@
-Execute update-query (update field of table at MySQL database)
+Выполнить запрос-UPDATE (обновить поле в базе MySQL)
 
-`SQL_UPDATE <query>`
+
+`SQL_UPDATE <Запрос>`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<query>`|`query:{UPDATE .... }`|`SQL-query to execute` |
+|`<Запрос>`|`query:{UPDATE .... }`|SQL-запрос для выполнения |

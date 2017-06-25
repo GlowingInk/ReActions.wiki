@@ -1,14 +1,12 @@
-Remove entities from WorldGuard-region.
+Удаляет мобов и/или предметы из региона WorldGuard
 
-`REGION_CLEAR region:<region> type:<entityType>`
-
- 
+`REGION_CLEAR region:<Регион> type:<Сущность>`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<region>`|`[<World>.]<RegionName>`| Name of region that should be cleared |
-|`<entityType>`| `items` | Remove all dropped items |
-|`<entityType>`| `mobs` | Remove all mobs |
-|`<entityType>`| `all` | Remove all entites |
-|`<entityType>`| `<EntityType>[,<EntityType>..]` | List of entity types to remove. Supported [entities](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) and [material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) names of dropped items. |
+|`<Регион>`|`[<Мир>.]<Регион>`| Регион в котором надо удалить мобов |
+|`<Сущность>`| `items` | Удалить все предметы |
+|`<Сущность>`| `mobs` |Удалить всех мобов |
+|`<Сущность>`| `all` | Удалить и предметы и мобы |
+|`<Сущность>`| `<ТипСущности>[,<ТипСущности>..]` | Список видов сущностей, которые надо удалить. Поддерживаются  [сущности (entity)](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) и [названия материалов](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html). |
  

@@ -4,7 +4,7 @@ Apply to the player the specified potion effect of specified level for specified
 
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|
-|`<potionEffectType>`|`<effectID>`| Effect that should be applied. List of potion effects |
+|`<potionEffectType>`|`<effectID>`| Effect that should be applied. [List of potion effects](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html) |
 |`[level]` | `level:<number>` | Effect's level |
 |`[duration]` | `time:<Time>` | Effect's duration |
 |`[ambient]` | `ambient:<true / false>` | Without particle 

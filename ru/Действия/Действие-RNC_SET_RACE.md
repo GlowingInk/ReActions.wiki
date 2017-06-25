@@ -1,8 +1,8 @@
-Set player's race (RacesAndClass plugin required)
+ Установить расу игрока (Требуется плагин RacesAndClasses)
 
-`RNC_SET_RACE race:<race>`
+`RNC_SET_RACE race:<Раса>`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<race>`|`<raceName>`| Race name configured in plugin RacesAndClasses |
+|`<Раса>`|`<НазваниеРасы>`| Название расы (как оно настроено в плагине RacesAndClasses) |
  

@@ -1,7 +1,7 @@
-Execute delete-query (delete record in MySQL database table)
+ Выполнить запрос на удаление записи из таблицы в базе MySQL 
 
-`SQL_DELETE <query>`
+`SQL_DELETE <Запрос>`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<query>`|`query:{DELETE .... }`| SQL-query to execute |
+|`<Запрос>`|`query:{DELETE .... }`| SQL-запрос, начинающийся с "DELETE" |

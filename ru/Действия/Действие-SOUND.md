@@ -1,15 +1,13 @@
-Playing sound effect with the specified volume and pitch.
+Проигрывает звуковой эффект с указанной высотой и громкостью.
 
-* `SOUND <sound>`
-* `SOUND type:<sound> [volume:<volume>] [pitch:<pitch>] [loc:<location>]`
+* `SOUND <Звук>`
+* `SOUND type:<Звук> [volume:<Громкость>] [pitch:<Высота>] [loc:<Координаты>]`
 
 
  
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<sound>`|[`<Sound>`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) |The sound, that should be played | 
-|`<volume>`|`<number>`| Volume of sound effect. Volume = 1 is the standard volume |
-|`<pitch>`|`<number>`| Sound effect pitch |
-|`<location>`|[`<Location>`](Location-Format) | Location point where sound will played |
- 
-Supported sound effects type listed [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
+|`<Звук>`|[`<Sound>`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html) |Звук, который необходимо проиграть  | 
+|`<Громкость>`|`<number>`| Громкость звукового эффекта. Громкость = 1 - это стандартное значение |
+|`<Высота>`|`<number>`| Изменение высоты звука |
+|`<Координаты>`|[`<Координаты>`](Формат-координат) | Точка, в которой будет проигрываться эффект.  |

@@ -1,7 +1,7 @@
-Execute insert-query (insert new row in table at MySQL database)
+Выполнить запрос на вставку строки в таблицу
 
-`SQL_INSERT <query>`
+`SQL_INSERT <Запрос>`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<query>`|`query:{INSERT .... }`|SQL-query to execute |
+|`<Запрос>`|`query:{INSERT .... }`|SQL-запрос для выполнения |

@@ -1,12 +1,10 @@
-Change state of power for block.
+Изменить состояние "редстоун-энергии" блока.  
+Поддерживаются следующие блоки: `LEVER`, `WOODEN_DOOR`, `TRAP_DOOR`, `FENCE_GATE`, `IRON_DOOR_BLOCK`.
 
-Supported blocks: `LEVER`, `WOODEN_DOOR`, `TRAP_DOOR`, `FENCE_GATE`, `IRON_DOOR_BLOCK`.
+`POWER_SET <Координаты> <Состояние>`
 
-
-`POWER_SET <location> <power>`
-
-|Параметр|Значение|Описание|
+|Parameter|Parameter value| Description |
 |---------|---------------|-------------|
-|`<location>`|`loc:`[`<Location>`](Location-Format) | Location of block |
-|`<power>` | `power:<ON / OFF / TOGGLE>` | New state of redstone-power. `TOGGLE` value will change state to opposite.
+|`<Координаты>`|`loc:`[`<Координаты>`](Формат-координат) | Точка, где установлен блок |
+|`<Состояние>` | `power:<ON / OFF / TOGGLE>` | Новое состояние редстоун-"энергии" блока. `ON` - включено, `OFF` - выключено, `TOGGLE` - изменить значение на противоположное. |
  
