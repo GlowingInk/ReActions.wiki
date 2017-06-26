@@ -6,6 +6,7 @@
 * New activator: [BLOCK_CLICK](Activator-BLOCK_CLICK)
 * New activator: [BLOCK_BREAK](Activator-BLOCK_BREAK)
 * New activator: [SNEAK](Activator-SNEAK)
+* New action: [ITEM_REMOVE_OFFHAND](Action-ITEM_REMOVE_OFFHAND)
 * New action: [GLIDE](Action-GLIDE)
 * New action: [PLAYER_ID](Action-PLAYER_ID)
 * New action: [FILE](Action-FILE)

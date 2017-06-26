@@ -10,5 +10,5 @@ ReActions use couple of files to store specific information. Most of them could 
 | [`timers.yml`](Timers-Files) | Timers |
 
 <!-- path:configuation/ -->
-<!-- menu:sidebar -->
-<!-- menu:config:900 -->
+<!-- menu:sidebar:900 -->
+<!-- menu:config -->
