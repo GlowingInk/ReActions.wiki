@@ -25,5 +25,5 @@ BUTTON:  # Activator type
     - MESSAGE=&4Your bid has failed! Try again.
     - SOUND=NOTE_PIANO  # Play sound effect
   ```
-  
+  <!-- path:configuation/activators/ -->
   <!-- menu:config -->

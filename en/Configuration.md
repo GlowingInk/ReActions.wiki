@@ -9,6 +9,6 @@ ReActions use couple of files to store specific information. Most of them could 
 | [`locations.yml`](Locations-Files) | Locations |
 | [`timers.yml`](Timers-Files) | Timers |
 
-
+<!-- path:configuation/ -->
 <!-- menu:sidebar -->
 <!-- menu:config:900 -->

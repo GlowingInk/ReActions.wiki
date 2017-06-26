@@ -25,5 +25,5 @@ MySQL: # MySQL configuration
   password: password
   codepage: ''
 ```
-
+<!-- path:configuation/plugin/ -->
 <!-- menu:config:1 -->

@@ -1,8 +1,8 @@
-Rush player to the specified direction.
+Придать игроку ускорение в указанном направлении
 
-`velocity vector:<vector> [withCorrection]`
+`velocity <Вектор> [ИзменитьНаправление]`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<vector>`|`<x,y,z>`| Direction vector coordinates. The more vector length, the stronger rush (further jump distance) |
-|`[withCorrection]`|`kick:<true / false>`| Should the player rush with amendment to the sight direction. By default - false |
+|`<Вектор>`|`vector:<x,y,z>`| Вектор описывающий изменение направления. Чем больше длина вектора, тем больше ускорение (соответственно, расстояние прыжка) |
+|`[ИзменитьНаправление]`|`kick:<true / false>`| Необходимо ли полностью менять направление движение игрока или просто корректировать движение в соответствии с тем куда игрок смотрит |

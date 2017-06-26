@@ -25,5 +25,5 @@ location3:
   pitch: 23.099972
 
 ```
-
+<!-- path:configuation/locations/ -->
 <!-- menu:config -->

@@ -1,9 +1,9 @@
-Jump player in direction to the specified location.
+Придать игроку ускорение, достаточное чтобы "допрыгнуть" до указанной локации.
 
-`VELOCITY <location>`
+`VELOCITY_JUMP <Координаты>`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<location>`|`<world,x,y,z>`| Target coordinates for player jump|
+|`<Координаты>`|[`<Координаты>`](Формат-координат)| Точка, куда будет «прыгать» игрок. |
 
-P.S. This action is under construction and it's behavior could be changed in future 
+*Примечание: Это экспериментальное действие, оно пока работает не так как планируется и в будущем может быть изменено.* 
