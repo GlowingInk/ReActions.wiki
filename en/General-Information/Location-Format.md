@@ -19,5 +19,5 @@ For example, if you need to perform something in location higher than mob locati
 Or, may be, you need a random location around clicked mob: `loc:%moblocation% radius:10` 
 
 <!-- path:general/location/ -->
-<!-- menu:sidebar -->
+<!-- menu:sidebar:100 -->
 <!-- menu:advanced:4 -->

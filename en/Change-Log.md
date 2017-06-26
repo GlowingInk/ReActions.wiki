@@ -288,4 +288,4 @@
 * Releasing my awesome plugin!
 
 <!-- path:change-log/ -->
-<!-- menu:sidebar -->
+<!-- menu:sidebar:1000 -->

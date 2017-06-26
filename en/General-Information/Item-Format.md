@@ -62,5 +62,5 @@ Actions that supports item sets:
 * [MOB_SPAWN](Action-MOB_SPAWN)
 
 <!-- path:general/items/ -->
-<!-- menu:sidebar -->
+<!-- menu:sidebar:101 -->
 <!-- menu:advanced:3 -->
