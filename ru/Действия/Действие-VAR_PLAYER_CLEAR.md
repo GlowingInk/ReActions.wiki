@@ -1,9 +1,11 @@
-Remove personal variable (VAR_CLEAR)
+Удалить персональную переменную
 
-`VAR_PLAYER_CLEAR <id> [player]`
+* `VAR_PLAYER_CLEAR <Переменная>`
+* `VAR_PLAYER_CLEAR <Переменная> [Игрок]`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<id>` | `<Id>` | Identifier of the variable |
-|`<id>` | `id:<Id>` | Identifier of the variable | 
-|`[player]`|`player:<Player>`| Player name (to access to personal player variable) | 
+|`<Переменная>` | `<ИмяПеременной>` | Идентификатор (имя) переменной |
+|`<Переменная>` | `id:<ИмяПеременной>` | Идентификатор (имя) переменной | 
+|`[Игрок]`|`player:<ИмяИгрока>`| Имя игрока, если не указано - будет использовано имя текущего игрока. |
+ 

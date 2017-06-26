@@ -1,7 +1,7 @@
-Unregister player from the specified town. On mayors does not apply (plugin Towny needed).
+Исключить игрока из указанного города. Не действует на мэров. (Требуется плагин Towny)
 
-`TOWN_KICK <town>`
+`TOWN_KICK <Город>`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<town>` |`<TownName>` | Town, from which the player should be unregistered |
+|`<Город>` |`<НазваниеГорода>` |Town, from which the player should be unregistered |

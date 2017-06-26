@@ -1,19 +1,18 @@
-`TP <location> [radius] [land] [effect]`
- 
-Teleportation to the specified point or at a random point within a certain radius of the specified point with playing a given particle effect in the place of the appearance of the player. The point may be a previously saved location.
- 
-|Parameter|Format|Description|
+Телепортация игрока в определенную точку 
+(или случайную точку, в соответствии с [форматом описания координат](Формат-коордианат))
+
+`TP <Координаты> [Радиус] [Приземлять] [Эффект]`
+
+|Параметр|Значение|Описание|
 |---------|------|------------|
-|\<location\>|`loc:<Location>`|Destination location|
-|\[radius\]|`radius:<number>`|The radius of the circle, within which a random point will be chosen, and the player will be teleported there|
-|\[land\]|`land:<true / false>`|While teleporting to a random point (radius is set) - should we land the player. By default - true|
-|\[effect\]|`effect:<particleEffectID>`|Particle effect, which will be played in the destination point (for example: smoke). List of particle effects|
+|`<Координаты>`|`loc:<Координаты>`|Точка, куда будет происходить телепортация|
+|`[Эффект]`|`effect:<particleEffectID>`|Частиц эффект, котрый будет отображен в точке куда телепортировался игрок. [Доступные эффекты](Эффекты-частиц)|
 
  
-#### Временные плейсохлдеры, создаваемые этим действием
-|Placeholder|Descriptions|
+#### Temporary placeholders provided by this action
+|Плейсхолдер|Описание|
 |-----------|------------|
-|`%loc-from%`|Player location before teleportation|
-|`%loc-from-str%`|Player location before teleportation (display format)|
-|`%loc-to%`|Player location after teleportation|
-|`%loc-to-str%`|Player location after teleportation (display format)|
+|`%loc-from%`|Точка откуда был телепортирован игрок|
+|`%loc-from-str%`|Точка откуда был телепортирован игрок (текстовое представление)|
+|`%loc-to%`|Точка куда был телепортирован игрок|
+|`%loc-to-str%`|Точка куда был телепортирован игрок (текстовое представление)|

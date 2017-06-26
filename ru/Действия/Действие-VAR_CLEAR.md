@@ -1,11 +1,11 @@
-Remove global variable (VAR_CLEAR)
+Удалить переменную
 
-* `VAR_CLEAR <id>`
-* `VAR_CLEAR <id> [player]`
+* `VAR_CLEAR <Переменная>`
+* `VAR_CLEAR <Переменная> [Игрок]`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<id>` | `<Id>` | Identifier of the variable |
-|`<id>` | `id:<Id>` | Identifier of the variable | 
-|`[player]`|`player:<Player>`| Player name (to access to personal player variable) |
+|`<Переменная>` | `<ИмяПеременной>` | Идентификатор (имя) переменной |
+|`<Переменная>` | `id:<ИмяПеременной>` | Идентификатор (имя) переменной | 
+|`[Игрок]`|`player:<ИмяИгрока>`| Имя игрока, если необходимо обратиться к персональной переменной. |
  

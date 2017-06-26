@@ -1,8 +1,9 @@
-  Create new (or overwrite existing) temporary variable with provided value. Temporary variable will be automatically removed after execution of all actions in the current activator.
+Создать новую (или перезаписать существующую) временную переменную с указанным значением.
+Временная переменная будет удалена после окончания действия данного активатора.
  
- `VAR_SET id:<id> value:<value> [player:<player>]`
+`VAR_TEMP_SET  <Переменная> <Значение>`
  
- |Параметр|Значение|Описание|
- |---------|---------------|-------------|
- |`<id>`|`<Id>` | Identifier of the variable |
- |`<value>`|`<Value>`| Text or numerical value for the variable | 
+|Параметр|Значение|Описание|
+|---------|---------------|-------------|
+|`<Переменная>`|`id:<ИмяПеременной>` | Идентификатор переменной |
+|`<Значение>`|`value:<ЗначениеПеременной>`| Текстовое или числовое значение, которое будет присвоено переменной |

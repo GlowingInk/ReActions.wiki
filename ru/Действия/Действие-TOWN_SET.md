@@ -1,7 +1,8 @@
-Register player in the town. Mayors will not effected by this action. (Towny plugin needed).
+Зарегистрировать игрока в городе. Это действие не распространяется на действующих мэров городов. 
+(Требуется плагин Towny).
 
-`TOWN_SET <town>`
+`TOWN_SET <Город>`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<town>` |`<TownName>` | Town, in which the player should be registered |
+|`<Город>` |`<НазваниеГорода>` | Город, в котором будет зарегистрирован игрок |

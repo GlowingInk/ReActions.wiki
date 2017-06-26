@@ -1,11 +1,12 @@
-Subtract value from the specified variable. This actions will work only if variable contains numerical value.
+Уменьшить значение переменной на указанное значение (если значение не указано, то уменьшается на единицу). Это действие будет работать, только если переменная содержит числовое значение.
+
  
-`VAR_DEC id:<id> value:<value> [player]`
+`VAR_DEC id:<Переменная> value:<Значение> [Игрок]`
 
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
-|`<id>`|`<Id>` | Identifier of the variable |
-|`<value>`|`<Value>`| Number that will subtracted |
-|`[player]`|`player:<Player>`| Player name (to access to personal player variable) |
+|`<Переменная>`|`<ИмяПеременной>` | Идентификатор (имя) переменной |
+|`<Значение>`|`<Значение>`| Число, на которое будет уменьшено значение переменной. Если не указано, то это единица. |
+|`[Игрок]`|`player:<ИмяИгрока>`| Имя игрока, если необходимо обратиться к персональной переменной. |
  
 
