@@ -1,4 +1,7 @@
-ReActions use couple of files to store specific information. Most of them could be edited manually.
+ReActions use couple of files to store specific information. 
+
+Most of them could be edited manually. When you finished to edit configuration file please use command
+`/reactions reload` to upload updated files.
  
 ## List of configuration files
 
