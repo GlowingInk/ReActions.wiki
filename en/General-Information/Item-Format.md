@@ -49,7 +49,7 @@ Items set format used in some actions, that allows to create item set of items a
 
 `set1:{item1:<Item> item2:<Item> item3:<Item> chance:<Chance>} set1:{item2:<Item> item2:<Item> item3:<Item> chance:<Chance>}...`
 
-* [`<Item>`](Item-Format.md) — item definition
+* [`<Item>`](Item-Format) — item definition
 * `<Chance>` — chance of selecting this item set (in percents)
 
 #### Example:
