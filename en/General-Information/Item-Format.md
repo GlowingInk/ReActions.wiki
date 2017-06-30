@@ -6,7 +6,7 @@ ReActions uses a special item format to describe items. You can create new items
 
 | Element | Possible values | Description |
 | ------- | --------------- | ----------- |
-| `[BasicItem]`   |`type:<Type> [data:<Data>] [amount:<Amount>]`<br />`item:<Type>[:<Data>][*<Amount>]` | Define basic item information: type, data (durability) and amount.<br />Examples:<br />• `type:STONE amount:64`<br />• `type:MAP data:12 amount:10`<br />• `type:IRON_SWORD`<br />• `item:DIAMOND*64`<br /> |
+| `[BasicItem]`   |`type:<Type> [data:<Data>] [amount:<Amount>]`<br />`item:<Type>[:<Data>][*<Amount>]` | Define basic item information: type, data (durability) and amount.<br />Type is a [name of material defined in BukkitAPI](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html), you can also use numeric type id (i.e. `type:1` instead of `type:STONE`).<br />Examples:<br />• `type:STONE amount:64`<br />• `type:MAP data:12 amount:10`<br />• `type:IRON_SWORD`<br />• `item:DIAMOND*64`<br /> |
 | `[Enchantment]` | `enchantments:<Enchantment1>[:<Level>][;<Enchantment2>[:<Level>]]` | Define list of enchantments of item.<br />Supported enchantment type: `PROTECTION_ENVIRONMENTAL`, `PROTECTION_FIRE`, `PROTECTION_FALL`, `PROTECTION_EXPLOSIONS`, `PROTECTION_PROJECTILE`, `OXYGEN`, `WATER_WORKER`, `THORNS`, `DAMAGE_ALL`, `DAMAGE_UNDEAD`, `DAMAGE_ARTHROPODS`, `KNOCKBACK`, `FIRE_ASPECT`, `LOOT_BONUS_MOBS`, `DIG_SPEED`, `SILK_TOUCH`, `DURABILITY`, `LOOT_BONUS_BLOCKS`, `ARROW_DAMAGE`, `ARROW_KNOCKBACK`, `ARROW_FIRE`, `ARROW_INFINITE`, `LUCK`, `LURE`<br />Example:<br />• `type:IRON_SWORD enchantments:KNOCKBACK:2;SHARPNESS:5`<br /> |
 | `[Name]`        | `name:<Name>` | Define item's name.<br />Example:<br />• `type:IRON_SWORD name:{&4Sword of Power} enchantments:KNOCKBACK:2;SHARPNESS:5` |
 | `[Lore]`        | `lore:<Lore>` | Defines item's lore. Use "\n" as line separator.<br />Example:<br />• `type:IRON_SWORD name:{&4Sword of Power} enchantments:KNOCKBACK:2;SHARPNESS:5 lore:{&6This sword contains\nmagic power}` |
@@ -58,7 +58,6 @@ Items set format used in some actions, that allows to create item set of items a
 Actions that supports item sets:
 * [ITEM_GIVE](Action-ITEM_GIVE)
 * [ITEM_DROP](Action-ITEM_DROP)
-* [ITEM_GIVE_INV](Action-ITEM_GIVE_INV)
 * [MOB_SPAWN](Action-MOB_SPAWN)
 
 <!-- path:general/items/ -->
