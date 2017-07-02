@@ -1,3 +1,6 @@
+## v0.10.1
+* Fixed issue with default message of action
+
 ## v0.10.0
 * New activator: [ENTITY_CLICK](Activator-ENTITY_CLICK)
 * New activator: [FLIGHT](Activator-FLIGHT)
