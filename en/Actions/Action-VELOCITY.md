@@ -1,6 +1,6 @@
 Rush player to the specified direction.
 
-`velocity vector:<vector> [withCorrection]`
+`VELOCITY vector:<vector> [withCorrection]`
 
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|

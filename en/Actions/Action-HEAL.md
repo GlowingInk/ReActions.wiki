@@ -2,8 +2,6 @@ Heal player with specified amount of health.
 
 `HEAL [hp] [heartsEffect] [player]`
 
-
-
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|
 |`[hp]`|`hp:<number>`|Amount of health to heal. If not specified - full healing |

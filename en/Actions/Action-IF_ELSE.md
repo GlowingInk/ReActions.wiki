@@ -2,7 +2,6 @@ Conditional operator. This action is useful in cases where there is no desire to
 
 `IF_ELSE <if> <then:[text] | [RunActivator] | [RunActions]> <else:[text] | [RunActivator] | [RunActions]> [suffix]` 
 
-
 | Parameter | Values ​​of the | Description |
 |----------|--------------------|----------|
 |`<if>`| `if:<"==", "!=", ">", "<", "&&", "\|\|", "/^regex$/.test("value")", ... >` | The conditional operator |

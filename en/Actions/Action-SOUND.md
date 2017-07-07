@@ -1,9 +1,7 @@
 Playing sound effect with the specified volume and pitch.
 
-* `SOUND <sound>`
-* `SOUND type:<sound> [volume:<volume>] [pitch:<pitch>] [loc:<location>]`
-
-
+`SOUND <sound>`  
+`SOUND type:<sound> [volume:<volume>] [pitch:<pitch>] [loc:<location>]`
  
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|

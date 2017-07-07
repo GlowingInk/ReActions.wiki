@@ -1,7 +1,7 @@
 Remove global variable (VAR_CLEAR)
 
-* `VAR_CLEAR <id>`
-* `VAR_CLEAR <id> [player]`
+`VAR_CLEAR <id>`  
+`VAR_CLEAR <id> [player]`
 
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|

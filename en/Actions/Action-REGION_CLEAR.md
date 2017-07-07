@@ -2,8 +2,6 @@ Remove entities from WorldGuard-region.
 
 `REGION_CLEAR region:<region> type:<entityType>`
 
- 
-
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|
 |`<region>`|`[<World>.]<RegionName>`| Name of region that should be cleared |

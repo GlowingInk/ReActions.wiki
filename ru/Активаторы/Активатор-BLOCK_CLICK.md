@@ -4,8 +4,6 @@
 
 `/react add BLOCK_CLICK <ActivatorId> [type: `[`<blockType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)`] [click: left/Right/Any] [location: `[`<loc>`](Формат-Координат)`]`
 
-
-
  #### Временные плейсхолдеры, действующие в этом активаторе:
 
 |Placeholder| Описание|

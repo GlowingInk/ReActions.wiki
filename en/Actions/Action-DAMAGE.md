@@ -1,7 +1,6 @@
 Damages player.
 
-`DAMAGE <DamageValue>` 
-
+`DAMAGE <DamageValue>`   
 `DAMAGE damage:<DamageValue> [player:<Player>]`
 
 |Parameter|Parameter value| Description |

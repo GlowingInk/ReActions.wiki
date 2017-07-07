@@ -2,8 +2,6 @@ Spawn specified mob
 
 `MOB_SPAWN <mobType> [mobName] [Parameters]`
 
- 
-
 |Parameter|Parameter value| Description |
 |---------|---------------|-------------|
 |`<mobType>`|`type:<mobTypeID>` |[Type of mob](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/CreatureType.html) that should be spawned |

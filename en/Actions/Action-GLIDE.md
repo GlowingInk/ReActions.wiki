@@ -1,7 +1,6 @@
 This action is used when the player needs to cancel or allow the flight on Elitra.
 
 `GLIDE <glide> [player]`
-<br /> <br />
 
 | Element | Possible Values | Description |
 |---------|-----------------|-------------|

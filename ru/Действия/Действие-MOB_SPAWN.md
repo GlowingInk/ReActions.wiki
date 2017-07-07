@@ -2,8 +2,6 @@
  
 `MOB_SPAWN <Моб> [ИмяМоба] [Параметры]`
 
- 
-
 |Параметр|Значение|Описание|
 |---------|---------------|-------------|
 |`<mobType>`|`type:<ТипМоба>` |[Тип моба](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/CreatureType.html), который должен появиться.|

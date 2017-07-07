@@ -2,8 +2,6 @@ This action is used when it is necessary to get the UUID of the player by its ni
 
 `PLAYER_ID [player] [online] [varid] [varname]`
 
-[player:<Player>`] [online:<true/false>] [varid:<VariableUUID>]
-
 | Element | Possible Values | Description |
 |---------|-----------------|-------------|
 |`player`| `player:<Player>` | Nickname of the player or his UUID. The name of the player (owner of the personal variable). If the parameter `[player]` is omitted, a global variable will be used.|

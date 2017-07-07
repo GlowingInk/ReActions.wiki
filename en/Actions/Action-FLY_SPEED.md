@@ -1,7 +1,7 @@
 This action is used when the player needs to set the speed of the flight.
 
 `FLY_SPEED <speed> [player]`
-<br /><br />
+
 
 | Element | Possible Values | Description |
 |---------|--------------------|----------|

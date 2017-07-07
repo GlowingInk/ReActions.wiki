@@ -4,8 +4,6 @@
 
 `/react add ENTITY_CLICK <ActivatorId> [type: `[`<EntityType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)`]`
 
-<br />
-
  #### Временные плейсхолдеры, действующие в этом активаторе:
 
 |Плейсхолдер| Описание |

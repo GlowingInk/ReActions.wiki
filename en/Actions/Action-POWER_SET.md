@@ -2,7 +2,6 @@ Change state of power for block.
 
 Supported blocks: `LEVER`, `WOODEN_DOOR`, `TRAP_DOOR`, `FENCE_GATE`, `IRON_DOOR_BLOCK`.
 
-
 `POWER_SET <location> <power>`
 
 |Parameter|Parameter value| Description |
