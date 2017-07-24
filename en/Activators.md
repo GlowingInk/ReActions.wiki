@@ -42,6 +42,9 @@ checks for certain conditions (flags) and performs some actions.
 | [ENTITY_CLICK](Activator-ENTITY_CLICK)       | Right click on the entity |
 | [BLOCK_BREAK](Activator-BLOCK_BREAK)       | The player destroys the block |
 | [SNEAK](Activator-SNEAK)       | Changing sneak mode |
+| [DAMAGE](Activator-DAMAGE)       | Player Damage |
+| [DAMAGE_BY_BLOCK](Activator-DAMAGE_BY_BLOCK)       | Player Damage by Block|
+| [DAMAGE_BY_MOB](Activator-DAMAGE_BY_MOB)       | Player Damage by Mob|
 
 <!-- menu:top:1 -->
 <!-- menu:sidebar:10 -->
