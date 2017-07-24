@@ -1,3 +1,9 @@
+## v0.10.1+ (WIP)
+* New activator: [DAMAGE](Activator-DAMAGE)
+* New activator: [DAMAGE_BY_BLOCK](Activator-DAMAGE_BY_BLOCK)
+* New activator: [DAMAGE_BY_MOB](Activator-DAMAGE_BY_MOB)
+* Fixed issue: phantom block placed when you clicking with block and remove it from player's hand
+
 ## v0.10.1
 * Fixed issue with default message of action
 
