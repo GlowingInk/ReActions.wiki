@@ -1,7 +1,7 @@
 This activator works when the player performs actions with the inventory using the mouse or keys
 
 `/react add INVENTORY_CLICK <ActivatorId> [click: `[`<ClickType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/ClickType.html)`] [action: `[`<InventoryAction>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryAction.html)`] [inventory: `[`<InventoryType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.html)`] [slot: `[`<SlotType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/inventory/InventoryType.SlotType.html
-)`] [item:`[`<Item>`](Item-Format)`]`
+)`] [key:1..9/ANY] [item:`[`<Item>`](Item-Format)`]`
 
 | Element | Possible values | Description |
 |---------|-----------------|-------------|
@@ -9,6 +9,7 @@ This activator works when the player performs actions with the inventory using t
 |`action`|`ANY, CLONE_STACK, COLLECT_TO_CURSOR, DROP_ALL_CURSOR, DROP_ALL_SLOT, DROP_ONE_CURSOR, DROP_ONE_SLOT, HOTBAR_MOVE_AND_READD, HOTBAR_SWAP, MOVE_TO_OTHER_INVENTORY, NOTHING, PICKUP_ALL, PICKUP_HALF, PICKUP_ONE, PICKUP_SOME, PLACE_ALL, PLACE_ONE, PLACE_SOME, SWAP_WITH_CURSOR, UNKNOWN`| The type of action that triggered the activator. By default `action:ANY` - triggered by any action in the inventory.|
 |`inventory`|`ANY, ANVIL, BEACON, BREWING, CHEST, CRAFTING, CREATIVE, DISPENSER, DROPPER, ENCHANTING, ENDER_CHEST, HOPPER, MERCHANT, PLAYER, SHULKER_BOX, WORKBENCH`|The inventory type. Default `inventory:ANY` - triggered by any inventory type|
 |`slot`|`ANY, ARMOR, CONTAINER, CRAFTING, FUEL, OUTSIDE, QUICKBAR, RESULT`|The slot type. Default `slot:ANY` - triggered by any slot type|
+|`key`|`ANY, 1..9`| The number key corresponding to the slot in the bottom toolbar. Default `key:ANY`. |
 
 
  #### Temporary placeholders provided by this activator
@@ -19,6 +20,9 @@ This activator works when the player performs actions with the inventory using t
 |`%action%`|Shows the action of the player in the inventory |
 |`%inventory%`|Shows the type of inventory that the player uses. |
 |`%slot%`|Shows the slot used by the player. |
+|`%item%`| Displays the item in the slot that the player clicked on. |
+|`%key%`| Shows the key that the player pressed: `1..9`. If `% key% = 0`, then the key is not pressed. |
+|`%itemkey%`| Displays the item corresponding to the player's button pressed in the lower inventory. |
 
 
  #### Examples
