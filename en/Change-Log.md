@@ -1,5 +1,8 @@
-## v0.10.1+ (WIP)
+## v0.10.2+ (WIP)
 This changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions).
+* No changes yet
+
+## v0.10.2
 * New activator: [DAMAGE](Activator-DAMAGE)
 * New activator: [DAMAGE_BY_BLOCK](Activator-DAMAGE_BY_BLOCK)
 * New activator: [DAMAGE_BY_MOB](Activator-DAMAGE_BY_MOB)
