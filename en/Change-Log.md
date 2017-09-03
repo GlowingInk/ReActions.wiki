@@ -1,6 +1,6 @@
 ## v0.10.2+ (WIP)
 This changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions).
-* No changes yet
+* Modified [INVENTORY_CLICK](Activator-INVENTORY_CLICK) activator. Added a Slot Check. Added "item_amount" placeholder in the Player inventory
 
 ## v0.10.2
 * New activator: [DAMAGE](Activator-DAMAGE)
