@@ -38,6 +38,7 @@ checks for certain conditions (flags) and performs some actions.
 | [BLOCK_CLICK](Activator-BLOCK_CLICK)       | Control the actions on the blocks |
 | [INVENTORY_CLICK](Activator-INVENTORY_CLICK)       | Control on the actions with the inventory using the mouse or keys |
 | [DROP](Activator-DROP)       | Event to throw objects by the player |
+| [PICKUP_ITEM](Activator-PICKUP_ITEM)       | Event to pickup drops by the player |
 | [FLIGHT](Activator-FLIGHT)       | Changing flight mode |
 | [ENTITY_CLICK](Activator-ENTITY_CLICK)       | Right click on the entity |
 | [BLOCK_BREAK](Activator-BLOCK_BREAK)       | The player destroys the block |
