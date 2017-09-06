@@ -12,7 +12,7 @@ To create this activator, use the command:
 |-------------|-------------|
 |%droplocation%| Shows the coordinates of the player when he tried to throw something away. |
 |%pickupDelay%| Delay (in ticks) before this object will be available for capture by players. <br /> If you change this temporary variable by using the action **VAR_TEMP_SET**, then the delay will change. |
-
+|%item%|the item that is thrown out. <br /> If you change this temporary variable using the ** VAR_TEMP_SET ** action, the drop will also change|
 
  #### Examples
 

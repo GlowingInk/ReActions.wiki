@@ -14,6 +14,7 @@ To create this activator, use the command:
 |%blocktype%| Block type |
 |%blockdata%| Block data value |
 |%blocklocation%| Coordinates of the block |
+|%is_drop% | If there is or not a drop when the block is destroyed. <br /> If you change this temporary variable using the ** VAR_TEMP_SET ** action, you can enable or disable the drop. The possible values are: `true/false` |
 
  #### Examples
 
