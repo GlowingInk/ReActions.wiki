@@ -26,6 +26,7 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [CMD](Action-CMD) | Execute command as player |
 | [CMD_OP](Action-CMD_OP) | Execute command as OP |
 | [CMD_CONSOLE](Action-CMD_CONSOLE) | Execute command as server console |
+| [CMD_CHAT](Action-CMD_CHAT) | Execute command as player from chat |
 | [MONEY_PAY](Action-MONEY_PAY) | Debit player's account (and credit target player if defined) |
 | [MONEY_GIVE](Action-MONEY_GIVE) | Credit player's account (and debit source player if defined) |
 | [DELAY](Action-DELAY) | Set global delay variable |
