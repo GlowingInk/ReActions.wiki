@@ -12,6 +12,7 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [GROUP_ADD](Action-GROUP_ADD) | Add player to group |
 | [GROUP_REMOVE](Action-GROUP_REMOVE)| Kick player from group |
 | [MESSAGE](Action-MESSAGE)| Send message to player |
+| [CHAT_MESSAGE](Action-CHAT_MESSAGE)| Send message from player |
 | [BROADCAST](Action-BROADCAST)| Send message to every online player |
 | [DAMAGE](Action-DAMAGE) | Hit player |
 | [TOWN_SET](Action-TOWN_SET) | Move player to Towny's town |
