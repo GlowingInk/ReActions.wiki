@@ -7,7 +7,7 @@ Latest release available on
 Latest dev build available on 
 * [CircleCI ![Snapshot](https://circleci.com/gh/Redolith/ReActions.svg?style=shield&circle-token=2bb628276a494b5ac51ec0a0ae4deda896b6f3e3)](https://circleci.com/gh/Redolith/ReActions)
 
-[**Download latest build now**](http://reactions.fromgate.me/download/latest/)
+[**Download latest build now**](http://reactions.fromgate.me/downloads/latest/)
 
 ## Documentations
 Documentations available on:
