@@ -62,6 +62,7 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | BLOCK | `loc:<Location> block:<blockType>` | Check type of specified block. |
 | GREATER | `param:<digit> value:<digit>` | Check if the parameter is greater than `value` |
 | LOWER | `param:<digit> value:<digit>` | Check if the parameter is lower than `value` |
+| SEL_BLOCKS | `<digit>` | Checks the number of blocks in the selected area. `true` if `digit` <= number of selection blocks |
 
 <!-- menu:top:3 -->
 <!-- menu:sidebar:12 -->
