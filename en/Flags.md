@@ -62,7 +62,10 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | BLOCK | `loc:<Location> block:<blockType>` | Check type of specified block. |
 | GREATER | `param:<digit> value:<digit>` | Check if the parameter is greater than `value` |
 | LOWER | `param:<digit> value:<digit>` | Check if the parameter is lower than `value` |
-| SEL_BLOCKS | `<digit>` | Checks the number of blocks in the selected area. `true` if `digit` <= number of selection blocks |
+| WE_SEL_BLOCKS | `<digit>` | Checks the number of blocks in the selected area. `true` if `digit` <= number of selection blocks |
+| WE_SUPERPICKAXE | `<true/false>` | Checks whether the super pick axe is enabled |
+| WE_TOOLCONTROL | `<true/false>` | Checks if tool control is enabled |
+| REGION_IN_RADIUS | `<digit>` | Checks if exist region in radius from player |
 
 <!-- menu:top:3 -->
 <!-- menu:sidebar:12 -->

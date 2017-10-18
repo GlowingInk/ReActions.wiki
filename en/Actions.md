@@ -75,6 +75,8 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [WALK_SPEED](Action-WALK_SPEED)| Set the player's walking speed |
 | [FLY_SPEED](Action-FLY_SPEED)| Set the player's Flying speed |
 | [IF_ELSE](Action-IF_ELSE)| Conditional operator |
+| [WE_SUPERPICKAXE](Action-WE_SUPERPICKAXE)| This action is used when the player needs to set the "Enable / Disable" option for super pickaxe|
+| [WE_TOOLCONTROL](Action-WE_TOOLCONTROL)| This action is used when the player needs to set the "Enable / Disable" option for tool control|
 
 <!-- menu:top:2 -->
 <!-- menu:sidebar:11 -->
