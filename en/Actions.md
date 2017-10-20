@@ -39,6 +39,7 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [EXECUTE_STOP](Action-EXECUTE_STOP) | Stop executing of delayed activator |
 | [EXECUTE_UNSTOP](Action-EXECUTE_UNSTOP) | Resume executing of stopped activator |
 | [REGION_CLEAR](Action-REGION_CLEAR) | Remove entities (mobs or items) in region |
+| [RADIUS_CLEAR](Action-RADIUS_CLEAR) | Remove entities (mobs or items) in radius from player |
 | [HEAL](Action-HEAL) | Heal player |
 | [BLOCK_SET](Action-BLOCK_SET) | Place block in location |
 | [BLOCK_FILL](Action-BLOCK_FILL) | Fill area define by parameters loc1, loc2 or region with defined block type |
