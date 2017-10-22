@@ -72,6 +72,7 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [REGEX](Action-REGEX)| Pulling data out of the text. Parameter: REGEX input:<Text> regex:<RegExp> prefix<Prefix> |
 | [PLAYER_ID](Action-PLAYER_ID)| Obtaining the UUID of the player |
 | [FILE](Action-FILE)| Actions on the server files |
+| [FLY](Action-FLY)| Set the flight mode |
 | [GLIDE](Action-GLIDE)| Set the flight mode on Elytra |
 | [WALK_SPEED](Action-WALK_SPEED)| Set the player's walking speed |
 | [FLY_SPEED](Action-FLY_SPEED)| Set the player's Flying speed |
