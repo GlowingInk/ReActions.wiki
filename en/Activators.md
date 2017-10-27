@@ -48,6 +48,7 @@ checks for certain conditions (flags) and performs some actions.
 | [DAMAGE_BY_MOB](Activator-DAMAGE_BY_MOB)       | Player Damage by Mob|
 | [WE_CHANGE](Activator-WE_CHANGE)       | Editing the world using the WorldEdit plugin |
 | [WE_SELECTION_REGION](Activator-WE_SELECTION_REGION)       | Selecting a region using the WorldEdit plugin |
+| [GAME_MODE](Activator-GAME_MODE)       | Changing Gamemode |
 
 <!-- menu:top:1 -->
 <!-- menu:sidebar:10 -->

@@ -18,7 +18,7 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | ONLINE | `<RequiredOnline>` | Number of player online |
 | DELAY | `id:<DelayId> [player:<Player] [set-time:<Time>]` | Check the countdown of global delay variable. This flag provided placeholder defined at `DELAY` (`DELAY_PLAYER`) action page |
 | DELAY_PLAYER | `id:<DelayId> [player:<Player] [set-time:<Time>]` | Check the countdown of personal delay variable. This flag provided placeholder defined at `DELAY` (`DELAY_PLAYER`) action page |
-| STATE | `<StateToCheck>` | Check player's state.<br />State to check could be:<br />• STAND<br />• SNEAK<br />• SPRINT<br />• VEHICLE<br />• VEHICLE_MINECART<br />• VEHICLE_BOAT<br />• VEHICLE_PIG<br />• VEHICLE_HORSE<br />• FLY<br />• OP<br />• SPECTATOR_TARGET <br />• GLIDE |
+| STATE | `<StateToCheck>` | Check player's state.<br />State to check could be:<br />• STAND<br />• SNEAK<br />• SPRINT<br />• VEHICLE<br />• VEHICLE_MINECART<br />• VEHICLE_BOAT<br />• VEHICLE_PIG<br />• VEHICLE_HORSE<br />• FLY<br />• OP<br />• SPECTATOR_TARGET <br />• GLIDE <br />• GOD |
 | REGION |`[<World>.]<RegionName>` | Is player in region?<br />ReActions uses a format `[<World>.]<RegionName>` to determine exist region. You can skip the world name if you region located at your server main world.<br />Examples:<br />• REGION NetherWorld.spawn<br />• REGION spawn<br /> To check if the player is outside of any region: <br /> REGION \_\_global\_\_ |
 | REGION_PLAYERS | `[<World>.]<RegionName>/<NumberOfPlayers>` | This flag returns true when there `<NumberOfPlayers>` (or more) players located in region `[<World>.]<RegionName>` |
 | REGION_MEMBER | `[<World>.]<RegionName>` | Is player member of region? |
