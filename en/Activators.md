@@ -49,6 +49,7 @@ checks for certain conditions (flags) and performs some actions.
 | [WE_CHANGE](Activator-WE_CHANGE)       | Editing the world using the WorldEdit plugin |
 | [WE_SELECTION_REGION](Activator-WE_SELECTION_REGION)       | Selecting a region using the WorldEdit plugin |
 | [GAME_MODE](Activator-GAME_MODE)       | Changing Gamemode |
+| [GOD](Activator-GOD)       | Changing God Mode |
 
 <!-- menu:top:1 -->
 <!-- menu:sidebar:10 -->
