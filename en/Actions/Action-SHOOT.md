@@ -1,6 +1,6 @@
 Shoot (without projectile) in player view direction.
  
-`SHOOT <distance> <damage> [hitOnlyOne] [execActivator]` 
+`SHOOT <distance> <damage> [hitOnlyOne] [knockbackTarget] [execActivator]` 
 
 There are some invisible blocks, that did not stop "bullet": `FENCE`, `FENCE_GATE`, `IRON_BARDING`, `IRON_FENCE`, `NETHER_FENCE`
 
@@ -14,6 +14,7 @@ You can configure list of this blocks in plugin [configuration file](Plugin-Conf
 |`<damage>` |`damage:<number>` | Damage amount that target entity (mob, player) will receive |
 |`<damage>` |`damage:<min>-<max>` | Random damage amount that target entity (mob, player) will receive
 |`[hitOnlyOne]`|`singlehit:<true/false>`| Hit only first entity or all entities found in shot-line |
+|`[knockbackTarget]` | `knockbackTarget: <digit>` | Knockback a living entity if a shot hits it |
 |`[execActivator]`|`run:{activator:<ActivatorId> playeronly:<true / false>` | Run EXEC-activator<br />If `playeronly` (default value - `true`) is set to `false` EXEC-activator will be exectuted relatively to mobs<br />All parameters of EXEC-activators are supproted |
  
  #### Temporary placeholders provided by this action

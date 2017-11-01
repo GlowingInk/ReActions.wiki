@@ -5,6 +5,7 @@ This activator works when the player performs actions with the inventory using t
 
 | Element | Possible values | Description |
 |---------|-----------------|-------------|
+|`name`| `` |The Inventory name. |
 |`click`| `ANY, CONTROL_DROP, CREATIVE, DOUBLE_CLICK, DROP, LEFT, MIDDLE, NUMBER_KEY, RIGHT, SHIFT_LEFT, SHIFT_RIGHT, UNKNOWN, WINDOW_BORDER_LEFT, WINDOW_BORDER_RIGHT` <br /> |The type of click that triggered the activator. By default `click:ANY` - triggered by any action. |
 |`action`|`ANY, CLONE_STACK, COLLECT_TO_CURSOR, DROP_ALL_CURSOR, DROP_ALL_SLOT, DROP_ONE_CURSOR, DROP_ONE_SLOT, HOTBAR_MOVE_AND_READD, HOTBAR_SWAP, MOVE_TO_OTHER_INVENTORY, NOTHING, PICKUP_ALL, PICKUP_HALF, PICKUP_ONE, PICKUP_SOME, PLACE_ALL, PLACE_ONE, PLACE_SOME, SWAP_WITH_CURSOR, UNKNOWN`| The type of action that triggered the activator. By default `action:ANY` - triggered by any action in the inventory.|
 |`inventory`|`ANY, ANVIL, BEACON, BREWING, CHEST, CRAFTING, CREATIVE, DISPENSER, DROPPER, ENCHANTING, ENDER_CHEST, HOPPER, MERCHANT, PLAYER, SHULKER_BOX, WORKBENCH`|The inventory type. Default `inventory:ANY` - triggered by any inventory type|
@@ -17,6 +18,7 @@ This activator works when the player performs actions with the inventory using t
 
 |Placeholder| Description|
 |-----------|------------|
+|`%name%`|Shows, at what Inventory name |
 |`%click%`|Shows, at what action of the player the activator has worked |
 |`%action%`|Shows the action of the player in the inventory |
 |`%inventory%`|Shows the type of inventory that the player uses. |

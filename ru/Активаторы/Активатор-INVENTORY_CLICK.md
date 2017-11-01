@@ -5,6 +5,7 @@
 
 | Элемент | Возможные значения | Описание |
 |---------|--------------------|----------|
+|`name`| `` | Название инвентаря. |
 |`click`| `ANY, CONTROL_DROP, CREATIVE, DOUBLE_CLICK, DROP, LEFT, MIDDLE, NUMBER_KEY, RIGHT, SHIFT_LEFT, SHIFT_RIGHT, UNKNOWN, WINDOW_BORDER_LEFT, WINDOW_BORDER_RIGHT` <br /> |Тип клика, из-за которого сработал активатор. По умолчанию `click: ANY` - срабатывает при любом действии. |
 |`action`|`ANY, CLONE_STACK, COLLECT_TO_CURSOR, DROP_ALL_CURSOR, DROP_ALL_SLOT, DROP_ONE_CURSOR, DROP_ONE_SLOT, HOTBAR_MOVE_AND_READD, HOTBAR_SWAP, MOVE_TO_OTHER_INVENTORY, NOTHING, PICKUP_ALL, PICKUP_HALF, PICKUP_ONE, PICKUP_SOME, PLACE_ALL, PLACE_ONE, PLACE_SOME, SWAP_WITH_CURSOR, UNKNOWN`| Действие игрока в инвентаре при клике, из-за которого сработал активатор. По умолчанию `action:ANY` -  срабатывает при любом действии. |
 |`inventory`|`ANY, ANVIL, BEACON, BREWING, CHEST, CRAFTING, CREATIVE, DISPENSER, DROPPER, ENCHANTING, ENDER_CHEST, HOPPER, MERCHANT, PLAYER, SHULKER_BOX, WORKBENCH`| Тип инвентаря, который использует игрок. По умолчанию `inventory:ANY` - срабатывает при любом типе инвентаря |
@@ -16,6 +17,7 @@
 #### Временные плейсхолдеры, действующие в этом активаторе
 |Плейсхолдер| Описание |
 |-----------|----------|
+|`%name%`| Показывает название инвентаря. |
 |`%click%`| Показывает, на какое действие клика сработал активатор. |
 |`%action%`| Показывает действие игрока в инвентаре при клике. |
 |`%inventory%`| Показывает тип инвентаря, который использует игрок. |
