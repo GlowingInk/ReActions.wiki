@@ -6,7 +6,7 @@ Plugin configuration stored in file `config.yml`. After editing this file you mu
 general:
   language: english   # supported languages: english, russian. 
   check-updates: true # check for new versions on dev.bukkit.org site 
-  player-self-variable-file: false # # If true, the player's personal variables will be stored in a separate file of the variables directory
+  player-self-variable-file: false # If true, the player's personal variables will be stored in a separate file of the variables directory
   player-asynch-save-self-variable-file: false # This is an experimental parameter. If set to true and player-self-variable-file: true, the personal variables will be stored asynchronously. To reduce the load on the server.  
 reactions:
   show-messages-for-actions: tp,grpadd,grprmv,townset,townkick,itemrmv,itemgive,moneypay,moneygive  # display built-in messages for this actions.
