@@ -28,6 +28,7 @@ checks for certain conditions (flags) and performs some actions.
 | [INVENTORY_CLICK](Activator-INVENTORY_CLICK)       | Control on the actions with the inventory using the mouse or keys |
 | [ITEM_CLICK](Activator-ITEM_CLICK)     | Right click holding specified item in hand |
 | [ITEM_CONSUME](Activator-ITEM_CONSUME)   | Consume (eat or drink) specified item |
+| [ITEM_HELD](Activator-ITEM_HELD)      | Player changes the item in his hand |
 | [ITEM_HOLD](Activator-ITEM_HOLD)      | Holding specified item in hand |
 | [ITEM_WEAR](Activator-ITEM_WEAR)      | Wear specified item |
 | [JOIN](Activator-JOIN)           | Player joining the server |
