@@ -59,6 +59,7 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [SQL_DELETE](Action-SQL_DELETE)| Execute delete-query (delete record in MySQL database table) |
 | [SQL_INSERT](Action-SQL_INSERT)| Execute insert-query (insert new row in table at MySQL database) |
 | [SQL_SELECT](Action-SQL_SELECT)| Execute SQL query and store field located in first row (and defined column) at variable |
+| [SQL_SET](Action-SQL_SET)| Set the SQL variable |
 | [SQL_UPDATE](Action-SQL_UPDATE)| Execute update-query (update field of table at MySQL database) |
 | [TIMER_RESUME](Action-TIMER_RESUME)| Resumes execution of stopped timer |
 | [TIMER_STOP](Action-TIMER_STOP)| Stops execution of timer |
