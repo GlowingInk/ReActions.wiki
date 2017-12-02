@@ -1,6 +1,7 @@
 ## v0.10.2+ (WIP)
 This changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions).
 * Modified [INVENTORY_CLICK](Activator-INVENTORY_CLICK) activator. Added a Slot Check. Added "item_amount" placeholder in the Player inventory
+* Modifeid [DOOR](Activator-DOOR) activator. Now it supports all type of door blocks (including iron doors).
 
 ## v0.10.2
 * New activator: [DAMAGE](Activator-DAMAGE)
