@@ -1,7 +1,25 @@
 ## v0.10.2+ (WIP)
-This changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions).
-* Modified [INVENTORY_CLICK](Activator-INVENTORY_CLICK) activator. Added a Slot Check. Added "item_amount" placeholder in the Player inventory
-* Modifeid [DOOR](Activator-DOOR) activator. Now it supports all type of door blocks (including iron doors).
+These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions). [Download last build](http://reactions.fromgate.me/downloads/latest/).
+* Added [ITEM_HELD](Activator-ITEM_HELD) Activator.
+* Added [GOD](Activator-GOD) Activator.
+* Added [GAME_MODE](Activator-GAME_MODE) Activator.
+* Added [PICKUP_ITEM](Activator-PICKUP_ITEM) Activator.
+* Added [WE_CHANGE](Activator-WE_CHANGE) Activator.
+* Added [WE_SELECTION_REGION](Activator-WE_SELECTION_REGION) Activator.
+* Added [SQL_SET](Action-SQL_SET) Action.
+* Added [FLY](Action-FLY) Action.
+* Added [CHAT_MESSAGE](Action-CHAT_MESSAGE) Action.
+* Added [RADIUS_CLEAR](Action-RADIUS_CLEAR) Action.
+* Added [WE_SUPERPICKAXE](Action-WE_SUPERPICKAXE) Action.
+* Added [WE_TOOLCONTROL](Action-WE_SUPERPICKAXE) Action.
+* Added new [flags](Flags): WE_SUPERPICKAXE, WE_TOOLCONTROL, REGION_IN_RADIUS, SEL_BLOCKS, GREATER, LOWER.
+* Modified [INVENTORY_CLICK](Activator-INVENTORY_CLICK) activator. Added a Slot Check. Added "item_amount" placeholder in the Player inventory.
+* Modified [DOOR](Activator-DOOR) activator. Now it supports all type of door blocks (including iron doors).
+* Modified [MENU_ITEM](Action-MENU_ITEM) action. Temporary variables added.
+* Modified [SHOOT](Action-SHOOT) action. Target knockback added.
+* Modified [PICKUP_ITEM](Activator-PICKUP_ITEM), [DROP](Activator-DROP), [BLOCK_BREAK](Activator-BLOCK_BREAK) activators
+* Modified [MOB_SPAWN](Action-MOB_SPAWN). Multiple passengers supported.  
+* Modified [MOB_DAMAGE](Activator-MOB_DAMAGE) activator. Added new damage type - PotionSplash. 
 
 ## v0.10.2
 * New activator: [DAMAGE](Activator-DAMAGE)
