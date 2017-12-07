@@ -13,6 +13,7 @@ These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActi
 * Added [WE_SUPERPICKAXE](Action-WE_SUPERPICKAXE) Action.
 * Added [WE_TOOLCONTROL](Action-WE_SUPERPICKAXE) Action.
 * Added new [flags](Flags): WE_SUPERPICKAXE, WE_TOOLCONTROL, REGION_IN_RADIUS, SEL_BLOCKS, GREATER, LOWER.
+* Added alternative method to check coordinates while player moving (using tasks instead of PlayerMoveEvent listener). It disabled by default. Could affect to REGION_ENTER, REGION, REGION_LEAVE activators and BACK action.
 * Modified [INVENTORY_CLICK](Activator-INVENTORY_CLICK) activator. Added a Slot Check. Added "item_amount" placeholder in the Player inventory.
 * Modified [DOOR](Activator-DOOR) activator. Now it supports all type of door blocks (including iron doors).
 * Modified [MENU_ITEM](Action-MENU_ITEM) action. Temporary variables added.
