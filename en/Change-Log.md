@@ -20,7 +20,8 @@ These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActi
 * Modified [SHOOT](Action-SHOOT) action. Target knockback added.
 * Modified [PICKUP_ITEM](Activator-PICKUP_ITEM), [DROP](Activator-DROP), [BLOCK_BREAK](Activator-BLOCK_BREAK) activators
 * Modified [MOB_SPAWN](Action-MOB_SPAWN). Multiple passengers supported.  
-* Modified [MOB_DAMAGE](Activator-MOB_DAMAGE) activator. Added new damage type - PotionSplash. 
+* Modified [MOB_DAMAGE](Activator-MOB_DAMAGE) activator. Added new damage type - PotionSplash.
+* Fixed items/blocks clicked twice on 1.9+ 
 
 ## v0.10.2
 * New activator: [DAMAGE](Activator-DAMAGE)
