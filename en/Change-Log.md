@@ -27,7 +27,7 @@ These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActi
 * Modified [MOB_DAMAGE](Activator-MOB_DAMAGE) activator. Added new damage type - PotionSplash.
 * Changed stats service from McStats to [bStats](https://bstats.org/plugin/bukkit/ReActions).
 * Fixed items/blocks clicked twice on 1.9+.
-* Fixed variables returned "\\" and "\$" instead of "\" and "$".
+* Fixed variables returned `\\` and `\$` instead of `\` and `$`.
 * Lot of minor fixes and optimizations.
 
 ## v0.10.2
