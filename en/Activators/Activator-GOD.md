@@ -1,4 +1,5 @@
 This activator works when the player is changing the god mode.
+> This plugin is experimental and by default it is disabled in config.yml
 
 To create this activator, use the command:
 
