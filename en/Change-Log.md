@@ -1,5 +1,9 @@
-## v0.10.2+ (WIP)
+## v0.11.0+ (WIP)
+* There's no changes yet :)
+
 These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions). [Download last build](http://reactions.fromgate.me/downloads/latest/).
+
+## v0.11.0
 * Added [ITEM_HELD](Activator-ITEM_HELD) Activator.
 * Added [GOD](Activator-GOD) Activator.
 * Added [GAME_MODE](Activator-GAME_MODE) Activator.
@@ -21,8 +25,10 @@ These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActi
 * Modified [PICKUP_ITEM](Activator-PICKUP_ITEM), [DROP](Activator-DROP), [BLOCK_BREAK](Activator-BLOCK_BREAK) activators
 * Modified [MOB_SPAWN](Action-MOB_SPAWN). Multiple passengers supported.  
 * Modified [MOB_DAMAGE](Activator-MOB_DAMAGE) activator. Added new damage type - PotionSplash.
-* Fixed items/blocks clicked twice on 1.9+
-* Fixed variables returned "\\" and "\$" instead of "\" and "$" 
+* Changed stats service from McStats to [bStats](https://bstats.org/plugin/bukkit/ReActions).
+* Fixed items/blocks clicked twice on 1.9+.
+* Fixed variables returned "\\" and "\$" instead of "\" and "$".
+* Lot of minor fixes and optimizations.
 
 ## v0.10.2
 * New activator: [DAMAGE](Activator-DAMAGE)
