@@ -1,5 +1,5 @@
 ## v0.11.0+ (WIP)
-* There's no changes yet :)
+* Fixed command /react add didn't work on server v 1.7.10
 
 These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions). [Download last build](http://reactions.fromgate.me/downloads/latest/).
 
