@@ -28,6 +28,7 @@ Result of any flag can be inverted. You need to put symbol "`!`" in front of fla
 | FOODLEVEL| `<FoodLevel>`| Check food level|
 | XP| `<XPValue>`| Check player total experience|
 | LEVEL| `<LevelValue>`| Check player experience level|
+| HEALTH| `<HealthValue>`| Check player health value|
 | POWER| `<Location>`| Check redstone power state of block|
 | WORLD| `<WorldName>`| Check player's world|
 | BIOME| `<BiomeName>`| Check biome around player|

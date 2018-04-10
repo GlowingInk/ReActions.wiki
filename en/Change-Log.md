@@ -1,4 +1,5 @@
 ## v0.11.0+ (WIP)
+* Added flag [HEALTH](Flags) — check player health value
 * Fixed command /react add didn't work on server v 1.7.10
 * Fixed issue related to incompatibility of different API versions. 
 * Command register messages (during server starting) united into one message.
