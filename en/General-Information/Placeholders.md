@@ -36,6 +36,8 @@ Some activators, actions or flags provides additional local (temporary) placehol
 ## Flag-placeholders
 In addition all flags are... also could be used as placeholders. Just add "_flag" to flag's name and you'll get a flag-placeholder. For example, placeholder %time_flag% will replaced with values of flag `TIME` if this flag is used in activator.
 
+If you need to get flag check result you must use placeholder `<flag_name>_flag_val`, that will return true or false.
+
 ## PlaceholderAPI supported placeholder
 If you use plugin [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) on your server you can use placeholders provided by this plugin in any activators, actions or flags.
 
