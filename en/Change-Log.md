@@ -5,7 +5,7 @@
 * Fixed issue related to incompatibility of different API versions. 
 * Command register messages (during server starting) united into one message.
 
-These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions). [Download last build](http://reactions.fromgate.me/downloads/latest/).
+These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions). [Download last build](http://reactions.fromgate.me/downloads/ReActions-1.0-SNAPSHOT.jar).
 
 ## v0.11.0
 * Added [ITEM_HELD](Activator-ITEM_HELD) Activator.
