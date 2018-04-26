@@ -1,11 +1,14 @@
-## v0.11.0+ (WIP)
+## v0.11.1+ (WIP)
+* There's no changes yet ;-)
+
+These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions). [Download last build](http://reactions.fromgate.me/downloads/ReActions-1.0-SNAPSHOT.jar).
+
+## v0.11.1
 * Flags will create temporary placeholder `<FLAG_NAME>_FLAG_VAL`, that will contain result of the flag check (true / false)
 * Added flag [HEALTH](Flags) — check player health value
 * Fixed command /react add didn't work on server v 1.7.10
 * Fixed issue related to incompatibility of different API versions. 
 * Command register messages (during server starting) united into one message.
-
-These changes included into [dev-builds](https://circleci.com/gh/Redolith/ReActions). [Download last build](http://reactions.fromgate.me/downloads/ReActions-1.0-SNAPSHOT.jar).
 
 ## v0.11.0
 * Added [ITEM_HELD](Activator-ITEM_HELD) Activator.
