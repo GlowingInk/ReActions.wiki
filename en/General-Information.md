@@ -2,7 +2,7 @@
 ReActions is plugin for **craftbukkit**/**spigot**. We regularly update ReActions to make it compatible with latest versions of craftbukkit/spigot.
 And we also trying to keep compatibility with older servers. Currently ReActions supports craftbukkit 1.5.2 and newer.
 
-Other Minecraft server cores are not supported.  
+Other Minecraft server cores are not supported. 
 
 
 ## General features
