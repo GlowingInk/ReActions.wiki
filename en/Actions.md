@@ -77,6 +77,7 @@ Each activator can contain an unlimited number of actions and reactions. Actions
 | [VAR_TEMP_SET](Action-VAR_TEMP_SET)| Create temporary variable |
 | [VELOCITY](Action-VELOCITY) | Set player''s velocity (you can force player to jump or change movement direction) |
 | [VELOCITY_JUMP](Action-VELOCITY_JUMP)| Jump to location |
+| [WAIT](Action-WAIT)| Wait some time before execute next action |
 | [WALK_SPEED](Action-WALK_SPEED)| Set the player's walking speed |
 | [WE_SUPERPICKAXE](Action-WE_SUPERPICKAXE)| This action is used when the player needs to set the "Enable / Disable" option for super pickaxe|
 | [WE_TOOLCONTROL](Action-WE_TOOLCONTROL)| This action is used when the player needs to set the "Enable / Disable" option for tool control|
