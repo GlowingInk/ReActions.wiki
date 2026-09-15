@@ -16,4 +16,4 @@
  
 #### Пример
 * `/exec Activator player:fromgate delay:01:05` - запустит активатор Activator через минуту для игрока fromgate.
-* `/exec Activator player:{region world.spawns} delay:15s` - запустит активатор Activator через 15 секунд для всех игроков, находящихся  в регионе «spawn» в мире «world»
+* `/exec Activator player:{region world.spawns} delay:15s` - запустит активатор Activator через 15 секунд для всех игроков, находящихся  в регионе "spawn" в мире "world"
