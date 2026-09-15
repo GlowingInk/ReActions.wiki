@@ -2,11 +2,11 @@
 
 Чтобы создать этот активатор, воспользуйтесь командой:
 
-`/reactions activator <ActivatorId> create BLOCK_CLICK [block-type:`[`<blockType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)`] [click-type:left/right/any] [location:`[`<Координаты>`](Формат-координат)`]`
+`/reactions activator <ActivatorId> create BLOCK_CLICK [block-type:`[`<Блок>`](Формат-блока)`] [click-type:left/right/any] [location:`[`<Координаты>`](Формат-координат)`]`
 
 ### Параметры
-#### `[block-type:<Тип блока>]`
-Тип блока, клик по которому отслеживает активатор. Если не указан - реагирует на любой блок
+#### `[block-type:<Блок>]`
+Блок (в [формате блока](Формат-блока)), клик по которому отслеживает активатор. Если не указан - реагирует на любой блок
 #### `[click-type:<left|right|any>]`
 Кнопка мыши, клик которой отслеживает активатор. По умолчанию `click-type: any`
 #### `[location:<Координаты>]`

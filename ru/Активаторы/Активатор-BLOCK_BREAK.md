@@ -2,11 +2,11 @@
 
 Чтобы создать этот активатор, воспользуйтесь командой:
 
-`/reactions activator <ActivatorId> create BLOCK_BREAK [block:`[`<ФорматПредмета(ТолькоБлоки!)>`](Формат-предмета)`] [loc:`[`<Координаты>`](Формат-координат)`]`
+`/reactions activator <ActivatorId> create BLOCK_BREAK [block:`[`<Блок>`](Формат-блока)`] [loc:`[`<Координаты>`](Формат-координат)`]`
 
 ### Параметры
 #### `[block:<Блок>]`
-Блок (в [формате предмета](Формат-предмета), поддерживаются только предметы-блоки), разрушение которого отслеживает активатор. Если не указан - реагирует на любой блок
+Блок (в [формате блока](Формат-блока)), разрушение которого отслеживает активатор. Если не указан - реагирует на любой блок
 #### `[loc:<Координаты>]`
 Координаты конкретного блока, разрушение которого отслеживает активатор. Если не указаны - реагирует на разрушение в любой точке
 
@@ -36,26 +36,26 @@ BLOCK_BREAK:
       - CANCEL_EVENT=true
 ```
  2. Запрет на разрушение всех сундуков в мире:<br />
- `/reactions activator bb2 create BLOCK_BREAK block:type:CHEST`<br />
+ `/reactions activator bb2 create BLOCK_BREAK block:chest`<br />
  `/reactions activator bb2 action add CANCEL_EVENT true`<br />
 или<br />
 ```
 BLOCK_BREAK:
   bb2:
-    block: type:CHEST
+    block: chest
     actions:
     - CANCEL_EVENT=true
 ```
  3. Запрет на разрушение одного сундука. Ставим сундук в нужной точке, смотрим на него и вводим команду:<br />
    `/reactions activator bb3 create BLOCK_BREAK`<br />
  или вводим команду явно:
-   `/reactions activator bb3 create BLOCK_BREAK block:type:CHEST loc:world,100,60,100`<br />
+   `/reactions activator bb3 create BLOCK_BREAK block:chest loc:world,100,60,100`<br />
    `/reactions activator bb3 action add CANCEL_EVENT true`<br />
  или<br />
 ```
 BLOCK_BREAK:
   bb3:
-    block: type:CHEST
+    block: chest
     location: world,100,60,100
     actions:
     - CANCEL_EVENT=true
@@ -78,13 +78,13 @@ BLOCK_BREAK:
 ```
 
 5. Выводить сообщение при разрушении красной шерсти  
-`/reactions activator break_red_wool create BLOCK_BREAK block:{type:WOOL color:RED}`  
+`/reactions activator break_red_wool create BLOCK_BREAK block:red_wool`  
 `/reactions activator break_red_wool action add MESSAGE &cЭто была красивая красная шерсть...`  
 или  
 ```
 BLOCK_BREAK:
   break_red_wool:
-    block: type:WOOL color:RED
+    block: red_wool
     actions:
     - MESSAGE=&cЭто была красивая красная шерсть...
 ```

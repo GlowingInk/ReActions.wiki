@@ -2,11 +2,11 @@
 
 Чтобы создать этот активатор, воспользуйтесь командой:
 
-`/reactions activator <ActivatorId> create DAMAGE_BY_BLOCK [block:`[`<ФорматПредмета(ТолькоБлоки!)>`](Формат-предмета)`] [loc:`[`<Координаты>`](Формат-координат)`] [cause:`[`<type>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)`]`
+`/reactions activator <ActivatorId> create DAMAGE_BY_BLOCK [block:`[`<Блок>`](Формат-блока)`] [loc:`[`<Координаты>`](Формат-координат)`] [cause:`[`<type>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)`]`
 
 ### Параметры
 #### `[block:<Блок>]`
-Блок (в [формате предмета](Формат-предмета), поддерживаются только предметы-блоки), повреждение от которого отслеживает активатор. Если не указан - реагирует на любой блок
+Блок (в [формате блока](Формат-блока)), повреждение от которого отслеживает активатор. Если не указан - реагирует на любой блок
 #### `[loc:<Координаты>]`
 Координаты конкретного блока, повреждение от которого отслеживает активатор. Если не указаны - реагирует на повреждение из любой точки
 #### `[cause:<DamageCause>]`
