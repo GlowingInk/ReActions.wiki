@@ -2,9 +2,9 @@
 
 Чтобы создать активатор надо воспользоваться командой:
  
-`/react add LEVER <ИмяАктиватора> [ON | OFF | ANY]`
+`/reactions activator <ИмяАктиватора> create LEVER [ON | OFF | ANY]`
  
 #### Пример:
-`/react add lever LeverActivator on`
+`/reactions activator LeverActivator create LEVER on`
 
 Этот активатор будет выполняться только тогда когда рычаг будет "включаться".

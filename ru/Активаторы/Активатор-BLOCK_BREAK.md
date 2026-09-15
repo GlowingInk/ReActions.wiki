@@ -2,23 +2,31 @@
 
 Чтобы создать этот активатор, воспользуйтесь командой:
 
-`/react add BLOCK_BREAK <ActivatorId> [block:`[`<ФорматПредмеа(ТолькоБлоки!)>`](Формат-Предмета)`] [loc:`[`<Координаты>`](Формат-Координат)`]`
+`/reactions activator <ActivatorId> create BLOCK_BREAK [block:`[`<ФорматПредмета(ТолькоБлоки!)>`](Формат-предмета)`] [loc:`[`<Координаты>`](Формат-координат)`]`
 
- #### Временные плейсхолдеры, действующие в этом активаторе:
+### Параметры
+#### `[block:<Блок>]`
+Блок (в [формате предмета](Формат-предмета), поддерживаются только предметы-блоки), разрушение которого отслеживает активатор. Если не указан - реагирует на любой блок
+#### `[loc:<Координаты>]`
+Координаты конкретного блока, разрушение которого отслеживает активатор. Если не указаны - реагирует на разрушение в любой точке
 
-|Placeholder| Описание |
-|-----------|----------|
-|%block% | Сломанный блок, представленный в [формате предмета](Формат-предмета) |
-|%blocktype%| Тип блока |
-|%blockdata%| Зачение data блока |
-|%blocklocation%| Координаты блока |
-|%is_drop%|Есть ли дроп при разрушении или нет.<br />Если изменить эту временную переменную при помощи действия **VAR_TEMP_SET**, то можно разрешить или запретить дроп. Возможные значения: `true/false`|
+### Локальные плейсхолдеры
+#### `%[blocktype]`
+Тип сломанного блока
+#### `%[blocklocation]`
+Координаты блока
+#### `%[block_x]`, `%[block_y]`, `%[block_z]`, `%[block_world]`
+Координаты блока по отдельности и его мир
+#### `%[block]`
+Сам блок как объект: по умолчанию раскрывается в тип блока, но поддерживает обращение к отдельным полям через двоеточие - `%[block:x]`, `%[block:y]`, `%[block:z]`, `%[block:world]`, `%[block:type]`, `%[block:location]`
+#### `%[is_drop]`
+Есть ли дроп при разрушении или нет. Если изменить эту временную переменную при помощи действия [LOCAL_VAR](Действие-LOCAL_VAR), то можно разрешить или запретить дроп. Возможные значения: `true`/`false`
 
- #### Примеры
+#### Примеры
 
  1. Запрет на разрушение всех блоков в мире:<br />
- `/react add BLOCK_BREAK bb` Смотрим на небо, когда вводим эту команду<br />
- `/react add bb a CANCEL_EVENT true`<br />
+ `/reactions activator bb create BLOCK_BREAK` Смотрим на небо, когда вводим эту команду<br />
+ `/reactions activator bb action add CANCEL_EVENT true`<br />
  или<br />
 ```
 BLOCK_BREAK:
@@ -28,8 +36,8 @@ BLOCK_BREAK:
       - CANCEL_EVENT=true
 ```
  2. Запрет на разрушение всех сундуков в мире:<br />
- `/react add BLOCK_BREAK bb2 block:type:CHEST`<br />
- `/react add bb2 a CANCEL_EVENT true`<br />
+ `/reactions activator bb2 create BLOCK_BREAK block:type:CHEST`<br />
+ `/reactions activator bb2 action add CANCEL_EVENT true`<br />
 или<br />
 ```
 BLOCK_BREAK:
@@ -39,10 +47,10 @@ BLOCK_BREAK:
     - CANCEL_EVENT=true
 ```
  3. Запрет на разрушение одного сундука. Ставим сундук в нужной точке, смотрим на него и вводим команду:<br />
-   `/react add BLOCK_BREAK bc3`<br />
+   `/reactions activator bb3 create BLOCK_BREAK`<br />
  или вводим команду явно:
-   `/react add BLOCK_BREAK bb3 block:type:CHEST loc:world,100,60,100`<br />
-   `/react add bb3 a CANCEL_EVENT true`<br />
+   `/reactions activator bb3 create BLOCK_BREAK block:type:CHEST loc:world,100,60,100`<br />
+   `/reactions activator bb3 action add CANCEL_EVENT true`<br />
  или<br />
 ```
 BLOCK_BREAK:
@@ -55,23 +63,23 @@ BLOCK_BREAK:
 `location: world,100,60,100` -  координаты сундука<br /><br />
 
  4. Запретить разрушать только определённые блоки мира:<br />
-`/react add BLOCK_BREAK bb4`<br />
-`/react add bb4 f COMPARE param:%blocktype% value1:DIRT value2:GRASS value3:STONE`<br />
-`/react add bb4 a CANCEL_EVENT true`<br />
+`/reactions activator bb4 create BLOCK_BREAK`<br />
+`/reactions activator bb4 flag add COMPARE param:%[blocktype] value1:DIRT value2:GRASS value3:STONE`<br />
+`/reactions activator bb4 action add CANCEL_EVENT true`<br />
 или<br />
 ```
 BLOCK_BREAK:
   bb4:
     block: ''
     flags:
-    - COMPARE=param:%blocktype% value1:DIRT value2:GRASS value3:STONE
+    - COMPARE=param:%[blocktype] value1:DIRT value2:GRASS value3:STONE
     actions:
     - CANCEL_EVENT=true
 ```
 
 5. Выводить сообщение при разрушении красной шерсти  
-`/react add BLOCK_BREAK break_red_wool block:{type:WOOL color:RED}`  
-`/react add break_red_wool a MESSAGE &cЭто была красивая красная шерсть...`  
+`/reactions activator break_red_wool create BLOCK_BREAK block:{type:WOOL color:RED}`  
+`/reactions activator break_red_wool action add MESSAGE &cЭто была красивая красная шерсть...`  
 или  
 ```
 BLOCK_BREAK:

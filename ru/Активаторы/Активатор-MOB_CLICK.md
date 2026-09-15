@@ -1,6 +1,24 @@
 Активатор MOB_CLICK выполняется когда игрок кликает правой кнопкой мыши по мобу. Для указания определенного моба, можно использовать имя. Если Вы используете какой-то плагин, который создает NPC на сервере, то можно использовать тип моба - PLAYER и его имя для привязки активатора к данному NPC.
 
-`/react add MOB_CLICK <ИмяАктиватора> type:`[`<ТипСущности>`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)` name:<ИмяМоба>`
- 
+`/reactions activator <ИмяАктиватора> create MOB_CLICK mob-type:`[`<ТипСущности>`](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)` [mob-name:<ИмяМоба>] [location:<Координаты>]`
+
+### Параметры
+#### `mob-type:<ТипСущности>`
+[Тип](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) моба, клик по которому отслеживает активатор
+#### `[mob-name:<ИмяМоба>]`
+Уникальное имя моба. Если не указано - реагирует только на моба без уникального имени
+#### `[location:<Координаты>]`
+Координаты конкретного моба, клик по которому отслеживает активатор. Если не указаны - реагирует в любой точке
+
+### Локальные плейсхолдеры
+#### `%[moblocation]`
+Координаты моба
+#### `%[mobtype]`
+Тип моба
+#### `%[mobname]`
+Имя моба. Если у моба нет какого-то уникального имени, то будет подставлен тип моба
+#### `%[entity]`
+Моб как объект: по умолчанию раскрывается в тип сущности, но поддерживает обращение к отдельным полям через двоеточие - `%[entity:x]`, `%[entity:y]`, `%[entity:z]`, `%[entity:world]`, `%[entity:type]`, `%[entity:name]`, `%[entity:location]`, `%[entity:uuid]`
+
 #### Пример:
-`/react add MOB_CLICK SuperCowClick name:{&6Бурёнка} type:COW`
+`/reactions activator SuperCowClick create MOB_CLICK mob-name:{&6Бурёнка} mob-type:COW`

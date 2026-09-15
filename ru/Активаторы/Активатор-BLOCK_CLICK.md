@@ -2,21 +2,31 @@
 
 Чтобы создать этот активатор, воспользуйтесь командой:
 
-`/react add BLOCK_CLICK <ActivatorId> [type: `[`<blockType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)`] [click: left/Right/Any] [loc: `[`<loc>`](Формат-Координат)`]`
+`/reactions activator <ActivatorId> create BLOCK_CLICK [block-type:`[`<blockType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)`] [click-type:left/right/any] [location:`[`<Координаты>`](Формат-координат)`]`
 
- #### Временные плейсхолдеры, действующие в этом активаторе:
+### Параметры
+#### `[block-type:<Тип блока>]`
+Тип блока, клик по которому отслеживает активатор. Если не указан - реагирует на любой блок
+#### `[click-type:<left|right|any>]`
+Кнопка мыши, клик которой отслеживает активатор. По умолчанию `click-type: any`
+#### `[location:<Координаты>]`
+Координаты конкретного блока, клик по которому отслеживает активатор. Если не указаны - реагирует на клик в любой точке
 
-|Placeholder| Описание|
-|-----------|------------|
-|%blocktype%|тип блока |
-|%blocklocation%|координаты блока |
-|%click%|`left` или `right`, в зависимости от того какой кнопкой мыши кликнули по блоку.|
+### Локальные плейсхолдеры
+#### `%[blocktype]`
+Тип блока
+#### `%[blocklocation]`
+Координаты блока
+#### `%[block_x]`, `%[block_y]`, `%[block_z]`, `%[block_world]`
+Координаты блока по отдельности и его мир
+#### `%[block]`
+Сам блок как объект: по умолчанию раскрывается в тип блока, но поддерживает обращение к отдельным полям через двоеточие - `%[block:x]`, `%[block:y]`, `%[block:z]`, `%[block:world]`, `%[block:type]`, `%[block:location]`
 
- #### Примеры
+#### Примеры
 
  1. Запрет на редактирование мира. Нельзя ни поставить блоки, ни сломать их:<br />
- `/react add BLOCK_CLICK bc`<br />
- `/react add bc a CANCEL_EVENT true`<br />
+ `/reactions activator bc create BLOCK_CLICK`<br />
+ `/reactions activator bc action add CANCEL_EVENT true`<br />
  или<br />
 ```
 BLOCK_CLICK:
@@ -27,8 +37,8 @@ BLOCK_CLICK:
       - CANCEL_EVENT=true
 ```
  2. Запрет открытия всех сундуков в мире:<br />
- `/react add BLOCK_CLICK bc2 type:CHEST click:right`<br />
- `/react add bc2 a CANCEL_EVENT true`<br />
+ `/reactions activator bc2 create BLOCK_CLICK block-type:CHEST click-type:right`<br />
+ `/reactions activator bc2 action add CANCEL_EVENT true`<br />
   или<br />
 ```
 BLOCK_CLICK:
@@ -41,9 +51,9 @@ BLOCK_CLICK:
 В этом примере, если `click-type: LEFT`, то запрещено будет разбивать все сундуки, но разрешено открывать. Если `click-type: ANY`, то будет запрещено и разбивать и открывать сундуки.<br /><br />
 
  3. Контроль только над одним сундуком (блоком):<br />
-   `/react add BLOCK_CLICK bc3 type:CHEST click:right loc:world,100,60,100`<br />
-   `/react add bc3 a CANCEL_EVENT true`<br />
-   or<br />
+   `/reactions activator bc3 create BLOCK_CLICK block-type:CHEST click-type:right location:world,100,60,100`<br />
+   `/reactions activator bc3 action add CANCEL_EVENT true`<br />
+   или<br />
 ```
 BLOCK_CLICK:
   bc3:
@@ -55,20 +65,19 @@ BLOCK_CLICK:
 ```
 `location: world,100,60,100` -  координаты сундука<br /><br />
 
- 4. To forbid to break certain blocks in the world:<br />
-`/react add BLOCK_CLICK bc4 click:left`<br />
-`/react add bc4 f COMPARE param:%blocktype% value1:DIRT value2:GRASS value3:STONE`<br />
-`/react add bc4 a CANCEL_EVENT true`<br />
-or<br />
+ 4. Запретить разрушать только определённые блоки мира:<br />
+`/reactions activator bc4 create BLOCK_CLICK click-type:left`<br />
+`/reactions activator bc4 flag add COMPARE param:%[blocktype] value1:DIRT value2:GRASS value3:STONE`<br />
+`/reactions activator bc4 action add CANCEL_EVENT true`<br />
+или<br />
 ```
 BLOCK_CLICK:
   bc4:
     block-type: ''
     click-type: LEFT
     flags:
-    - COMPARE=param:%blocktype% value1:DIRT value2:GRASS value3:STONE
+    - COMPARE=param:%[blocktype] value1:DIRT value2:GRASS value3:STONE
     actions:
     - CANCEL_EVENT=true
 ```
 Можно ещё много вещей придумать с этим активатром.
-

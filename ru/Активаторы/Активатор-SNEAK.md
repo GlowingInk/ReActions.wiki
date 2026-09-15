@@ -2,24 +2,22 @@
 
 Чтобы создать этот активатор, воспользуйтесь командой:
 
-`/react add SNEAK <ИмяАктиватора> [sneak]`
+`/reactions activator <ИмяАктиватора> create SNEAK [sneak]`
 
-| Элемент | Возможные значения | Описание |
-|---------|--------------------|----------|
-| `[sneak]` | `sneak:<TRUE/FALSE/ANY>` | Режим sneak, который будет отслеживать активатор. <br />По умолчанию `sneak: ANY`. Это означает, что активатор сработает при любом переключении режима. |
+### Параметры
+#### `[sneak:<TRUE|FALSE|ANY>]`
+Режим sneak, который будет отслеживать активатор. По умолчанию `sneak: ANY`. Это означает, что активатор сработает при любом переключении режима
 
-#### Временные плейсхолдеры, действующие в этом активаторе
-|Плейсхолдер| Описание |
-|-----------|------------|
-|%sneak%| показывает крадущийся режим игрока (`TRUE/FALSE`). |
+### Локальные плейсхолдеры
+#### `%[sneak]`
+Показывает крадущийся режим игрока (`TRUE`/`FALSE`)
 
- #### Примеры
-
+#### Примеры
 
 1. Запретим движение игрока в крадущимся режиме:<br />
-`/react add SNEAK s sneak:true`<br />
-`/react add s a WALK_SPEED speed:0`<br />
-`/react add s a MESSAGE &cВам запрещено двигаться, когда приседаете.`<br />
+`/reactions activator s create SNEAK sneak:true`<br />
+`/reactions activator s action add WALK_SPEED speed:0`<br />
+`/reactions activator s action add MESSAGE &cВам запрещено двигаться, когда приседаете.`<br />
 
 или
 ```
@@ -31,9 +29,9 @@ SNEAK:
     - MESSAGE=&cВам запрещено двигаться, когда приседаете.
 ```
 2. Восстановим скорость движения игрока, когда он отключает крадущийся режим:<br />
-`/react add SNEAK s2 sneak:false`<br />
-`/react add s2 a WALK_SPEED speed:2`<br />
-`/react add s2 a MESSAGE &aВаша скорость восстановилась.`<br />
+`/reactions activator s2 create SNEAK sneak:false`<br />
+`/reactions activator s2 action add WALK_SPEED speed:2`<br />
+`/reactions activator s2 action add MESSAGE &aВаша скорость восстановилась.`<br />
 
 или
 ```
@@ -50,5 +48,5 @@ SNEAK:
   s3:
     sneak: ANY
     actions:
-    - broadcast=&eИгрок &a%player% &eпереключил крадущийся режим на &c&l%sneak% 
+    - broadcast=&eИгрок &a%[player_name] &eпереключил крадущийся режим на &c&l%[sneak] 
 ```

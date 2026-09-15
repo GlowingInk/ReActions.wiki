@@ -2,26 +2,28 @@
 
 Чтобы создать этот активатор, воспользуйтесь командой:
 
-`/react add WE_CHANGE <id> [region:<region>] [block-type:`[`<blockType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)`]`
+`/reactions activator <id> create WE_CHANGE [region:<region>] [block-type:`[`<blockType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)`]`
 
-| Элемент | Возможные значения | Описание |
-|------|-----------------|-------------|
-| `[region]` | `...` | Имя региона, где будет выполняться активатор |
-| `[block-type]` | [`<blockType>`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) `/ ANY`| Активатор запускается, когда меняется этот тип блока.  |
+### Параметры
+#### `[region:<Регион>]`
+Имя региона WorldGuard, где будет выполняться активатор. Если не указан - реагирует в любом месте
+#### `[block-type:<blockType>]`
+[Тип блока](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), изменение которого отслеживает активатор. Если не указан - реагирует на изменение любого блока
 
-#### Временные плейсхолдеры, действующие в этом активаторе
+### Локальные плейсхолдеры
+#### `%[blocktype]`
+Показывает тип блока, который изменяется
+#### `%[blocklocation]`
+Координаты блока (текстовое представление)
+#### `%[block_location]`
+Координаты блока как объект - поддерживает обращение к отдельным полям через двоеточие: `%[block_location:x]`, `%[block_location:y]`, `%[block_location:z]`, `%[block_location:world]`
 
-| Placeholder | Description |
-|-------------|-------------|
-| %blocktype% | Показывается тип блока, который изменяется. |
-| %blocklocation% | Локация блока. |
-
- #### Примеры
+#### Примеры
 
 1. Отменяем изменение мира, которое редактируется с помощью плагина WorldEdit
-`/react add WE_CHANGE wec` <br />
-`/react add wec a CANCEL_EVENT true`<br />
-or
+`/reactions activator wec create WE_CHANGE`<br />
+`/reactions activator wec action add CANCEL_EVENT true`<br />
+или
 ```
 WE_CHANGE:
   wec:
@@ -31,10 +33,10 @@ WE_CHANGE:
     - CANCEL_EVENT=true
 ```
 
-2. Антигрифер для вашего спавна. Теперь никто не сетнит ваш Спавн
-`/react add WE_CHANGE wec2 region:spawn` <br />
-`/react add wec2 a CANCEL_EVENT true`<br />
-or
+1. Антигрифер для вашего спавна. Теперь никто не сетнит ваш Спавн
+`/reactions activator wec2 create WE_CHANGE region:spawn` <br />
+`/reactions activator wec2 action add CANCEL_EVENT true`<br />
+или
 ```
 WE_CHANGE:
   wec2:
@@ -44,17 +46,17 @@ WE_CHANGE:
     - CANCEL_EVENT=true
 ```
 
-3. Заменить один блок другим<br />
-`/react add WE_CHANGE wec3 region:spawn block-type:STONE` <br />
-`/react add wec3 a BLOCK_SET block:WOOL loc:%blocklocation%`<br />
-`/react add wec3 a CANCEL_EVENT true`<br />
-or
+1. Заменить один блок другим<br />
+`/reactions activator wec3 create WE_CHANGE region:spawn block-type:STONE` <br />
+`/reactions activator wec3 action add BLOCK_SET block:WOOL loc:%[blocklocation]`<br />
+`/reactions activator wec3 action add CANCEL_EVENT true`<br />
+или
 ```
 WE_CHANGE:
   wec3:
     block-type: STONE
     region: spawn
     actions:
-    - BLOCK_SET block:WOOL loc:%blocklocation%
+    - BLOCK_SET block:WOOL loc:%[blocklocation]
     - CANCEL_EVENT=true
 ```

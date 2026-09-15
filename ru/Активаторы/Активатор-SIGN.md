@@ -2,27 +2,39 @@
 
 Чтобы создать активатор надо воспользоваться командой:
 
-`/react add SIGN <ИмяАктиватора> [click:left | right | any] [line1:<Строка1>] [line2:<Строка2>] [line3:<Строка3>] [line4:<Строка4>]`
+`/reactions activator <ИмяАктиватора> create SIGN [click-type:left|right|any] sign-mask1:<Строка1> [sign-mask2:<Строка2>] [sign-mask3:<Строка3>] [sign-mask4:<Строка4>]`
 
 или посмотреть на табличку (с уже готовым текстом) и написать команду
 
-`/react add SIGN <ИмяАктиватора> [click:left | right | any]` 
+`/reactions activator <ИмяАктиватора> create SIGN [click-type:left|right|any]` 
+
+### Параметры
+#### `[click-type:<left|right|any>]`
+Кнопка мыши, клик которой отслеживает активатор. По умолчанию `click-type: any`
+#### `sign-mask1:<Строка1>` / `[sign-mask2:<Строка2>]` / `[sign-mask3:<Строка3>]` / `[sign-mask4:<Строка4>]`
+Текст (маска) строк таблички, по которым определяется активатор. Хотя бы одна строка должна быть непустой; остальные, если не заданы, считаются пустыми строками маски. В файле активаторов эти строки хранятся списком под ключом `sign-mask`
 
 ### Примеры:
-`/react add SIGN SignActivator line1:[REACTIONS]`
+`/reactions activator SignActivator create SIGN sign-mask1:[REACTIONS]`
 
 Теперь любая табличка с текстом "[REACTIONS]" в первой строке, будет считаться активатором SignActivator
 
-`/react add SIGN SignActivator click:left line1:[CLICKLEFT]`
+`/reactions activator SignActivator create SIGN click-type:left sign-mask1:[CLICKLEFT]`
 
 А этот активатор привязан к табличке с текстом "[CLICKLEFT]" в первой строки и запускается только по левому клику по табличке.
 
-#### Временные плейсхолдеры, действующие в этом активаторе
-|Плейсхолдер| Описание |
-|-----------|------------|
-| %sign_loc% | Координаты таблички |
-| %sign_line1% | Текст в строке 1 |
-| %sign_line2% | Текст в строке 2 |
-| %sign_line3% | Текст в строке 3 |
-| %sign_line4% | Текст в строке 4 |
-| %click% | `LEFT` или `RIGHT` в зависимости от того какой кнопкой мыши кликнули по табличке |
+### Локальные плейсхолдеры
+#### `%[sign_loc]`
+Координаты таблички (текстовое представление)
+#### `%[sign_location]`
+Координаты таблички как объект - поддерживает обращение к отдельным полям через двоеточие: `%[sign_location:x]`, `%[sign_location:y]`, `%[sign_location:z]`, `%[sign_location:world]`
+#### `%[sign_line1]`
+Текст в строке 1
+#### `%[sign_line2]`
+Текст в строке 2
+#### `%[sign_line3]`
+Текст в строке 3
+#### `%[sign_line4]`
+Текст в строке 4
+#### `%[click]`
+`left` или `right` в зависимости от того, какой кнопкой мыши кликнули по табличке

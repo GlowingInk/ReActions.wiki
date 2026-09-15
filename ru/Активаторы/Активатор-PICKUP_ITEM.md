@@ -2,24 +2,29 @@
 
 Чтобы создать этот активатор, воспользуйтесь командой:
 
-`/react add PICKUP_ITEM <ActivatorId> [item: `[`<Предмет>`](Формат-предмета)`]`
+`/reactions activator <ActivatorId> create PICKUP_ITEM [item: `[`<Предмет>`](Формат-предмета)`]`
 
- #### Временные плейсхолдеры, действующие в этом активаторе:
+### Параметры
+#### `[item:<Предмет>]`
+Предмет, поднятие которого отслеживает активатор ([формат предмета](Формат-предмета)). Если не указан - реагирует на любой предмет
 
-|Плейсхолдер| Описание|
-|-----------|------------|
-|%droplocation%| Показывает координаты игрока, когда он что-то попытался поднять. |
-|%pickupDelay%|задержка (в тиках) перед тем, как этот предмет будет доступен для захвата игроками.<br />Если изменить эту временную переменную при помощи действия **VAR_TEMP_SET**, то изменится и задержка.|
-|%item%| Строковое представление предмета. Если изменить эту временную переменную при помощи действия **VAR_TEMP_SET**, то изменится и подбираемый предмет|
+### Локальные плейсхолдеры
+#### `%[droplocation]`
+Показывает координаты предмета, когда игрок попытался его поднять
+#### `%[drop_location]`
+Координаты предмета как объект - поддерживает обращение к отдельным полям через двоеточие: `%[drop_location:x]`, `%[drop_location:y]`, `%[drop_location:z]`, `%[drop_location:world]`
+#### `%[pickupdelay]`
+Задержка (в тиках) перед тем, как этот предмет будет доступен для захвата игроками. Если изменить эту временную переменную при помощи действия [LOCAL_VAR](Действие-LOCAL_VAR), то изменится и задержка
+#### `%[item]`
+Поднимаемый предмет как объект. Если изменить эту временную переменную при помощи действия [LOCAL_VAR](Действие-LOCAL_VAR), то изменится и подбираемый предмет
 
+#### Примеры
 
- #### Примеры
-
-1. Запретим игрокам Поднимать любые предметы и выведем координаты игрока и строковое представление предмета:<br />
-`/react add PICKUP_ITEM pi`<br />
-`/react add pi a CANCEL_EVENT true`<br />
-`/react add pi a MESSAGE %droplocation%`<br />
-`/react add pi a MESSAGE %item%`<br />
+1. Запретим игрокам поднимать любые предметы и выведем координаты предмета:<br />
+`/reactions activator pi create PICKUP_ITEM`<br />
+`/reactions activator pi action add CANCEL_EVENT true`<br />
+`/reactions activator pi action add MESSAGE %[droplocation]`<br />
+`/reactions activator pi action add MESSAGE %[item]`<br />
 или
 ```
 PICKUP_ITEM:
@@ -27,12 +32,12 @@ PICKUP_ITEM:
     item: ''
     actions:
     - CANCEL_EVENT=true
-    - MESSAGE=%droplocation%
-    - MESSAGE=%item%
+    - MESSAGE=%[droplocation]
+    - MESSAGE=%[item]
 ```
-2.  Запретим выбрасывать только алмазный блок:<br />
-`/react add PICKUP_ITEM pi2 item:{type:diamond_block}`<br />
-`/react add pi2 a CANCEL_EVENT true`<br />
+2. Запретим поднимать только алмазный блок:<br />
+`/reactions activator pi2 create PICKUP_ITEM item:{type:diamond_block}`<br />
+`/reactions activator pi2 action add CANCEL_EVENT true`<br />
 ```
 PICKUP_ITEM:
   pi2:
